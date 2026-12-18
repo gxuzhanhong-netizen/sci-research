@@ -95,9 +95,9 @@
 2. 极窄主题真实文献量可能 <1000；工具如实输出 `target_met=false` 与源命中数，不伪造/填充。
 3. 多语言词典覆盖以规范学术名词为主，稀有屈折形式/新造词走 token 回退或向量 OOV 回退；德语复合词偶尔只译出核心部分（如 Perowskit-Solarzellen → perovskite solar），不影响核心召回。
 4. 代码仍保留通用中英翻译词表中的常规词条（例如某些环境/地学术语），它们仅用于任意中文查询翻译，不构成检索加权或领域特权；`concepts.json` 与规划/检索代码已由单测保证不含特定主题特权。
-5. 多语言 ONNX 模型（113 MB）与术语向量矩阵（24 MB）、原始词典 JSONL（约 560 MB）不入 Git，仅保留构建脚本与 2.3 MB 压缩术语表；见 `multilingual/INSTALL.md`。
+5. 多语言 ONNX 模型（113 MB）与术语向量矩阵（24 MB）、原始词典 JSONL（约 560 MB）不入 Git，仅保留构建脚本与 2.3 MB 压缩术语表；见 `multilingual/INSTALL.md`。未安装向量模型的纯净克隆仍可完成词典翻译与检索；德语 `Boden` 等多义词的上下文消歧依赖可选向量模型（有模型时 `Plutonium im Boden → plutonium soil`，无模型时词表按最高置信度回退为 `bed`，单测验证不崩溃并保留 `plutonium`）。
 
 ## 4. 交付与版本
 - 新技能：`sci-research` v3.0.0，`SKILL.md` / `README.md` / `_meta.json` / `docs/` 完整。
-- GitHub 私有仓库：`https://github.com/gxuzhanhong-netizen/sci-research`（默认分支 `main`）。不含大模型/向量/原始下载/缓存，仅代码、词表、基准、测试、文档。
+- GitHub 私有仓库：`https://github.com/gxuzhanhong-netizen/sci-research`（默认分支 `main`，私有、不开源）。首次发布 commit `1aecc89`；本地发布目录 `/home/user/Doubao/chats/38461014804864514/sci-research-github/`。不含大模型/向量/原始下载/缓存，仅代码、词表、基准、测试、文档（26 个文件，约 2.7 MB）。
 - 旧 `sci-search` 仓库与技能目录保持原状，不做破坏性改动。
