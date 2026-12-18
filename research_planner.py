@@ -24,7 +24,7 @@ from pathlib import Path
 _DIR = Path(__file__).resolve().parent
 _LEX_DIR = _DIR / "lexicons"
 
-VERSION = "3.0"
+VERSION = "3.1"
 
 # ---------------------------------------------------------------------------
 # Generic academic vocabulary (domain independent)
@@ -103,9 +103,79 @@ def _load_json(path: Path, default):
 
 _ZH_EN_PATH = _LEX_DIR / 'zh_en.json'
 _CONCEPTS_PATH = _LEX_DIR / 'concepts.json'
+_DOMAINS_DIR = _LEX_DIR / 'domains'
 _ZH_EN_RAW = _load_json(_ZH_EN_PATH, {})
 ZH_EN = {str(k).strip().lower(): str(v).strip() for k, v in _ZH_EN_RAW.items() if k and v}
-CONCEPTS_RAW = _load_json(_CONCEPTS_PATH, {}).get('concepts', {})
+BASE_CONCEPTS_RAW = _load_json(_CONCEPTS_PATH, {}).get('concepts', {})
+CONCEPTS_RAW = BASE_CONCEPTS_RAW
+
+
+def _load_domain_packs():
+    packs = []
+    try:
+        files = sorted(_DOMAINS_DIR.glob('*.json'))
+    except Exception:
+        files = []
+    for p in files:
+        d = _load_json(p, None)
+        if isinstance(d, dict) and isinstance(d.get('concepts'), dict) and d.get('domain'):
+            d['_path'] = p.name
+            packs.append(d)
+    return packs
+
+
+DOMAIN_PACKS = _load_domain_packs()
+
+
+def _concepts_for_query(query: str):
+    """Merge data-driven domain packs whose activation terms appear in the query.
+    Selection is purely data-driven; no domain names are hard-coded in code."""
+    q = _norm_ws(query or '')
+    if not q or not DOMAIN_PACKS:
+        return BASE_CONCEPTS_RAW, []
+    active = []
+    merged = {k: (dict(v) if isinstance(v, dict) else {'synonyms': list(v or [])})
+              for k, v in (BASE_CONCEPTS_RAW or {}).items()}
+    for pack in DOMAIN_PACKS:
+        terms = [_norm_ws(t) for t in (pack.get('activation_terms') or []) if str(t).strip()]
+        hit = False
+        for t in terms:
+            if ' ' in t:
+                if t in q:
+                    hit = True
+                    break
+            else:
+                pat = r'(?<![a-z0-9])' + re.escape(t) + r'(?![a-z0-9])'
+                if re.search(pat, q):
+                    hit = True
+                    break
+        if not hit:
+            continue
+        active.append(pack['domain'])
+        for key, val in (pack.get('concepts') or {}).items():
+            if not isinstance(val, dict):
+                continue
+            ck = _norm_ws(key)
+            syns = list(val.get('synonyms') or [])
+            for ab in val.get('abbreviations') or []:
+                if isinstance(ab, dict) and ab.get('term'):
+                    syns.append(ab['term'])
+                elif isinstance(ab, str):
+                    syns.append(ab)
+            broad = list(val.get('broad') or [])
+            category = val.get('category', 'general')
+            if ck in merged:
+                cur = merged[ck]
+                cur_syns = list(cur.get('synonyms') or (cur if isinstance(cur, list) else []))
+                cur['synonyms'] = list(dict.fromkeys([*cur_syns, *syns]))
+                cur['broad'] = list(dict.fromkeys([*(cur.get('broad') or []), *broad]))
+                if cur.get('category', 'general') == 'general' and category:
+                    cur['category'] = category
+            else:
+                merged[ck] = {'synonyms': list(dict.fromkeys([ck] + syns)),
+                              'broad': list(dict.fromkeys(broad)),
+                              'category': category}
+    return merged, active
 
 
 def _norm_ws(s: str) -> str:
@@ -193,12 +263,13 @@ def _dedupe_keep_order(items) -> list[str]:
     return out
 
 
-def _build_indexes() -> None:
+def _build_indexes(concepts_raw=None) -> None:
     CONCEPTS.clear()
     _ALIAS_SINGLE.clear()
     _DIRECT_SINGLE.clear()
     _PHRASE_KEYS.clear()
-    for raw_key, raw_val in (CONCEPTS_RAW or {}).items():
+    source = CONCEPTS_RAW if concepts_raw is None else concepts_raw
+    for raw_key, raw_val in (source or {}).items():
         key = _norm_ws(raw_key)
         if isinstance(raw_val, dict):
             syns = list(raw_val.get('synonyms') or [])
@@ -470,6 +541,8 @@ def _specificity(tok: str, category: str | None = None) -> float:
 def build_query_plan(query: str, expansion_level: int = 1, max_core: int = 3) -> dict:
     original = (query or '').strip()
     translated, tr_meta = translate_query(original)
+    active_concepts, active_domain_packs = _concepts_for_query(translated or original)
+    _build_indexes(active_concepts)
 
     # Explicit quoted phrases are honoured as core phrases (compatibility with
     # scholarly query syntax such as "solid state electrolyte" or "graph neural network").
@@ -695,6 +768,7 @@ def build_query_plan(query: str, expansion_level: int = 1, max_core: int = 3) ->
         'plain_query': plain_query,
         'all_tokens': tokens,
         'semantic_fallback': tr_meta.get('semantic_fallback'),
+        'active_domain_packs': active_domain_packs,
     }
 
 
@@ -708,6 +782,7 @@ def plan_to_dict(plan: dict) -> dict:
         'facet_groups': [{'name': f['name'], 'weight': f['weight']} for f in plan['facet_groups']],
         'plain_query': plan['plain_query'],
         'semantic_fallback': plan.get('semantic_fallback'),
+        'active_domain_packs': plan.get('active_domain_packs', []),
     }
 
 

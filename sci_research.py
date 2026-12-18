@@ -36,7 +36,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
 
-VERSION = "3.0.1"
+VERSION = "3.1.0"
 DEFAULT_CONTACT_EMAIL = "gxuzhanhong-netizen@users.noreply.github.com"
 
 _SCRIPT_DIR = Path(__file__).parent
@@ -1887,12 +1887,20 @@ def run_search(query: str, target: int = 1000, source: str = 'all',
                top: int = 50, strict: bool = False, timeout: float = 420,
                write_full_md: bool = False, expand: bool = True,
                year_from: int = None, year_to: int = None,
-               open_access: bool = False, verbose: bool = True) -> dict:
+               open_access: bool = False, auto_lexicon: bool = False,
+               verbose: bool = True) -> dict:
     """End-to-end pipeline. Returns dict with plan, stats, results, out_dir."""
     from research_exports import write_manifest
     t0 = time.time()
     deadline = time.time() + timeout if timeout else None
     plan = build_query_plan(query, expansion_level=1)
+    lexicon_preflight = None
+    if auto_lexicon:
+        try:
+            import lexicon_curator
+            lexicon_preflight = lexicon_curator.detect_gaps(query)
+        except Exception as e:
+            lexicon_preflight = {'needs_curation': False, 'error': str(e)[:160]}
     source_names = resolve_source_names(source)
     if per_source_limit is None:
         source_caps = {n: default_source_cap(n, target) for n in source_names}
@@ -1905,6 +1913,10 @@ def run_search(query: str, target: int = 1000, source: str = 'all',
         print(f"[sci-research v{VERSION}] Query: {query}")
         print(f"  Plan: " + " AND ".join(f"{g['name']}({len(g['query_terms'])} terms)" for g in plan['core_groups'])
               + (f" | facets: {', '.join(f['name'] for f in plan['facet_groups'])}" if plan['facet_groups'] else ""))
+        if plan.get('active_domain_packs'):
+            print(f"  Lexicon packs: {', '.join(plan['active_domain_packs'])}")
+        if lexicon_preflight and lexicon_preflight.get('needs_curation'):
+            print(f"  Lexicon preflight: missing technical terms -> {', '.join(lexicon_preflight.get('missing_technical_terms', [])[:8])}")
 
     raw_records, statuses = fetch_all_sources(plan, source_names, source_caps,
                                                strict=strict, deadline=deadline)
@@ -1963,6 +1975,10 @@ def run_search(query: str, target: int = 1000, source: str = 'all',
         'query': query,
         'translated_query': plan['translated_query'],
         'plan': plan_to_dict(plan),
+        'lexicon': {
+            'active_domain_packs': plan.get('active_domain_packs', []),
+            'auto_preflight': lexicon_preflight,
+        },
         'parameters': {
             'target': target, 'source': source, 'strict': bool(strict),
             'timeout': timeout, 'expand': bool(expand),
@@ -2058,6 +2074,8 @@ def main():
     parser.add_argument('--year-from', type=int, default=None, help='Keep papers published in/after this year')
     parser.add_argument('--year-to', type=int, default=None, help='Keep papers published in/before this year')
     parser.add_argument('--open-access', action='store_true', help='Keep only open-access records')
+    parser.add_argument('--auto-lexicon', action='store_true',
+                        help='Run deterministic lexicon-gap preflight and report missing technical terms')
     parser.add_argument('--library', default=str(LIBRARY_PATH), help='Path to library cache JSON')
     parser.add_argument('--no-cache', action='store_true', help='Skip writing search results to library cache')
     args = parser.parse_args()

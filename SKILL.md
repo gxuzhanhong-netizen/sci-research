@@ -38,11 +38,18 @@ triggers:
   - impact factor
 ---
 
-# Sci Research (sci-research) — v3.0.1
+# Sci Research (sci-research) — v3.1.0
 
 **One general research question in any discipline and any supported language → ≥1000 core-relevant unique papers per call (default `--target 1000`), with reference-manager-ready exports and a reproducible manifest.**
 
-v3.0.1 (2026-12-18) fixes scholarly data-source reliability: Semantic Scholar bulk endpoint + paged fallback, OpenAlex page-based paging without an API key, default polite `mailto` for OpenAlex/Crossref/NCBI, and tuned OpenAIRE paging.
+v3.1.0 introduces a curator-agent lexicon workflow: domain packs under `lexicons/domains/` are activated only when their `activation_terms` match the query, and `lexicon_curator.py` provides `gaps` / `validate` / `install` commands with a JSON schema, ambiguous-abbreviation guard and conflict checks. The shipped `nuclear_environment` pack is an example, not code-level privilege. `--auto-lexicon` runs the preflight and records active packs in the manifest. All v3.0.1 data-source fixes remain: Semantic Scholar bulk endpoint + paged fallback, OpenAlex page-based paging without an API key, default polite `mailto` for OpenAlex/Crossref/NCBI, and tuned OpenAIRE paging.
+
+## What's new in v3.1
+
+1. **Domain packs as data, not code**: `lexicons/domains/*.json` define concepts plus `activation_terms`; the planner merges a pack only when an activation term (e.g. `plutonium`, `soil`, `radioactive`, `fallout`) appears, so `Pu` is not confused with polyurethane and unrelated domains stay clean.
+2. **Curator preflight (`lexicon_curator.py`)**: `gaps "<query>"` lists unmatched technical terms and available packs; a curator agent writes a JSON patch per `lexicons/lexicon.schema.json`; `validate patch.json` runs deterministic checks (domain/version, non-empty synonyms, duplicate/conflict detection, `abbreviations[].requires_context` non-empty, sources, confidence); `install patch.json [--force]` promotes a valid pack.
+3. **Search integration**: `python3 sci_research.py "<query>" --auto-lexicon` records `lexicon.active_domain_packs` and `lexicon.auto_preflight` in `manifest.json`.
+4. **Validation**: 17 offline unit tests; live Pu/soil test (`--target 1000 --timeout 145 --auto-lexicon --no-cache`) returned **5599 unique / 1709 core-relevant, TARGET MET** in 149.6 s (vs 3940 / 1434 for v3.0.1), with the `plutonium` concept expanded to 20 isotope-aware terms and `soil` to 14 terms.
 
 This skill is the general-purpose successor of `sci-search` v2.2. It keeps the reliable multi-source scholarly retrieval core but removes domain-specific keyword privileges: query planning is driven by open, replaceable lexicon data (`lexicons/concepts.json`, `lexicons/zh_en.json`) and a general multilingual terminology layer (`multilingual/lexicon.json.gz` + optional ONNX sentence-embedding fallback).
 

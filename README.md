@@ -1,4 +1,4 @@
-# sci-research (v3.0.1)
+# sci-research (v3.1.0)
 
 > A general-purpose academic literature research skill: one question → ≥1000 core-relevant unique papers (default target), standards-oriented metadata, BibTeX/RIS/CSL-JSON exports and a reproducibility manifest.
 
@@ -51,6 +51,18 @@ python3 sci_eval.py --case benchmarks/cases.json --all --target 1000 --out-dir e
 | `results.csl.json` | CSL-JSON |
 | `stats.json` | source contribution, tiers, facet coverage, year distribution, plan, filters |
 | `manifest.json` | version, query/plan/parameters, UTC timestamp, SHA-256 of every artifact |
+
+## Curator-agent lexicon workflow (v3.1.0)
+
+1. `python3 lexicon_curator.py gaps "plutonium soil depth profile"` — preflight: shows active domain packs and unmatched technical terms.
+2. A curator agent (or human) writes a small domain pack JSON following `lexicons/lexicon.schema.json` (concepts, strictly-equivalent synonyms, broad terms, sources, confidence; ambiguous abbreviations require `requires_context`).
+3. `python3 lexicon_curator.py validate patch.json` — deterministic validation (schema fields, duplicate/conflicting synonyms, abbreviation context, confidence floor).
+4. `python3 lexicon_curator.py install patch.json [--force]` — promotes a valid pack to `lexicons/domains/<domain>.json`.
+5. `python3 sci_research.py "<query>" --auto-lexicon ...` — the planner activates only packs whose `activation_terms` match the query, and the manifest records `lexicon.active_domain_packs` and `lexicon.auto_preflight`.
+
+The shipped `lexicons/domains/nuclear_environment.json` (plutonium, soil) is a worked example. No domain term is hard-coded in `research_planner.py` or `sci_research.py`; `lexicons/concepts.json` stays domain-neutral.
+
+Validation (2026-12-18, query `plutonium soil depth profile`, target=1000, deadline=145 s, `--auto-lexicon`): unique **5599**, core-relevant **1709**, **TARGET MET** in 149.6 s. Sources: PubMed 2323 hits, OpenAlex 1600 fetched, Semantic Scholar 1000, Crossref 1596, OpenAIRE 80, arXiv 1; Europe PMC was upstream 503. Compared with v3.0.1 (3940 unique / 1434 core-relevant), the domain pack recovered isotope-expanded recall without reintroducing hard-coded privileges. See `docs/V3_1_RELEASE_REPORT.md`.
 
 ## Data-source reliability (v3.0.1)
 

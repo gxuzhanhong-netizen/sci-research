@@ -1,0 +1,42 @@
+{
+  "domain": "nuclear_environment",
+  "version": "1.0",
+  "description": "Curator-agent-generated domain pack for environmental radioactivity, plutonium, and soil profile terminology. Synonyms are exact equivalents for core matching; broad terms are reserved for stage-2 recall expansion.",
+  "activation_terms": ["plutonium", "soil", "soils", "radioactive", "radioactivity", "radionuclide", "fallout", "nuclear", "isotope", "contamination"],
+  "concepts": {
+    "plutonium": {
+      "category": "chemistry",
+      "synonyms": [
+        "plutonium", "plutoniums",
+        "239pu", "240pu", "238pu", "241pu",
+        "239,240pu", "239+240pu", "240,239pu",
+        "pu-239", "pu-240", "pu-238", "pu-241",
+        "plutonium-239", "plutonium-240", "plutonium-238", "plutonium-241",
+        "pu isotopes", "pu isotope"
+      ],
+      "abbreviations": [
+        {"term": "pu", "requires_context": ["plutonium", "isotope", "nuclear", "radioactive", "fallout", "soil"]}
+      ],
+      "broad": ["actinide", "transuranic element", "alpha emitter"],
+      "sources": [
+        {"name": "IUPAC Periodic Table", "note": "element name and symbol Pu"},
+        {"name": "curator-agent", "note": "isotope notation variants normalized for scholarly search"}
+      ],
+      "confidence": 0.97
+    },
+    "soil": {
+      "category": "earth_environment",
+      "synonyms": [
+        "soil", "soils", "topsoil", "topsoils", "subsoil", "subsoils",
+        "soil core", "soil cores", "soil sample", "soil samples",
+        "soil layer", "soil layers", "soil horizon", "soil horizons"
+      ],
+      "broad": ["soil profile", "depth profile", "vertical distribution", "sediment", "soil organic matter"],
+      "sources": [
+        {"name": "USDA-NRCS soil science terminology", "note": "soil, topsoil, subsoil, soil horizon usage"},
+        {"name": "curator-agent", "note": "singular/plural and sampling-form normalization"}
+      ],
+      "confidence": 0.95
+    }
+  }
+}
