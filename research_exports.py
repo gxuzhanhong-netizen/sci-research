@@ -86,6 +86,7 @@ def make_bibtex(entries: list) -> str:
             ('url', p.get('url') or (f"https://doi.org/{p['doi']}" if p.get('doi') else '')),
             ('abstract', p.get('abstract') or ''),
             ('keywords', ', '.join(p.get('keywords') or [])),
+            ('annote', p.get('annote') or ''),
             ('note', ', '.join(p.get('sources') or [])),
         ]
         lines = [f"@article{{{key},"]

@@ -1,0 +1,37 @@
+% sci-report TikZ starter — layout by construction, light background.
+% Compile: python3 ../scripts/tikz/lint_tikz.py thisfile.tex
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{ctex} % or: \usepackage[fontset=none]{ctex} + \setCJKmainfont{...}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,bending,shapes.geometric}
+
+\definecolor{deepblue}{RGB}{25,55,95}
+\definecolor{lightblue}{RGB}{235,241,248}
+\definecolor{softgreen}{RGB}{233,244,234}
+\definecolor{softorange}{RGB}{252,239,224}
+\definecolor{softgrey}{RGB}{244,244,244}
+
+\begin{document}
+\begin{tikzpicture}[
+  node distance=0.55cm and 0.6cm,
+  every node/.style={font=\small,text=black!85},
+  box/.style={draw=deepblue,rounded corners=3pt,fill=lightblue,align=center,
+              text width=2.7cm,minimum height=1.05cm,inner sep=5pt},
+  boxg/.style={box,fill=softgreen,draw=deepblue!55},
+  boxo/.style={box,fill=softorange,draw=deepblue!55},
+  arr/.style={-{Stealth[length=2.4mm,width'=0pt 0.6]},line width=0.8pt,draw=deepblue,
+              shorten >=1.5pt,shorten <=0.5pt},
+  arrow short/.style={-{Stealth[length=1.6mm]},line width=0.7pt,draw=deepblue},
+  arrd/.style={arr,densely dashed}
+]
+\node[box] (a) {源项\\沉降、事故、设施};
+\node[boxg,right=of a] (b) {土壤过程\\吸附、形态、粒径};
+\node[boxo,right=of b] (c) {迁移路径\\慢流、优先流、侵蚀};
+\node[box,right=of c] (d) {去向与受体\\深层土、水、沉积};
+\draw[arr] (a) -- (b);
+\draw[arr] (b) -- (c);
+\draw[arr] (c) -- (d);
+\node[draw=deepblue!35,rounded corners=6pt,inner sep=6pt,fit=(a)(b)(c)(d),
+      label={[font=\footnotesize]above:核心结论写在这里（一句话、带动词）}] {};
+\end{tikzpicture}
+\end{document}

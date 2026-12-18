@@ -10,3 +10,9 @@ sci_research_results/
 results/
 *.log
 .DS_Store
+
+# local library / run artifacts
+library/
+*.sqlite3
+report_plan.json
+.venv/

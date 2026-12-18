@@ -1,8 +1,8 @@
 {
   "name": "sci-research",
   "display_name": "Sci Research",
-  "version": "3.1.0",
-  "description": "General academic literature discovery and evidence retrieval. Data-driven domain-agnostic query planning across 15+ languages, multi-source scholarly metadata retrieval (PubMed, Europe PMC, OpenAlex, Semantic Scholar, Crossref, OpenAIRE, arXiv; optional WoS/Scopus/Springer), standards-oriented metadata and BibTeX/RIS/CSL-JSON exports, default target 1000 core-relevant unique papers per query.",
+  "version": "4.0.0",
+  "description": "End-to-end academic research skill: domain-agnostic multilingual multi-source literature retrieval, a persistent reviewable literature library (SQLite + BibTeX/RIS/CSL-JSON/CSV + offline single-file HTML browser with manual triage), and citation-budgeted report writing (Nature-style structure, TikZ figures and visual-interpretation chapters, citation verification, red-team review, LaTeX/PDF export).",
   "author": "gxuzhanhong-netizen",
   "license": "MIT",
   "capabilities": [
@@ -11,8 +11,13 @@
     "dedupe_merge",
     "domain_agnostic_query_planning",
     "domain_packs",
+    "dependency_bootstrap",
     "evaluation",
+    "citation_budget_planning",
     "lexicon_curator_preflight",
+    "literature_library_sqlite",
+    "library_html_browser",
+    "manual_triage",
     "multilingual_translation",
     "provenance_tracking",
     "recall_expansion",
@@ -20,17 +25,27 @@
     "reproducible_manifest",
     "ris_export",
     "search",
-    "semantic_fallback"
+    "semantic_fallback",
+    "report_writing",
+    "citation_audit",
+    "tikz_figures",
+    "manuscript_review"
   ],
   "scripts": {
-    "search": "python3 sci_research.py",
-    "eval": "python3 sci_eval.py",
+    "bootstrap": "python3 bootstrap.py [--install|--system|--models|--json]",
+    "plan": "python3 report_plan.py --cites N --genre review",
+    "search": "python3 sci_research.py \"<query>\" --target 1000 --out-dir results/run1",
+    "library": "python3 library.py ingest|list|show|mark|tag|export|html|stats|runs",
+    "audit": "python3 scripts/manuscript_audit.py draft.tex",
+    "verify": "python3 scripts/ref_verify.py refs.bib",
+    "tikz": "python3 scripts/tikz/lint_tikz.py fig.tex && python3 scripts/tikz/render_tikz.py fig.tex",
+    "eval": "python3 sci_eval.py --case benchmarks/cases.json --all",
     "tests": "python3 -m unittest discover -s tests -v",
     "curator": "python3 lexicon_curator.py gaps|validate|install"
   },
-  "requires": [
-    "Python 3.10+",
-    "requests (optional)",
-    "numpy/onnxruntime/tokenizers (optional for OOV fallback)"
-  ]
+  "requires": {
+    "core": ["Python 3.10+", "requests"],
+    "report": ["XeLaTeX + ctex", "poppler (pdftoppm)", "PyMuPDF", "TikZ/pgfplots", "Noto CJK fonts"],
+    "optional": ["numpy", "onnxruntime", "tokenizers", "pdfplumber", "opencc"]
+  }
 }

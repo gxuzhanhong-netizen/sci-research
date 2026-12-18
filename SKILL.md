@@ -1,9 +1,11 @@
 ---
 name: sci-research
-description: General academic literature research and evidence retrieval. Use for any research question in any scholarly field, in Chinese/English/Russian/German/French/Spanish/Japanese/Korean/Arabic/etc. Performs domain-agnostic query planning, multi-source retrieval (PubMed, Europe PMC, OpenAlex, Semantic Scholar, Crossref, OpenAIRE, arXiv, optional Web of Science/Scopus/Springer), dedupe/merge, transparent relevance ranking, default target 1000 core-relevant unique papers in one call, and exports BibTeX/RIS/CSL-JSON/JSON/CSV/Markdown with a reproducibility manifest. Triggers on literature search, systematic search, finding papers, citation export or research evidence lookup.
+description: 从文献检索到成稿的一体化科研技能（v4）。一条研究问题 → 多源检索（PubMed/Europe PMC/OpenAlex/Semantic Scholar/Crossref/OpenAIRE/arXiv，可选 WoS/Scopus/Springer）→ 沉淀为本地文献库（SQLite + BibTeX/RIS/CSL-JSON/CSV + 可离线浏览的单文件 HTML，支持人工分诊）→ 按用户指定的引用篇数撰写论文/综述/专著/技术报告（Nature 风格结构、TikZ 图与可视化解读、引用核验、模拟审稿、LaTeX/PDF 导出）。调用时会先自检依赖，并询问是否需要写报告、报告引用多少篇文献。支持中英俄德法西日韩阿等 15+ 语言。
 author: gxuzhanhong-netizen
+version: 4.0.0
 license: MIT
 triggers:
+  # 检索
   - 搜索文献
   - 查文献
   - 找论文
@@ -15,6 +17,7 @@ triggers:
   - 开题
   - 参考文献
   - 导出参考文献
+  - 文献库
   - 影响因子
   - 期刊分区
   - Web of Science
@@ -23,7 +26,6 @@ triggers:
   - arXiv
   - PubMed
   - Springer
-  - Springer Nature
   - Scopus
   - Elsevier
   - Semantic Scholar
@@ -33,156 +35,212 @@ triggers:
   - search papers
   - literature search
   - systematic review
-  - research papers
   - citation export
-  - impact factor
+  # 写作
+  - 科研写作
+  - 写论文
+  - 写综述
+  - 写书
+  - 学术专著
+  - 写报告
+  - Nature 风格
+  - 论文润色
+  - 学术翻译
+  - 科研绘图
+  - TikZ
+  - pgfplots
+  - 机制图
+  - 示意图
+  - 可视化解读
+  - 引用核查
+  - 模拟审稿
+  - 审稿回复
+  - response letter
+  - scientific writing
+  - manuscript
+  - review paper
 ---
 
-# Sci Research (sci-research) — v3.1.0
+# sci-research v4 — 检索 · 文献库 · 成稿
 
-**One general research question in any discipline and any supported language → ≥1000 core-relevant unique papers per call (default `--target 1000`), with reference-manager-ready exports and a reproducible manifest.**
+**一条研究问题 → 可人工核对的文献库 → 按指定引用篇数写成的报告。**
+v4 把原 `sci-report`（v1.1.0）整体并入本技能：写作规范、TikZ 绘图、引用审计、模拟审稿都在 `references/` 与 `scripts/` 里，不再需要第二个技能。
 
-v3.1.0 introduces a curator-agent lexicon workflow: domain packs under `lexicons/domains/` are activated only when their `activation_terms` match the query, and `lexicon_curator.py` provides `gaps` / `validate` / `install` commands with a JSON schema, ambiguous-abbreviation guard and conflict checks. The shipped `nuclear_environment` pack is an example, not code-level privilege. `--auto-lexicon` runs the preflight and records active packs in the manifest. All v3.0.1 data-source fixes remain: Semantic Scholar bulk endpoint + paged fallback, OpenAlex page-based paging without an API key, default polite `mailto` for OpenAlex/Crossref/NCBI, and tuned OpenAIRE paging.
+---
 
-## What's new in v3.1
+## 0. 调用协议（每次调用先做这三步）
 
-1. **Domain packs as data, not code**: `lexicons/domains/*.json` define concepts plus `activation_terms`; the planner merges a pack only when an activation term (e.g. `plutonium`, `soil`, `radioactive`, `fallout`) appears, so `Pu` is not confused with polyurethane and unrelated domains stay clean.
-2. **Curator preflight (`lexicon_curator.py`)**: `gaps "<query>"` lists unmatched technical terms and available packs; a curator agent writes a JSON patch per `lexicons/lexicon.schema.json`; `validate patch.json` runs deterministic checks (domain/version, non-empty synonyms, duplicate/conflict detection, `abbreviations[].requires_context` non-empty, sources, confidence); `install patch.json [--force]` promotes a valid pack.
-3. **Search integration**: `python3 sci_research.py "<query>" --auto-lexicon` records `lexicon.active_domain_packs` and `lexicon.auto_preflight` in `manifest.json`.
-4. **Validation**: 17 offline unit tests; live Pu/soil test (`--target 1000 --timeout 145 --auto-lexicon --no-cache`) returned **5599 unique / 1709 core-relevant, TARGET MET** in 149.6 s (vs 3940 / 1434 for v3.0.1), with the `plutonium` concept expanded to 20 isotope-aware terms and `soil` to 14 terms.
-
-This skill is the general-purpose successor of `sci-search` v2.2. It keeps the reliable multi-source scholarly retrieval core but removes domain-specific keyword privileges: query planning is driven by open, replaceable lexicon data (`lexicons/concepts.json`, `lexicons/zh_en.json`) and a general multilingual terminology layer (`multilingual/lexicon.json.gz` + optional ONNX sentence-embedding fallback).
-
-## When to use
-
-Use for any literature/research discovery request, for example:
-- `钙钛矿太阳能电池的稳定性研究` → core `perovskite solar cell AND stability`
-- `CRISPR gene editing off-target effects` → core `crispr AND gene editing AND off target`
-- `microplastics detection in drinking water` → core `microplastics AND drinking water`
-- `固态电解质的锂离子电池研究进展` → core `solid state electrolyte AND lithium ion battery`
-- `обучение с подкреплением` → core `reinforcement learning`
-- `Alzheimer's disease biomarker` / `MXene supercapacitor electrodes` / `quantum entanglement decoherence`
-
-No topic pair is special-cased. Arbitrary out-of-lexicon terms still work: unknown technical tokens automatically become core concepts by specificity, and unlogged modifiers become weighted ranking facets.
-
-## What's new in v3.0
-
-1. **Domain-agnostic, data-driven query planner** (`research_planner.py`, `lexicons/`):
-   - `lexicons/concepts.json`: 168 general scientific concepts and strictly-equivalent synonyms across AI/CS, biomedicine, materials/chemistry, energy, environment/earth, physics/math, engineering, economics/social science.
-   - `lexicons/zh_en.json`: 534 curated Chinese-English academic terms.
-   - Multi-word phrases matched longest-first; quoted phrases preserved; Boolean operators/quoted scholarly syntax supported; no keyword-pair boosting; no element/isotope/nuclear-context special-case regex; no hardcoded intent facet triggers.
-   - Core concepts capped at 3 and selected by phrase/curated-concept priority then specificity; every leftover content token becomes an independently weighted facet (generic academic words 0.3×, intent words 0.7×, specific modifiers 1.0×). Ranking is fully explained in `score_components`.
-2. **Multilingual compatibility**: 15+ languages via unified academic terminology lexicon (33,195 canonical terms / 245,065 translations; zh, ru, de, fr, es, pt, it, ja, ko, ar, pl, tr, id, nl, uk), Simplified/Traditional Chinese, ambiguity resolution using multilingual embeddings when available, and OOV semantic fallback. Missing lexicon/model degrades gracefully.
-3. **Academic-platform standards**:
-   - Official public scholarly APIs only; polite User-Agent with configured contact email (`CROSSREF_MAILTO`/`OPENALEX_EMAIL`/`NCBI_EMAIL`), `mailto` polite-pool parameters, `Retry-After`-aware exponential backoff, hard wall-clock deadline enforcement so slow sources cannot block the run.
-   - Standard identifiers preserved & merged: DOI, PMID, PMCID, arXiv ID, OpenAlex/Semantic Scholar IDs; source provenance and retrieval timestamp per record; open-access flag/URL.
-   - Optional filters: `--year-from`, `--year-to`, `--open-access`.
-   - Reproducible exports per run: `results.json`, `results.csv`, `results.md`, **`results.bib` (BibTeX), `results.ris` (RIS), `results.csl.json` (CSL-JSON)**, `stats.json`, **`manifest.json`** (parameters, plan, summary, SHA-256 checksums of every output).
-4. **Robustness**: per-source failures are isolated and reported; transparent source status (`ok` / `rate_limited` / `error` / `skipped`); target-driven stage-2 recall expansion; small `--target` stays fast while default 1000 keeps generous recall caps.
-5. **Independent evaluation**: `sci_eval.py` + `benchmarks/cases.json` with 10 cross-domain, cross-language cases and independent hand-written rubrics; `tests/test_planner.py` covers planner, scoring, filters, exports, manifest and eval.
-
-## Usage
+### Step A — 依赖自检（必做，先于一切检索）
 
 ```bash
-# Default: 1000 core-relevant unique papers, all public sources
-python3 sci_research.py "perovskite solar cell stability" --target 1000 --out-dir results/perovskite
-
-# Chinese / Russian / German / French natural-language queries
-python3 sci_research.py "固态电解质的锂离子电池研究进展" --target 1000 --out-dir results/ssb
-python3 sci_research.py "обучение с подкреплением" --target 1000 --out-dir results/rl
-python3 sci_research.py "Stabilität von Perowskit-Solarzellen" --target 100 --out-dir results/de_example
-
-# Filters and strict mode
-python3 sci_research.py "Alzheimer's disease biomarker" --year-from 2020 --open-access --target 500
-python3 sci_research.py "CRISPR off-target" --strict --source pubmed,europepmc --target 300
-
-# Quick exploratory run (small target)
-python3 sci_research.py "MXene supercapacitor electrodes" --limit 20 --source pubmed
-
-# Debug query plan only (offline, no network)
-python3 -c "import json, sci_research as s; print(json.dumps(s.plan_to_dict(s.build_query_plan('graph neural network drug discovery')), ensure_ascii=False, indent=2))"
-
-# Run tests
-python3 -m unittest discover -s tests -v
-
-# Benchmark (all cases; add --case-id ID for one/more)
-python3 sci_eval.py --case benchmarks/cases.json --case-id perovskite_stability --target 1000 --out-dir eval_out
-python3 sci_eval.py --case benchmarks/cases.json --all --target 1000 --out-dir eval_all
+python3 bootstrap.py            # 只检查：core / report / optional 三级清单
+python3 bootstrap.py --install  # 自动 pip 安装缺失的 Python 包
+python3 bootstrap.py --system   # 打印（root 下执行）apt/brew 安装命令
+python3 bootstrap.py --models   # 可选：下载多语 ONNX 模型与 tokenizer
 ```
 
-### CLI options
-- `--target N` (alias `--limit N`): target core-relevant unique papers (default 1000)
-- `--source`: `all` (default) or comma list: `pubmed, europepmc, openalex, semantic_scholar, crossref, openaire, arxiv, wos, scopus, springer_meta, springer_oa`
-- `--source-limit N`: override per-source fetch cap
-- `--out-dir DIR`: output directory
-- `--top N`: number of entries summarized in `results.md` (default 50)
-- `--full-md`: include all entries in `results.md`
-- `--strict`: require an abstract for every kept record
-- `--timeout SEC`: overall wall-clock budget (default 420)
-- `--no-expand`: disable stage-2 expanded recall
-- `--year-from YYYY` / `--year-to YYYY`: publication year filter
-- `--open-access`: keep only open-access records (PMC/OpenAlex/S2/Europe PMC OA flags)
-- `--no-cache`: do not write the optional local library cache
+- **core**（`Python>=3.10`、`requests`）缺失 → 检索无法运行，先修再继续，并把修复命令告诉用户。
+- **report**（`xelatex`+`ctex`、`pdftoppm`、`PyMuPDF`、TikZ 宏包、Noto CJK 字体）缺失 → 检索与文献库仍可用；若用户要成稿，先 `--install`，系统包按 `--system` 输出的命令请用户执行。
+- **optional**（`numpy`/`onnxruntime`/`tokenizers`/`pdfplumber`/`opencc`）缺失只降级：多语 OOV 语义回退、PDF 表格抽取不可用，其余照常。
+- 自检结果写进交付说明（"环境：Python 3.12 / XeLaTeX OK / 模型未装，多语回退降级"），不要假装齐全。
 
-### Output files
-- `results.json`: `{stats, results:[{rank, score, tier, core_title, core_total, facet_hits, score_components, title, authors, year, journal, doi, pmid, pmcid, arxiv_id, url, sources, times_cited, publication_type, open_access, oa_url, abstract, retrieved_at, ...}]}`
-- `results.csv`: standard bibliographic columns + identifiers + OA/provenance + abstracts
-- `results.md`: human-readable summary (query plan, source contribution table, top papers)
-- `results.bib`, `results.ris`, `results.csl.json`: BibTeX, RIS, CSL-JSON for Zotero/Mendeley/EndNote/Pandoc
-- `stats.json`: source status/contribution, tiers, facet coverage, year distribution, plan, filters
-- `manifest.json`: tool/version, query, plan, parameters, filters, summary, UTC timestamp, SHA-256 checksums
+### Step B — 两问前置（必问，除非用户已明确）
 
-## Configuration (optional)
+**在开始检索之前**，用 `interaction_ask` 一次性问清（无此工具时在正文里直接问，并给出默认值）：
 
-Create `~/.aut_sci_write/.env` or skill-local `.env` (never committed):
-- `NCBI_API_KEY`, `NCBI_EMAIL`, `NCBI_TOOL` — PubMed E-utilities higher rate limit
-- `OPENALEX_API_KEY`, `OPENALEX_EMAIL` — OpenAlex polite pool / key
-- `SEMANTIC_SCHOLAR_API_KEY` — Semantic Scholar higher rate limit
-- `CROSSREF_MAILTO` — Crossref polite pool & contact email in User-Agent
-- `WOS_API_KEY`, `SCOPUS_API_KEY` (+ `ELSEVIER_INSTTOKEN`), `SPRINGER_API_KEY`, `SPRINGER_OA_API_KEY` — key-gated sources (skipped cleanly when absent)
+| 问题 | 选项 |
+|---|---|
+| ① 要不要在检索后写报告？ | 只检索 + 建文献库（不写正文）／速览简报／标准综述／深度综述或专著 |
+| ② 报告计划引用多少篇文献？ | 70 ／ 100 ／ 200 ／ 300 ／ 1000（也允许用户自填任意篇数） |
 
-Without any API key, the public sources still run; rate-limited/failed sources are reported as `rate_limited`/`error` and do not abort the search.
+规则：
+- 用户已经说了（"写篇 200 篇引用的综述""只要文献，不要写"）→ **不要再问**，直接执行并复述你的理解。
+- 用户只说了"查文献"→ 仍要问①；②只在①不是"只检索"时才需要。
+- 用户拒答或要求直接开始 → 用默认值：**写标准综述、引用 100 篇**，并在开头一行声明该假设。
+- 把答案落盘，后续所有环节以它为准：`report_plan.py --cites N --genre G --json report_plan.json`。
 
-## Multilingual terminology pack
+### Step C — 换算预算（回答"能不能写完"）
 
-`multilingual/lexicon.json.gz` (2.3 MB, shipped) contains 33,195 canonical English academic terms / 245,065 translations built from Wikidata (CC0), English Wiktionary (CC BY-SA 3.0) and MUSE (CC BY-SA 3.0); each record carries source and confidence fields. The optional ONNX model and term embedding matrix are **not** shipped in git (see `multilingual/INSTALL.md` for download/rebuild); when absent, dictionary translation and English planning continue normally.
+```bash
+python3 report_plan.py --cites 200 --genre review --json report_plan.json
+```
 
-## Directory structure
+输出检索目标、候选池、精读队列、字数区间、章节/图数、核验批次与预计耗时；`warnings` 会在引用数不合理（<10、>600、目标 >6000、专著却只给 80 篇）时提示调整。**引用篇数不是文末数字，而是检索目标与写作规模的约束**：200 篇引用意味着约 1600 篇核心相关候选、约 2.6 万字、8 节、6 幅图。
+
+---
+
+## 1. 检索（证据入口）
+
+```bash
+python3 sci_research.py "<检索式>" --target 1000 --out-dir results/<slug>
+python3 sci_research.py "固态电解质的锂离子电池研究进展" --target 1000 --out-dir results/ssb
+python3 sci_research.py "Alzheimer's disease biomarker" --year-from 2020 --open-access --target 500
+python3 sci_research.py "MXene supercapacitor electrodes" --limit 20 --source pubmed   # 快速探路
+```
+
+- 查询规划由开放词表驱动（`lexicons/concepts.json`、`lexicons/zh_en.json`、`multilingual/lexicon.json.gz`），任意学科、任意语言；领域词包（`lexicons/domains/*.json`）只在 `activation_terms` 命中时合并，`--auto-lexicon` 会做 curator 预检并把激活词包写进 manifest。
+- 产出：`results.json` / `results.csv` / `results.md` / **`results.bib` / `results.ris` / `results.csl.json`** / `stats.json` / `manifest.json`（含每个文件的 SHA-256）。
+- 目标未达成时如实报告 `target_met: false` 与各源命中数，**不拿不相关记录凑数**。
+- 关键参数：`--target/--limit`、`--source`、`--source-limit`、`--out-dir`、`--top`、`--full-md`、`--strict`、`--timeout`（默认 420 s）、`--no-expand`、`--year-from/--year-to`、`--open-access`、`--no-cache`、`--auto-lexicon`。
+
+## 2. 文献库（每次都建，供人工核对）
+
+检索只是"捞回来"，**文献库才是可交付、可复核的资产**。任何 ≥20 条命中的检索都要建库：
+
+```bash
+python3 library.py ingest results/<slug>/results.json --run-id <slug>   # 按 DOI/PMID/arXiv/标题去重，跨检索累积
+python3 library.py list --query "plutonium" --year-from 2015 --limit 30  # 命令行速览
+python3 library.py show <ID>                                            # 摘要 + BibTeX + 元数据
+python3 library.py html --out library/library.html                      # 单文件离线浏览页（推荐交付）
+python3 library.py export --out library/all.bib   --format bib           # 全库 BibTeX
+python3 library.py export --out library/refs.bib  --format bib --status keep   # 只导出确定要引用的
+python3 library.py export --out library/refs.ris  --format ris
+python3 library.py export --out library/refs.csl.json --format csl
+python3 library.py export --out library/table.csv --format csv
+python3 library.py stats                                                # 年份/期刊/状态分布
+```
+
+**人工查看是流程的一部分，不是可选装饰**：
+
+1. 生成 `library.html` 后**把文件交给用户打开**（离线单文件，不发任何网络请求），页面支持按标题/摘要/作者/期刊/DOI 搜索、按年份/状态/星标过滤、展开摘要、复制单条 BibTeX、下载当前筛选结果的 `.bib`。
+2. 用户逐条核对后，用命令写回分诊结果：
+   ```bash
+   python3 library.py mark <ID> --status keep --star --note "有 0–15 cm 分层数据"
+   python3 library.py mark <ID> --status exclude --note "只有总活度，无剖面"
+   python3 library.py tag  <ID> --add 近源场
+   ```
+3. **报告只能引用 `keep` 的记录**：`export --status keep` 生成 `refs.bib`，写作阶段以它为唯一引用池；`inbox`/`maybe` 不得进正文。
+4. 每次重新入库或改分诊后重跑 `html`，让浏览页与库同步。
+
+## 3. 成稿流水线（用户要报告时）
+
+任务路由（只读当前需要的 1–2 个模块，不要通读）：
+
+| 任务 | 先读 | 再读 |
+|---|---|---|
+| 从零写论文/综述/书 | `references/02-story-and-structure.md` | `03`、`04`、`06` |
+| 证据综合/引用管理 | `references/01-evidence-and-citation.md` | `02`、`05` |
+| 润色、改写、中译英 | `references/03-language-and-revision.md` | `02` |
+| 画图/做表/图注 | `references/04-figures-and-tables.md` | `06` |
+| 机制图/TikZ/pgfplots | `references/07-tikz-visualization.md` | `04`、`assets/tikz-template.tex`、`scripts/tikz/` |
+| 专著可视化解读章 | `references/07-tikz-visualization.md` §7 | `02`、`04` |
+| 查引用/核对参考文献 | `references/01-evidence-and-citation.md` | `scripts/ref_verify.py` |
+| 自审稿/审稿回复 | `references/05-review-and-response.md` | `scripts/manuscript_audit.py`、`03`、`06` |
+
+### 八步
+
+1. **Intake**：确认文体、读者、语言、篇幅、目标格式；篇幅以 `report_plan.json` 的字数区间为准。
+2. **Evidence**：以 `refs.bib`（keep 池）为引用池，建 claim–evidence matrix（每条主张：支持/反驳/中性证据、强度、可引原句或页码）。缺证据的主张降级为假设或删除。
+3. **Story**：一句话 thesis（对象+矛盾+回答）→ 故事骨架（Discovery / Mechanism / Problem-solver / Contradiction / Field-map / Systematic review / Book synthesis）→ 章节表（读者问题、本章 claim、证据、图表、衔接）。**章节数、字数、图数对齐 `report_plan.json`**。
+4. **Draft**：每段五拍——claim → evidence（cite）→ interpretation → boundary/alternative → bridge。先写证据章，再写引言/讨论，最后摘要与标题。
+5. **Figures**：一图一结论，正文先提问再引图，caption 自包含（对象、方法、n、误差、来源）。机制图/框架图/路线图走 TikZ 子流程：图契约 → 按构造布局 → `python3 scripts/tikz/lint_tikz.py fig.tex`（静态+编译+缺字必须 0+几何重叠）→ `render_tikz.py` → **用 Read 打开 PNG 亲眼看** → 改到干净再交付。
+6. **Citation audit**：`python3 scripts/manuscript_audit.py draft.tex`（未定义引用、未引用条目、重复 key、缺 DOI、过度断言、章节字数）；`python3 scripts/ref_verify.py refs.bib --out ref_report.json` 逐条核 DOI/题名/年份。引用数偏离目标 ±10% 要说明原因。
+7. **Red team**：按 `05` 用三种视角审（证据/统计、领域专家、跨领域读者），冻结 Blocking/Major/Minor 后统一修改。
+8. **Export**：中文长文默认 LaTeX(ctex)+XeLaTeX 两遍编译；查 0 undefined citation、0 missing figure、目录页码、表格不溢出、`Missing character` 为 0、TikZ 图已目检。
+
+### 写作质量闸门（提交前 14 问）
+
+1. 标题是否说出问题/发现/对象？ 2. 摘要是否含背景张力→缺口→本文→关键数字→边界？ 3. 引言第 3–5 段是否给出具体 gap（不是"研究较少"）？ 4. 每个证据小节首句是否是可检验 claim？ 5. 图表是否都在正文被引用且图注自包含？ 6. 强结论是否标注证据等级与边界？ 7. 是否区分"无发现"与"没测"？ 8. 是否报告矛盾证据与失败案例？ 9. 机制是否标为 hypothesis？ 10. 引用是否一手、可核验、与 claim 对齐（有无引文漂移）？ 11. 是否删掉 AI 腔与空泛结语？ 12. 是否说明方法局限与外推边界？ 13. 结构图是否走完"图契约—构造布局—编译—看图"且缺字为 0？ 14. 可视化解读章是否一图一问、配足解读、可回溯到正文？
+
+## 4. 交付契约
+
+- **只要检索**：`results.json/.bib/.ris/.csl.json/.csv/.md` + `library/library.html` + `library/all.bib`（或按分诊导出的 `refs.bib`）+ 一句话说明检索式、日期、源状态、`target_met`。
+- **要报告**：`main.tex` + `main.pdf`（或 DOCX）+ `refs.bib` + `evidence_matrix.csv` + `review_report.md`（+ `response_letter.md`）；专著另附分章源文件与 TikZ `.tex`。
+- 任何交付都附"证据与限制摘要"：用了哪些源、纳排标准、哪些结论是推断、哪些仍空白。
+- 交付前确认：库内记录与正文引用一致；`library.html` 是重新生成的；没有把 `inbox` 记录写进正文。
+
+## 5. CLI 速查
+
+| 命令 | 用途 |
+|---|---|
+| `bootstrap.py [--install/--system/--models/--json]` | 依赖自检与安装 |
+| `report_plan.py --cites N --genre brief\|report\|review\|monograph` | 引用篇数 → 检索/写作预算 |
+| `sci_research.py "<query>" --target N --out-dir DIR` | 多源检索与导出 |
+| `library.py ingest/list/show/mark/tag/export/html/stats/runs` | 文献库全流程 |
+| `scripts/ref_verify.py refs.bib [--offline]` | DOI/题名/年份核验 |
+| `scripts/manuscript_audit.py draft.tex` | 引用与断言审计 |
+| `scripts/tikz/lint_tikz.py fig.tex` / `render_tikz.py` | TikZ 检查与渲染 |
+| `python3 -m unittest discover -s tests -v` | 全部离线测试 |
+| `sci_eval.py --case benchmarks/cases.json --all` | 检索基准评测 |
+
+## 6. 目录结构
 
 ```
 sci-research/
-├── SKILL.md
-├── README.md
-├── _meta.json
-├── sci_research.py          # main CLI + multi-source retrieval/ranking/exports
-├── research_planner.py      # domain-agnostic data-driven query planner
-├── research_exports.py      # BibTeX / RIS / CSL-JSON / manifest writers
-├── sci_multilingual.py      # multilingual lexicon + ONNX OOV fallback
-├── sci_eval.py              # independent rubric benchmark harness
-├── journal_db.json
-├── lexicons/
-│   ├── concepts.json        # 168 general concepts + synonyms (data-driven)
-│   └── zh_en.json           # 534 Chinese-English academic terms
-├── multilingual/
-│   ├── lexicon.json.gz      # unified multilingual terminology table (shipped)
-│   ├── lexicon_stats.json
-│   ├── INSTALL.md
-│   └── scripts/             # reproducible lexicon/embedding build pipeline
-├── benchmarks/cases.json    # 10 cross-domain/cross-lingual rubric cases
-├── tests/test_planner.py    # offline unit/regression tests
-└── docs/
-    ├── ACADEMIC_STANDARD.md # scholarly API/output standards checklist
-    └── V3_RELEASE_REPORT.md # optimization & validation report
+├── SKILL.md                     # 本文件：调用协议 + 全部工作流
+├── README.md                    # 面向使用者的说明与安装
+├── bootstrap.py                 # 依赖自检/安装/模型下载
+├── report_plan.py               # 引用篇数 → 预算
+├── sci_research.py              # 检索主程序（多源、排序、导出）
+├── research_planner.py          # 数据驱动查询规划
+├── research_exports.py          # BibTeX/RIS/CSL-JSON/manifest
+├── sci_multilingual.py          # 多语词表 + ONNX 回退
+├── library.py                   # 文献库：入库/分诊/导出/HTML
+├── sci_eval.py                  # 独立基准评测
+├── lexicon_curator.py           # 领域词包 gaps/validate/install
+├── lexicons/                    # concepts.json、zh_en.json、domains/*.json、schema
+├── multilingual/                # lexicon.json.gz、INSTALL.md、构建脚本（大模型不入库）
+├── references/01..07            # 写作/引用/图表/TikZ/审稿/导出规范
+├── assets/tikz-template.tex     # TikZ 起步模板
+├── scripts/manuscript_audit.py  # 引用/断言/字数审计
+├── scripts/ref_verify.py        # Crossref 核验
+├── scripts/tikz/                # lint / render / check_env + checkers
+├── tests/                       # 32 项离线测试（规划、导出、审计、库、TikZ）
+├── benchmarks/cases.json        # 10 个跨学科/跨语言评测用例
+└── docs/                        # 学术规范与版本报告
 ```
 
-## Data sources & scholarly use
+## 7. 配置、数据源与限制
 
-v3.0.1 source behavior: OpenAlex now requires a free API key for cursor paging beyond page 1, so the fetcher automatically uses classic `page=` pagination when no key is configured; Semantic Scholar tries the `/paper/search/bulk` endpoint first (1000 records per request) and falls back to paged search; OpenAIRE uses 10-record pages to avoid its slow large-page responses; Europe PMC 503 outages are isolated and reported. A polite contact is sent by default (`gxuzhanhong-netizen@users.noreply.github.com`, override with `CROSSREF_MAILTO`/`OPENALEX_EMAIL`/`NCBI_EMAIL`).
+**可选配置** `~/.aut_sci_write/.env` 或技能内 `.env`（不入库）：`NCBI_API_KEY/EMAIL/TOOL`、`OPENALEX_API_KEY/EMAIL`、`SEMANTIC_SCHOLAR_API_KEY`、`CROSSREF_MAILTO`、`WOS_API_KEY`、`SCOPUS_API_KEY`(+`ELSEVIER_INSTTOKEN`)、`SPRINGER_API_KEY`、`SPRINGER_OA_API_KEY`。无 key 也能跑，限流源会标 `rate_limited` 并隔离。
 
-All metadata comes from public scholarly APIs (PubMed/NCBI, Europe PMC, OpenAlex, Semantic Scholar, Crossref, OpenAIRE, arXiv; optional WoS/Scopus/Springer). Respect each provider's terms and rate limits; configure contact/API keys via `.env`, do not scrape paywalled full text, and verify bibliographic details against the DOI/publisher page before citing. Exports are generated only from retrieved metadata; no records are fabricated.
+**数据源行为**：OpenAlex 无 key 时用 `page=` 分页；Semantic Scholar 先试 `/paper/search/bulk` 再回退分页；OpenAIRE 用 10 条小页；Europe PMC 503 隔离；默认发礼貌 `mailto`（`CROSSREF_MAILTO` 等可覆盖）。所有元数据只来自公开学术 API，**不抓取付费全文、不编造记录**。
 
-## Limitations
+**限制**：召回受源可用性与查询宽度约束，窄主题可能真的不足 1000 篇（如实报 `target_met:false`）；共享 IP 易遇 429；词表对罕见词形退化为精确 token 或向量检索；`library.html` 是只读快照，分诊需用 `mark` 命令写回后重新生成。
 
-- Recall depends on source availability and query breadth. Very narrow topics may legitimately have <1000 papers in existence; the tool reports `target_met: false` and source hit counts honestly rather than padding with irrelevant records.
-- Public APIs may be rate-limited (HTTP 429) or temporarily unavailable (HTTP 503) from shared IPs; configure API keys/polite email or retry later.
-- Lexicon coverage is strong for canonical scientific nouns/terms; rare inflected forms or newly coined terms fall back to exact tokens / embedding retrieval.
+## 8. 与其他技能协作
+
+- `sheet/xlsx`：证据矩阵、文献计量表；`word/ppt/html`：其他交付格式。
+- `doubao-visualization`：回答内嵌图表；`TikZ` 系列技能的方法已并入 `references/07` + `scripts/tikz/`，不必再单独加载。
+- 来源与许可：见 `NOTICE.md`（TikZ 方法吸收自 `tikz`、`tikz-figure-code`、`thesis-figure-skill`；Nature 风格结构参考公开写作规范）。
+- 不编造文献/DOI/数据/审稿意见；引用标准法规必须给版本年份；用户材料与检索冲突时如实并列。
