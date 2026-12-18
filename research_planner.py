@@ -24,7 +24,7 @@ from pathlib import Path
 _DIR = Path(__file__).resolve().parent
 _LEX_DIR = _DIR / "lexicons"
 
-VERSION = "3.1"
+VERSION = "4.0"
 
 # ---------------------------------------------------------------------------
 # Generic academic vocabulary (domain independent)

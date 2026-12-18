@@ -36,7 +36,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
 
-VERSION = "3.1.0"
+VERSION = "4.0.0"
 DEFAULT_CONTACT_EMAIL = "gxuzhanhong-netizen@users.noreply.github.com"
 
 _SCRIPT_DIR = Path(__file__).parent

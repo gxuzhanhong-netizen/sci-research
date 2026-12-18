@@ -88,15 +88,17 @@ def check_python() -> list[dict]:
 
 
 def check_py_packages() -> tuple[list[dict], list[str]]:
+    import importlib.util
     rows, missing = [], []
     for mod, pip_name, tier, purpose in PY_PACKAGES:
-        try:
-            __import__(mod)
+        found = importlib.util.find_spec(mod) is not None
+        if found:
             status, detail = OK, "已安装"
-        except Exception:
+            if mod == "fitz":  # PyMuPDF 新旧导入名
+                detail = "已安装（PyMuPDF）"
+        else:
             status, detail = (MISS if tier != "optional" else WARN), "未安装"
-            if tier != "optional" or True:
-                missing.append(pip_name)
+            missing.append(pip_name)
         rows.append({"tier": tier, "name": f"python:{pip_name}", "status": status,
                      "detail": f"{detail}（{purpose}）", "fix": f"{PY} -m pip install --user {pip_name}"})
     return rows, missing
