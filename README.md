@@ -2,7 +2,7 @@
 
 > A general-purpose academic literature research skill: one question → ≥1000 core-relevant unique papers (default target), standards-oriented metadata, BibTeX/RIS/CSL-JSON exports and a reproducibility manifest.
 
-Private repository: `gxuzhanhong-netizen/sci-research` (successor of `sci-search` v2.2, rebuilt as a domain-agnostic skill).
+Open-source repository: [gxuzhanhong-netizen/sci-research](https://github.com/gxuzhanhong-netizen/sci-research) (successor of `sci-search` v2.2, rebuilt as a domain-agnostic skill).
 
 ## Why this new skill
 
@@ -96,4 +96,4 @@ sci-research/
 
 ## Data & licenses
 
-Multilingual lexicon built from Wikidata (CC0), English Wiktionary (CC BY-SA 3.0) and MUSE (CC BY-SA 3.0); see `multilingual/INSTALL.md`. Raw dumps (~560 MB), ONNX model (~113 MB) and embedding matrix (~24 MB) are excluded from git. Code released under MIT.
+Multilingual lexicon built from Wikidata (CC0), English Wiktionary (CC BY-SA 3.0) and MUSE (CC BY-SA 3.0); see `multilingual/INSTALL.md`. Raw dumps (~560 MB), ONNX model (~113 MB) and embedding matrix (~24 MB) are excluded from git. Code released under the [MIT License](LICENSE); the bundled multilingual terminology table is derived from CC0/CC BY-SA sources — see attribution above.

@@ -99,5 +99,5 @@
 
 ## 4. 交付与版本
 - 新技能：`sci-research` v3.0.0，`SKILL.md` / `README.md` / `_meta.json` / `docs/` 完整。
-- GitHub 私有仓库：`https://github.com/gxuzhanhong-netizen/sci-research`（默认分支 `main`，私有、不开源）。首次发布 commit `1aecc89`；本地发布目录 `/home/user/Doubao/chats/38461014804864514/sci-research-github/`。不含大模型/向量/原始下载/缓存，仅代码、词表、基准、测试、文档（26 个文件，约 2.7 MB）。
+- GitHub 仓库：`https://github.com/gxuzhanhong-netizen/sci-research`（默认分支 `main`；2026-12-18 起已开源，公开可见，MIT License）。首次发布 commit `1aecc89`；本地发布目录 `/home/user/Doubao/chats/38461014804864514/sci-research-github/`。不含大模型/向量/原始下载/缓存，仅代码、词表、基准、测试、文档（26 个文件，约 2.7 MB）。
 - 旧 `sci-search` 仓库与技能目录保持原状，不做破坏性改动。
