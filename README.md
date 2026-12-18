@@ -1,4 +1,4 @@
-# sci-research (v3.0)
+# sci-research (v3.0.1)
 
 > A general-purpose academic literature research skill: one question → ≥1000 core-relevant unique papers (default target), standards-oriented metadata, BibTeX/RIS/CSL-JSON exports and a reproducibility manifest.
 
@@ -51,6 +51,17 @@ python3 sci_eval.py --case benchmarks/cases.json --all --target 1000 --out-dir e
 | `results.csl.json` | CSL-JSON |
 | `stats.json` | source contribution, tiers, facet coverage, year distribution, plan, filters |
 | `manifest.json` | version, query/plan/parameters, UTC timestamp, SHA-256 of every artifact |
+
+## Data-source reliability (v3.0.1)
+
+- **Semantic Scholar**: prefers the `/graph/v1/paper/search/bulk` endpoint (up to 1000 records/request, much less 429-prone than paged search), with automatic fallback to `/paper/search`.
+- **OpenAlex**: cursor paging beyond page 1 now requires a free API key; without `OPENALEX_API_KEY` the client automatically uses classic `page=` pagination (first 10k results) and sends a polite `mailto`.
+- **Crossref**: always sends a polite `mailto` and works without registration; `CROSSREF_MAILTO` overrides the default contact.
+- **OpenAIRE**: switched to 10-record pages (large 50–100 record pages can take 1–2 minutes each on the public endpoint), with bounded parallelism and overall deadline.
+- **Europe PMC**: retries and reports upstream 503 cleanly without blocking other sources.
+- **PubMed**: default `tool=sci-research`, polite contact email always sent.
+
+Validation (2026-12-18, query `plutonium soil depth profile`, target=1000, deadline=145 s): unique **3940**, core-relevant **1434**, **TARGET MET** in 147.9 s. Sources: PubMed 617, OpenAlex 1600, Semantic Scholar 1000, Crossref 1598, OpenAIRE 270, arXiv 1; Europe PMC was upstream 503; WoS/Scopus/Springer skipped (no API key). This restored core-relevant recall from 698 to 1434 without adding domain-specific keyword privileges.
 
 ## Academic-platform standards
 

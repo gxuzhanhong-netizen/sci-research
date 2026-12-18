@@ -97,7 +97,23 @@
 4. 代码仍保留通用中英翻译词表中的常规词条（例如某些环境/地学术语），它们仅用于任意中文查询翻译，不构成检索加权或领域特权；`concepts.json` 与规划/检索代码已由单测保证不含特定主题特权。
 5. 多语言 ONNX 模型（113 MB）与术语向量矩阵（24 MB）、原始词典 JSONL（约 560 MB）不入 Git，仅保留构建脚本与 2.3 MB 压缩术语表；见 `multilingual/INSTALL.md`。未安装向量模型的纯净克隆仍可完成词典翻译与检索；德语 `Boden` 等多义词的上下文消歧依赖可选向量模型（有模型时 `Plutonium im Boden → plutonium soil`，无模型时词表按最高置信度回退为 `bed`，单测验证不崩溃并保留 `plutonium`）。
 
+## v3.0.1 数据源修复（2026-12-18）
+
+问题：v3.0 在 2026-12-18 的钚-土壤检索中出现 OpenAlex/Crossref 429、Semantic Scholar 429、OpenAIRE 超时、Europe PMC 503，唯一文献降至 823、核心相关 698。
+
+修复内容：
+- Semantic Scholar 优先调用 `/graph/v1/paper/search/bulk`（单次最多 1000 条、低限流），失败时回退分页接口；实测单次返回 1000 条、2.2 秒。
+- OpenAlex 新政策要求 cursor 翻页必须有 API key；无 key 时自动改用 `page=` 分页（实测可抓取 1600 条），并降低请求失败时的分页噪音。
+- Crossref 默认携带礼貌 `mailto`，实测抓取 1598 条。
+- OpenAIRE 使用 10 条小分页、6 路并发并受总 deadline 限制，实测抓取 270 条。
+- 默认 `mailto`/联系邮箱改为项目公开 noreply 地址，仍可由环境变量覆盖；PubMed `tool` 默认改为 `sci-research`。
+- Europe PMC 仍为上游 503（服务端暂时不可用），客户端保留重试并隔离错误，不阻塞其他源。
+
+复测（`plutonium soil depth profile`，target=1000，timeout=145）：唯一的 **3940**，核心相关 **1434**，**TARGET MET**，耗时 147.9 秒；各源 PubMed 617、OpenAlex 1600、Semantic Scholar 1000、Crossref 1598、OpenAIRE 270、arXiv 1。核心相关量从 698 恢复到 1434（v2.1 为 1672），且未重新引入任何特定主题关键词特权。
+
+开源同义词/词向量模型调研见 `docs/SYNONYM_MODELS.md`。
+
 ## 4. 交付与版本
-- 新技能：`sci-research` v3.0.0，`SKILL.md` / `README.md` / `_meta.json` / `docs/` 完整。
+- 新技能：`sci-research` v3.0.1，`SKILL.md` / `README.md` / `_meta.json` / `docs/` 完整。
 - GitHub 仓库：`https://github.com/gxuzhanhong-netizen/sci-research`（默认分支 `main`；2026-12-18 起已开源，公开可见，MIT License）。首次发布 commit `1aecc89`；本地发布目录 `/home/user/Doubao/chats/38461014804864514/sci-research-github/`。不含大模型/向量/原始下载/缓存，仅代码、词表、基准、测试、文档（26 个文件，约 2.7 MB）。
 - 旧 `sci-search` 仓库与技能目录保持原状，不做破坏性改动。

@@ -38,9 +38,11 @@ triggers:
   - impact factor
 ---
 
-# Sci Research (sci-research) — v3.0
+# Sci Research (sci-research) — v3.0.1
 
 **One general research question in any discipline and any supported language → ≥1000 core-relevant unique papers per call (default `--target 1000`), with reference-manager-ready exports and a reproducible manifest.**
+
+v3.0.1 (2026-12-18) fixes scholarly data-source reliability: Semantic Scholar bulk endpoint + paged fallback, OpenAlex page-based paging without an API key, default polite `mailto` for OpenAlex/Crossref/NCBI, and tuned OpenAIRE paging.
 
 This skill is the general-purpose successor of `sci-search` v2.2. It keeps the reliable multi-source scholarly retrieval core but removes domain-specific keyword privileges: query planning is driven by open, replaceable lexicon data (`lexicons/concepts.json`, `lexicons/zh_en.json`) and a general multilingual terminology layer (`multilingual/lexicon.json.gz` + optional ONNX sentence-embedding fallback).
 
@@ -167,6 +169,8 @@ sci-research/
 ```
 
 ## Data sources & scholarly use
+
+v3.0.1 source behavior: OpenAlex now requires a free API key for cursor paging beyond page 1, so the fetcher automatically uses classic `page=` pagination when no key is configured; Semantic Scholar tries the `/paper/search/bulk` endpoint first (1000 records per request) and falls back to paged search; OpenAIRE uses 10-record pages to avoid its slow large-page responses; Europe PMC 503 outages are isolated and reported. A polite contact is sent by default (`gxuzhanhong-netizen@users.noreply.github.com`, override with `CROSSREF_MAILTO`/`OPENALEX_EMAIL`/`NCBI_EMAIL`).
 
 All metadata comes from public scholarly APIs (PubMed/NCBI, Europe PMC, OpenAlex, Semantic Scholar, Crossref, OpenAIRE, arXiv; optional WoS/Scopus/Springer). Respect each provider's terms and rate limits; configure contact/API keys via `.env`, do not scrape paywalled full text, and verify bibliographic details against the DOI/publisher page before citing. Exports are generated only from retrieved metadata; no records are fabricated.
 

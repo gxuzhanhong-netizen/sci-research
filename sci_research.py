@@ -36,7 +36,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
 
-VERSION = "3.0"
+VERSION = "3.0.1"
+DEFAULT_CONTACT_EMAIL = "gxuzhanhong-netizen@users.noreply.github.com"
 
 _SCRIPT_DIR = Path(__file__).parent
 JOURNAL_DB_PATH = _SCRIPT_DIR / "journal_db.json"
@@ -70,7 +71,7 @@ def default_data_dir() -> Path:
 
 LIBRARY_PATH = default_data_dir() / "library.json"
 RATE_LIMIT_DELAY = 0.35
-USER_AGENT = "sci-research/3.0 (open scholarly metadata retrieval; mailto:research@example.org)"
+USER_AGENT = f"sci-research/{VERSION} (open scholarly metadata retrieval; mailto:{DEFAULT_CONTACT_EMAIL})"
 
 
 def _parse_env_file(path: Path) -> dict:
@@ -294,7 +295,7 @@ def _user_agent() -> str:
     """Polite scholarly User-Agent carrying a contact address when configured."""
     try:
         contact = (get_config_value('CROSSREF_MAILTO') or get_config_value('OPENALEX_EMAIL')
-                   or get_config_value('NCBI_EMAIL') or 'research@example.org')
+                   or get_config_value('NCBI_EMAIL') or DEFAULT_CONTACT_EMAIL)
     except Exception:
         contact = 'research@example.org'
     return f"sci-research/{VERSION} (open scholarly metadata retrieval; mailto:{contact})"
@@ -492,8 +493,8 @@ class PubmedFetcher(BaseFetcher):
 
     def __init__(self):
         self.api_key = get_config_value("NCBI_API_KEY")
-        self.email = get_config_value("NCBI_EMAIL")
-        self.tool = get_config_value("NCBI_TOOL", "sci-search")
+        self.email = get_config_value("NCBI_EMAIL") or DEFAULT_CONTACT_EMAIL
+        self.tool = get_config_value("NCBI_TOOL", "sci-research")
 
     def _params(self, params: dict) -> dict:
         payload = dict(params)
@@ -774,7 +775,7 @@ class OpenAlexFetcher(BaseFetcher):
 
     def __init__(self):
         self.api_key = get_config_value('OPENALEX_API_KEY')
-        self.email = get_config_value('OPENALEX_EMAIL') or get_config_value('CROSSREF_MAILTO')
+        self.email = get_config_value('OPENALEX_EMAIL') or get_config_value('CROSSREF_MAILTO') or DEFAULT_CONTACT_EMAIL
 
     def search(self, plan, max_results=1000, strict=False, deadline=None, status=None):
         query = build_source_query(plan, 'openalex')
@@ -790,16 +791,24 @@ class OpenAlexFetcher(BaseFetcher):
         papers = []
         cursor = '*'
         page = 0
+        # OpenAlex now requires a free API key for cursor paging past page 1.
+        # Without a key, classic page= paging still works for the first 10k results.
+        use_cursor = bool(self.api_key)
         while len(papers) < max_results and _deadline_left(deadline) > 5:
             page += 1
-            params['cursor'] = cursor
+            if use_cursor:
+                params['cursor'] = cursor
+            else:
+                params.pop('cursor', None)
+                params['page'] = page
             url = self.API_URL + '?' + urllib.parse.urlencode(params)
             try:
                 data = json.loads(http_get(url, timeout=45, retries=2, backoff=3).decode('utf-8'))
             except FetchError as e:
-                if status and page == 1:
-                    status.status = 'rate_limited' if e.status_code == 429 else 'error'
-                    status.message = str(e)[:160]
+                if status:
+                    if page == 1:
+                        status.status = 'rate_limited' if e.status_code == 429 else 'error'
+                    status.message = (f'partial page {page - 1}: ' if page > 1 else '') + str(e)[:150]
                 break
             if page == 1 and status:
                 try:
@@ -851,8 +860,11 @@ class OpenAlexFetcher(BaseFetcher):
                     'oa_url': oa_url,
                 }
                 papers.append(paper)
-            cursor = data.get('meta', {}).get('next_cursor')
-            if not cursor:
+            if use_cursor:
+                cursor = data.get('meta', {}).get('next_cursor')
+                if not cursor:
+                    break
+            elif len(results) < int(params.get('per_page', 200)):
                 break
         return papers
 
@@ -860,31 +872,79 @@ class OpenAlexFetcher(BaseFetcher):
 class SemanticScholarFetcher(BaseFetcher):
     name = 'semantic_scholar'
     API_URL = "https://api.semanticscholar.org/graph/v1/paper/search"
+    BULK_API_URL = "https://api.semanticscholar.org/graph/v1/paper/search/bulk"
 
     def __init__(self):
         self.api_key = get_config_value('SEMANTIC_SCHOLAR_API_KEY')
 
-    def search(self, plan, max_results=1000, strict=False, deadline=None, status=None):
-        query = build_source_query(plan, 'semantic_scholar')
+    @staticmethod
+    def _parse_item(item: dict) -> dict:
+        ext = item.get('externalIds') or {}
+        oa_pdf = item.get('openAccessPdf') or {}
+        authors = [a.get('name', '') for a in (item.get('authors') or []) if isinstance(a, dict) and a.get('name')]
+        doi = ext.get('DOI', '') or ''
+        pub_types = item.get('publicationTypes') or []
+        return {
+            'source': 'semantic_scholar',
+            'sources': ['semantic_scholar'],
+            's2_id': item.get('paperId', ''),
+            'title': item.get('title') or '',
+            'authors': authors,
+            'year': str(item.get('year', '') or ''),
+            'journal': item.get('venue', '') or '',
+            'url': item.get('url') or (f'https://doi.org/{doi}' if doi else ''),
+            'doi': doi,
+            'pmid': str(ext.get('PubMed', '') or ''),
+            'arxiv_id': str(ext.get('ArXiv', '') or ''),
+            'abstract': item.get('abstract') or '',
+            'times_cited': item.get('citationCount', ''),
+            'publication_type': ', '.join(pub_types),
+            'open_access': bool(oa_pdf.get('url')) if isinstance(oa_pdf, dict) else False,
+            'oa_url': oa_pdf.get('url', '') if isinstance(oa_pdf, dict) else '',
+        }
+
+    def _search_bulk(self, query, max_results, deadline, status, headers):
+        """Bulk search endpoint: returns up to 1000 records per request and is much
+        less sensitive to the 429s that affect the per-page /paper/search endpoint."""
+        papers = []
+        token = None
+        fields = 'title,authors,year,venue,externalIds,abstract,citationCount,url,publicationTypes,openAccessPdf'
+        while len(papers) < max_results and _deadline_left(deadline) > 5:
+            params = {'query': query, 'fields': fields}
+            if token:
+                params['token'] = token
+            url = self.BULK_API_URL + '?' + urllib.parse.urlencode(params)
+            data = json.loads(http_get(url, headers=headers, timeout=35, retries=2, backoff=4).decode('utf-8'))
+            if status and token is None:
+                try:
+                    status.hit_count = int(data.get('total', 0))
+                except Exception:
+                    pass
+            items = data.get('data', []) or []
+            if not items:
+                break
+            for item in items:
+                if len(papers) >= max_results:
+                    break
+                if not (item.get('title') or '').strip():
+                    continue
+                papers.append(self._parse_item(item))
+            token = data.get('token')
+            if not token:
+                break
+        return papers
+
+    def _search_paged(self, query, max_results, deadline, status, headers):
         papers = []
         limit = 100
         offset = 0
-        headers = {'Accept': 'application/json'}
-        if self.api_key:
-            headers['x-api-key'] = self.api_key
         while len(papers) < min(max_results, 1000) and _deadline_left(deadline) > 5:
             params = {
                 'query': query, 'limit': min(limit, max_results - len(papers)), 'offset': offset,
                 'fields': 'title,authors,year,venue,externalIds,abstract,citationCount,url,publicationTypes,openAccessPdf',
             }
             url = self.API_URL + '?' + urllib.parse.urlencode(params)
-            try:
-                data = json.loads(http_get(url, headers=headers, timeout=30, retries=2, backoff=4).decode('utf-8'))
-            except FetchError as e:
-                if status and not papers:
-                    status.status = 'rate_limited' if e.status_code == 429 else 'error'
-                    status.message = str(e)[:160]
-                break
+            data = json.loads(http_get(url, headers=headers, timeout=20, retries=0, backoff=2).decode('utf-8'))
             if status and offset == 0:
                 try:
                     status.hit_count = int(data.get('total', 0))
@@ -894,36 +954,41 @@ class SemanticScholarFetcher(BaseFetcher):
             if not items:
                 break
             for item in items:
-                title = item.get('title') or ''
-                if not title:
+                if not (item.get('title') or '').strip():
                     continue
-                authors = [a.get('name', '') for a in item.get('authors', []) if a.get('name')]
-                ext = item.get('externalIds') or {}
-                doi = ext.get('DOI', '') or ''
-                oa_pdf = item.get('openAccessPdf') or {}
-                papers.append({
-                    'source': 'semantic_scholar',
-                    'sources': ['semantic_scholar'],
-                    's2_id': item.get('paperId', ''),
-                    'title': title,
-                    'authors': authors,
-                    'year': str(item.get('year', '') or ''),
-                    'journal': item.get('venue', '') or '',
-                    'url': item.get('url') or (f'https://doi.org/{doi}' if doi else ''),
-                    'doi': doi,
-                    'pmid': str(ext.get('PubMed', '') or ''),
-                    'arxiv_id': str(ext.get('ArXiv', '') or ''),
-                    'abstract': item.get('abstract') or '',
-                    'times_cited': item.get('citationCount', ''),
-                    'publication_type': ', '.join(item.get('publicationTypes') or []),
-                    'open_access': bool(oa_pdf.get('url')),
-                    'oa_url': oa_pdf.get('url', ''),
-                })
+                papers.append(self._parse_item(item))
             offset += len(items)
             if len(items) < limit:
                 break
-            time.sleep(0.5)
         return papers
+
+    def search(self, plan, max_results=1000, strict=False, deadline=None, status=None):
+        query = build_source_query(plan, 'semantic_scholar')
+        headers = {'Accept': 'application/json'}
+        if self.api_key:
+            headers['x-api-key'] = self.api_key
+        bulk_err = None
+        try:
+            papers = self._search_bulk(query, max_results, deadline, status, headers)
+            if papers:
+                return papers
+        except Exception as e:
+            bulk_err = e
+        # Fallback to the classic paged endpoint (often 429, but works with an API key
+        # or when the bulk endpoint is temporarily unavailable).
+        try:
+            papers = self._search_paged(query, max_results, deadline, status, headers)
+            if papers:
+                return papers
+        except Exception as e:
+            if status:
+                status.status = 'rate_limited' if getattr(e, 'status_code', 0) == 429 or getattr(bulk_err, 'status_code', 0) == 429 else 'error'
+                status.message = str(e)[:160]
+            return []
+        if bulk_err and status:
+            status.status = 'rate_limited' if getattr(bulk_err, 'status_code', 0) == 429 else 'error'
+            status.message = str(bulk_err)[:160]
+        return []
 
 
 class CrossrefFetcher(BaseFetcher):
@@ -931,7 +996,7 @@ class CrossrefFetcher(BaseFetcher):
     API_URL = "https://api.crossref.org/works"
 
     def __init__(self):
-        self.mailto = get_config_value('CROSSREF_MAILTO') or get_config_value('OPENALEX_EMAIL')
+        self.mailto = get_config_value('CROSSREF_MAILTO') or get_config_value('OPENALEX_EMAIL') or DEFAULT_CONTACT_EMAIL
 
     def search(self, plan, max_results=1000, strict=False, deadline=None, status=None):
         query = build_source_query(plan, 'crossref')
@@ -1024,9 +1089,9 @@ class OpenAIREFetcher(BaseFetcher):
 
     def search(self, plan, max_results=1000, strict=False, deadline=None, status=None):
         query = build_source_query(plan, 'openaire')
-        page_size = 50
+        page_size = 10
 
-        def fetch_page(page: int, timeout: int = 20):
+        def fetch_page(page: int, timeout: int = 15):
             params = {'keywords': query, 'format': 'json', 'size': page_size, 'page': page}
             raw = http_get(self.API_URL + '?' + urllib.parse.urlencode(params), timeout=timeout,
                            retries=1, backoff=1.5)
@@ -1048,10 +1113,10 @@ class OpenAIREFetcher(BaseFetcher):
             total_n = 0
         if status:
             status.hit_count = total_n
-        pages_total = min(int(math.ceil(min(total_n or max_results, max_results) / page_size)), 20)
+        pages_total = min(int(math.ceil(min(total_n or max_results, max_results) / page_size)), 40)
         pages_data = {1: first}
         if pages_total > 1:
-            with ThreadPoolExecutor(max_workers=8) as pool:
+            with ThreadPoolExecutor(max_workers=6) as pool:
                 futs = {pool.submit(fetch_page, p): p for p in range(2, pages_total + 1)}
                 for fut in as_completed(futs):
                     p = futs[fut]
