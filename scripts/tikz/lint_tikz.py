@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""lint_tikz.py — one-stop TikZ figure checker bundled with sci-report.
+"""lint_tikz.py — one-stop TikZ figure checker bundled with sci-research.
 
 Pipeline:
   1. tikz-validator.py      static micro-slope / overflow / collision / direction
@@ -77,7 +77,7 @@ def main() -> int:
     except Exception:
         pass
 
-    ap = argparse.ArgumentParser(description="TikZ figure lint bundled with sci-report")
+    ap = argparse.ArgumentParser(description="TikZ figure lint bundled with sci-research")
     ap.add_argument("tex", help="figure .tex file")
     ap.add_argument("--keep", action="store_true", help="keep .wrap.tex / .lint.png")
     args = ap.parse_args()

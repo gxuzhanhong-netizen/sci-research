@@ -135,7 +135,7 @@ def check_one(rec: dict, session: requests.Session, mailto: str, offline: bool) 
     url = "https://api.crossref.org/works/" + quote(doi, safe="/")
     try:
         r = session.get(url, params={"mailto": mailto}, timeout=20,
-                        headers={"User-Agent": f"sci-report ref_verify (mailto:{mailto})"})
+                        headers={"User-Agent": f"sci-research ref_verify (mailto:{mailto})"})
     except Exception as e:
         return {**base, "status": "unresolved", "issues": [f"network error: {e}"]}
     if r.status_code == 404:
