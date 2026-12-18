@@ -1,0 +1,318 @@
+{
+  "description": "Cross-domain, cross-lingual benchmark for sci-research v3. Each case has an independent hand-written rubric; no domain receives special treatment.",
+  "version": "3.0",
+  "cases": [
+    {
+      "id": "perovskite_stability",
+      "language": "zh",
+      "query": "钙钛矿太阳能电池的稳定性研究",
+      "english_query": "perovskite solar cell stability",
+      "rubric": {
+        "required": [
+          {
+            "name": "perovskite",
+            "regex": "perovskite"
+          },
+          {
+            "name": "solar_cell",
+            "regex": "solar cell|solar cells|photovoltaic|solar device|solar panel|solar module"
+          }
+        ],
+        "facets": [
+          {
+            "name": "stability",
+            "regex": "stabilit|stable|durab|degrad|aging|ageing|moisture|thermal"
+          },
+          {
+            "name": "efficiency",
+            "regex": "efficien|power conversion|pce|performance|hysteresis"
+          },
+          {
+            "name": "passivation_interface",
+            "regex": "passivat|interface|defect|additive|encapsulat|composition|bandgap|tolerance|grain boundary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "crispr_off_target",
+      "language": "en",
+      "query": "CRISPR gene editing off-target effects",
+      "english_query": "CRISPR gene editing off-target effects",
+      "rubric": {
+        "required": [
+          {
+            "name": "crispr",
+            "regex": "crispr|cas9|cas12|cas13|base editing|prime editing|sgrna|guide rna|gene editing|genome editing"
+          },
+          {
+            "name": "off_target",
+            "regex": "off[- ]target|off target|unintended|mispriming|specificity"
+          }
+        ],
+        "facets": [
+          {
+            "name": "specificity",
+            "regex": "specificity|fidelity|mismatch|sgrna|guide rna|design"
+          },
+          {
+            "name": "delivery",
+            "regex": "delivery|nanoparticle|vector|ribonucleoprotein|rnp|in vivo"
+          },
+          {
+            "name": "assay",
+            "regex": "sequencing|assay|detection|screen|discovery|genome-wide|cast-seq|guide-seq"
+          }
+        ]
+      }
+    },
+    {
+      "id": "transformer_attention",
+      "language": "en",
+      "query": "transformer attention mechanism",
+      "english_query": "transformer attention mechanism",
+      "rubric": {
+        "required": [
+          {
+            "name": "transformer",
+            "regex": "transformer|self-attention|attention mechanism|multi-head attention|attention layer|attention model"
+          }
+        ],
+        "facets": [
+          {
+            "name": "efficiency",
+            "regex": "efficient|complexity|long sequence|sparse|linear attention|memory"
+          },
+          {
+            "name": "application",
+            "regex": "vision|language|translation|speech|classification|segmentation|generation"
+          },
+          {
+            "name": "architecture",
+            "regex": "architecture|layer|encoder|decoder|head|position|embedding|pretrain"
+          }
+        ]
+      }
+    },
+    {
+      "id": "microplastics_drinking_water",
+      "language": "en",
+      "query": "microplastics detection in drinking water",
+      "english_query": "microplastics detection in drinking water",
+      "rubric": {
+        "required": [
+          {
+            "name": "microplastics",
+            "regex": "microplastic|micro-plastic|nanoplastic|microplastics"
+          },
+          {
+            "name": "drinking_water",
+            "regex": "drinking water|tap water|potable water|bottled water|drinking-water|water treatment"
+          }
+        ],
+        "facets": [
+          {
+            "name": "detection",
+            "regex": "detect|quantif|identif|analys|spectroscop|pyrolysis|raman|ftir|μ-ftir|micro-raman"
+          },
+          {
+            "name": "removal",
+            "regex": "removal|treatment|filtration|membrane|adsorption|degradation|elimination"
+          },
+          {
+            "name": "health",
+            "regex": "health|toxicity|exposure|intake|risk|human"
+          }
+        ]
+      }
+    },
+    {
+      "id": "solid_state_electrolyte",
+      "language": "zh",
+      "query": "固态电解质的锂离子电池研究进展",
+      "english_query": "solid-state electrolyte lithium-ion battery",
+      "rubric": {
+        "required": [
+          {
+            "name": "solid_electrolyte",
+            "regex": "solid[- ]state electrolyte|solid electrolyte|sulfide electrolyte|oxide electrolyte|polymer electrolyte|solid-state battery"
+          },
+          {
+            "name": "lithium_battery",
+            "regex": "lithium|li-ion|li ion|battery|batteries"
+          }
+        ],
+        "facets": [
+          {
+            "name": "conductivity",
+            "regex": "ionic conductivity|conductivity|ion transport|transference|diffusion"
+          },
+          {
+            "name": "interface",
+            "regex": "interface|interfacial|sei|dendrite|stability|compatibility"
+          },
+          {
+            "name": "design",
+            "regex": "synthesis|doping|design|fabrication|characterization|structure|density"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ocean_acidification_coral",
+      "language": "zh",
+      "query": "海洋酸化对珊瑚礁的影响",
+      "english_query": "ocean acidification coral reef",
+      "rubric": {
+        "required": [
+          {
+            "name": "ocean_acidification",
+            "regex": "ocean acidification|seawater acidification|marine acidification|acidified seawater|elevated co2|high co2|low ph|ocean carbon"
+          },
+          {
+            "name": "coral",
+            "regex": "coral|corals|scleractinian|reef-building|stony coral"
+          }
+        ],
+        "facets": [
+          {
+            "name": "calcification",
+            "regex": "calcification|skeletal|aragonite|growth rate|net calcification"
+          },
+          {
+            "name": "bleaching",
+            "regex": "bleach|symbiodini|zooxanthellae|thermal stress|heat stress|warming"
+          },
+          {
+            "name": "reef",
+            "regex": "reef|community|ecosystem|biodiversity|recruitment|structure"
+          }
+        ]
+      }
+    },
+    {
+      "id": "alzheimers_biomarker",
+      "language": "en",
+      "query": "Alzheimer's disease biomarker",
+      "english_query": "Alzheimer's disease biomarker",
+      "rubric": {
+        "required": [
+          {
+            "name": "alzheimer",
+            "regex": "alzheimer|amyloid|tau pathology|tau protein|ad biomarker"
+          },
+          {
+            "name": "biomarker",
+            "regex": "biomarker|biomarkers|diagnostic marker|prognostic marker|plasma|csf|cerebrospinal|pet imaging|neurofilament"
+          }
+        ],
+        "facets": [
+          {
+            "name": "diagnosis",
+            "regex": "diagnos|detection|early|classification|prediction|accuracy|sensitivity"
+          },
+          {
+            "name": "pathology",
+            "regex": "amyloid|tau|neurodegener|atrophy|neurofilament|apoe|astrogliosis|synuclein"
+          },
+          {
+            "name": "assay",
+            "regex": "assay|elisa|immunoassay|mass spectrometry|simoa|quanterix|ultrasensitive|platform"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mxene_supercapacitor",
+      "language": "en",
+      "query": "MXene supercapacitor electrodes",
+      "english_query": "MXene supercapacitor electrodes",
+      "rubric": {
+        "required": [
+          {
+            "name": "mxene",
+            "regex": "mxene|mxenes|ti3c2|ti3c2tx|transition metal carbide"
+          },
+          {
+            "name": "supercapacitor",
+            "regex": "supercapacitor|supercapacitors|ultracapacitor|electrochemical capacitor|energy storage"
+          }
+        ],
+        "facets": [
+          {
+            "name": "capacitance",
+            "regex": "capacitance|specific capacitance|energy density|power density|cycling|rate capability"
+          },
+          {
+            "name": "electrolyte",
+            "regex": "electrolyte|ionic liquid|aqueous|gel|polymer electrolyte|potential window"
+          },
+          {
+            "name": "synthesis",
+            "regex": "synthesis|etching|delamination|free-standing|film|electrode|composite"
+          }
+        ]
+      }
+    },
+    {
+      "id": "llm_reasoning",
+      "language": "en",
+      "query": "large language model reasoning",
+      "english_query": "large language model reasoning",
+      "rubric": {
+        "required": [
+          {
+            "name": "llm",
+            "regex": "large language model|large language models|llm|llms|foundation model|language model"
+          },
+          {
+            "name": "reasoning",
+            "regex": "reasoning|chain[- ]of[- ]thought|chain of thought|deduction|logical|problem solving|inference|mathematical reasoning"
+          }
+        ],
+        "facets": [
+          {
+            "name": "benchmark",
+            "regex": "benchmark|evaluation|dataset|accuracy|experiment|performance"
+          },
+          {
+            "name": "method",
+            "regex": "prompt|fine-tuning|finetun|reinforcement|scratchpad|self-consistency|tree of thought|verifier|agent"
+          },
+          {
+            "name": "planning",
+            "regex": "planning|tool|multi-step|step-by-step|self-reflection|in-context|in context"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reinforcement_learning_ru",
+      "language": "ru",
+      "query": "обучение с подкреплением",
+      "english_query": "reinforcement learning",
+      "rubric": {
+        "required": [
+          {
+            "name": "reinforcement_learning",
+            "regex": "reinforcement learning|reinforcement-learning|policy gradient|q-learning|deep q|markov decision process|actor-critic|rl agent"
+          }
+        ],
+        "facets": [
+          {
+            "name": "algorithm",
+            "regex": "policy|value function|q-learning|actor|critic|exploration|reward shaping|model-based"
+          },
+          {
+            "name": "application",
+            "regex": "robot|game|control|autonomous|planning|navigation|recommendation|resource|energy"
+          },
+          {
+            "name": "evaluation",
+            "regex": "convergence|sample efficiency|stability|benchmark|simulation|performance|training"
+          }
+        ]
+      }
+    }
+  ]
+}

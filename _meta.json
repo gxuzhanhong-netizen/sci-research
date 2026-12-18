@@ -1,0 +1,29 @@
+{
+  "name": "sci-research",
+  "display_name": "Sci Research",
+  "version": "3.0.0",
+  "description": "General academic literature discovery and evidence retrieval. Data-driven domain-agnostic query planning across 15+ languages, multi-source scholarly metadata retrieval (PubMed, Europe PMC, OpenAlex, Semantic Scholar, Crossref, OpenAIRE, arXiv; optional WoS/Scopus/Springer), standards-oriented metadata and BibTeX/RIS/CSL-JSON exports, default target 1000 core-relevant unique papers per query.",
+  "author": "gxuzhanhong-netizen",
+  "license": "MIT",
+  "capabilities": [
+    "search",
+    "domain_agnostic_query_planning",
+    "multilingual_translation",
+    "semantic_fallback",
+    "recall_expansion",
+    "relevance_ranking",
+    "dedupe_merge",
+    "provenance_tracking",
+    "bibtex_export",
+    "ris_export",
+    "csl_json_export",
+    "reproducible_manifest",
+    "evaluation"
+  ],
+  "scripts": {
+    "search": "python3 sci_research.py",
+    "eval": "python3 sci_eval.py",
+    "tests": "python3 -m unittest discover -s tests -v"
+  },
+  "requires": ["Python 3.10+", "requests (optional)", "numpy/onnxruntime/tokenizers (optional for OOV fallback)"]
+}

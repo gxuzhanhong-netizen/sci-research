@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.multilingual_raw/
+multilingual/raw/
+multilingual/models/
+multilingual/embeddings/
+sci_research_results/
+results/
+*.log
+.DS_Store

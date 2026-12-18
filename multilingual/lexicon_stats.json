@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "name": "sci-search multilingual academic terminology lexicon",
+    "version": "1.0",
+    "built": "2026-12-18 03:32:44",
+    "languages": [
+      "en",
+      "zh",
+      "ru",
+      "de",
+      "fr",
+      "es",
+      "pt",
+      "it",
+      "ja",
+      "ko",
+      "ar",
+      "pl",
+      "tr",
+      "id",
+      "nl",
+      "uk"
+    ],
+    "n_terms": 33195,
+    "n_translations": 245065,
+    "language_coverage": {
+      "zh": 29934,
+      "ru": 16859,
+      "de": 22117,
+      "fr": 21860,
+      "es": 16941,
+      "pt": 13803,
+      "it": 14995,
+      "ja": 20422,
+      "ko": 9775,
+      "ar": 16719,
+      "pl": 16122,
+      "tr": 8965,
+      "id": 10048,
+      "nl": 16047,
+      "uk": 10458
+    },
+    "sources": {
+      "wikidata_seed": {
+        "desc": "Wikidata labels for sci-search curated seed terms (matched by English label)",
+        "license": "CC0 1.0 (Wikidata)"
+      },
+      "wikidata_mesh": {
+        "desc": "Wikidata labels of MeSH-coded items (wdt:P486), geographic/person/org classes excluded",
+        "license": "CC0 1.0 (Wikidata); MeSH descriptors public domain (NLM)"
+      },
+      "wikidata_cas": {
+        "desc": "Wikidata labels of CAS-coded chemical items (wdt:P231) that have a Chinese label",
+        "license": "CC0 1.0 (Wikidata)"
+      },
+      "wiktionary_vocab": {
+        "desc": "English Wiktionary translations (via kaikki.org Wiktextract), headword in academic vocabulary",
+        "license": "CC BY-SA 3.0 / GFDL (Wiktionary)"
+      },
+      "wiktionary_topic": {
+        "desc": "English Wiktionary translations for entries in science-topic categories",
+        "license": "CC BY-SA 3.0 / GFDL (Wiktionary)"
+      },
+      "muse": {
+        "desc": "MUSE bilingual dictionaries (top-10k word pairs), filtered to academic English headwords",
+        "license": "CC BY-SA 3.0 (MUSE, Facebook AI Research)"
+      }
+    },
+    "confidence_rule": "max(source weight)+0.02*(distinct sources-1), capped 0.99; weights: seed .96, MeSH .90, CAS .86, wiktionary(vocab) .84, wiktionary(topic) .74, MUSE .58",
+    "selection_rules": "professional academic terms only; geographic/person/organization items excluded; single canonical lowercase English term per concept; per-language variants ordered by source confidence (first = preferred), max 3 variants per language; labels with listing punctuation or >70 chars dropped"
+  },
+  "n_wikidata_rows": 45562,
+  "n_wiktionary_rows": 9643,
+  "n_muse_rows": 42157,
+  "lexicon_json_mb": 9.31,
+  "lexicon_gz_mb": 2.33,
+  "sample_terms": [
+    {
+      "en": "plutonium",
+      "tr": {
+        "zh": [
+          "鈈",
+          "钚",
+          "鈽"
+        ],
+        "ru": [
+          "плутоний",
+          "плуто́ний",
+          "плутония"
+        ],
+        "de": [
+          "Plutonium"
+        ],
+        "fr": [
+          "plutonium"
+        ],
+        "es": [
+          "plutonio"
+        ],
+        "pt": [
+          "plutónio",
+          "plutônio"
+        ],
+        "it": [
+          "plutonio"
+        ],
+        "ja": [
+          "プルトニウム"
+        ],
+        "ko": [
+          "플루토늄"
+        ],
+        "ar": [
+          "بلوتونيوم",
+          "بُلُوتُونِيُوم",
+          "البلوتونيوم"
+        ],
+        "pl": [
+          "pluton",
+          "plutonu"
+        ],
+        "tr": [
+          "plütonyum"
+        ],
+        "id": [
+          "plutonium"
+        ],
+        "nl": [
+          "plutonium"
+        ],
+        "uk": [
+          "плутоній",
+          "плуто́ній"
+        ]
+      },
+      "src": [
+        "muse",
+        "wikidata_cas",
+        "wikidata_mesh",
+        "wiktionary_vocab"
+      ],
+      "c": 0.96
+    },
+    {
+      "en": "soil",
+      "tr": {
+        "zh": [
+          "土壤",
+          "土",
+          "泥土"
+        ],
+        "ru": [
+          "почва",
+          "почвы"
+        ],
+        "de": [
+          "Boden",
+          "bodens",
+          "erdboden"
+        ],
+        "fr": [
+          "sol",
+          "sols"
+        ],
+        "es": [
+          "suelo"
+        ],
+        "pt": [
+          "solo"
+        ],
+        "it": [
+          "suolo",
+          "terreno"
+        ],
+        "ja": [
+          "土壌"
+        ],
+        "ko": [
+          "흙",
+          "토양"
+        ],
+        "ar": [
+          "تربة",
+          "التربة"
+        ],
+        "pl": [
+          "gleba",
+          "gleby",
+          "glebie"
+        ],
+        "tr": [
+          "toprak"
+        ],
+        "id": [
+          "tanah",
+          "tanahnya"
+        ],
+        "nl": [
+          "bodem"
+        ],
+        "uk": [
+          "ґрунт"
+        ]
+      },
+      "src": [
+        "muse",
+        "wikidata_mesh"
+      ],
+      "c": 0.92
+    },
+    null,
+    {
+      "en": "crispr",
+      "tr": {
+        "zh": [
+          "CRISPR/Cas 系統"
+        ],
+        "ru": [
+          "CRISPR"
+        ],
+        "de": [
+          "CRISPR"
+        ],
+        "fr": [
+          "Clustered Regularly Interspaced Short Palindromic Repeats"
+        ],
+        "es": [
+          "CRISPR"
+        ],
+        "pt": [
+          "CRISPR"
+        ],
+        "it": [
+          "CRISPR"
+        ],
+        "ja": [
+          "CRISPR"
+        ],
+        "ko": [
+          "CRISPR"
+        ],
+        "ar": [
+          "كريسبر"
+        ],
+        "pl": [
+          "CRISPR"
+        ],
+        "tr": [
+          "CRISPR"
+        ],
+        "id": [
+          "CRISPR"
+        ],
+        "nl": [
+          "CRISPR"
+        ],
+        "uk": [
+          "CRISPR"
+        ]
+      },
+      "src": [
+        "muse",
+        "wikidata_mesh"
+      ],
+      "c": 0.92
+    },
+    {
+      "en": "ocean acidification",
+      "tr": {
+        "zh": [
+          "海洋酸化"
+        ],
+        "ru": [
+          "окисление океана"
+        ],
+        "de": [
+          "Versauerung der Meere"
+        ],
+        "fr": [
+          "acidification des océans"
+        ],
+        "es": [
+          "Acidificación del océano"
+        ],
+        "pt": [
+          "Acidificação oceânica"
+        ],
+        "it": [
+          "Acidificazione degli oceani"
+        ],
+        "ja": [
+          "海洋酸性化"
+        ],
+        "ko": [
+          "해양 산성화"
+        ],
+        "ar": [
+          "تحمض المحيطات"
+        ],
+        "pl": [
+          "zakwaszanie wód"
+        ],
+        "tr": [
+          "Okyanusların asitlenmesi"
+        ],
+        "id": [
+          "Peningkatan keasaman air laut"
+        ],
+        "nl": [
+          "oceaanverzuring"
+        ],
+        "uk": [
+          "закислення океанів"
+        ]
+      },
+      "src": [
+        "wikidata_mesh"
+      ],
+      "c": 0.9
+    },
+    {
+      "en": "microplastics",
+      "tr": {
+        "zh": [
+          "微塑膠"
+        ],
+        "ru": [
+          "Микропластик"
+        ],
+        "de": [
+          "Mikroplastik"
+        ],
+        "fr": [
+          "microplastique"
+        ],
+        "es": [
+          "microplásticos"
+        ],
+        "pt": [
+          "microplástico"
+        ],
+        "it": [
+          "microplastica"
+        ],
+        "ja": [
+          "マイクロプラスチック"
+        ],
+        "ko": [
+          "마이크로 플라스틱"
+        ],
+        "ar": [
+          "ميكروبلاستيك"
+        ],
+        "pl": [
+          "mikroplastik"
+        ],
+        "tr": [
+          "Mikroplastik"
+        ],
+        "id": [
+          "Mikroplastik"
+        ],
+        "nl": [
+          "microplastics"
+        ],
+        "uk": [
+          "мікропластик"
+        ]
+      },
+      "src": [
+        "wikidata_mesh"
+      ],
+      "c": 0.9
+    },
+    null,
+    {
+      "en": "transformer",
+      "tr": {
+        "zh": [
+          "變壓器"
+        ],
+        "ru": [
+          "трансформатор"
+        ],
+        "de": [
+          "transformator",
+          "transformatoren"
+        ],
+        "fr": [
+          "transformateur",
+          "transformateurs"
+        ],
+        "es": [
+          "transformador",
+          "transformadores"
+        ],
+        "pt": [
+          "transformador",
+          "transformadores"
+        ],
+        "it": [
+          "trasformatore",
+          "trasformatori"
+        ],
+        "ko": [
+          "변압기",
+          "트랜스포머"
+        ],
+        "ar": [
+          "محول",
+          "المحول"
+        ],
+        "pl": [
+          "transformator"
+        ],
+        "tr": [
+          "trafo"
+        ],
+        "id": [
+          "transformer"
+        ],
+        "nl": [
+          "transformator"
+        ]
+      },
+      "src": [
+        "muse"
+      ],
+      "c": 0.58
+    }
+  ],
+  "elapsed_s": 2.8
+}

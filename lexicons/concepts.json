@@ -1,0 +1,2414 @@
+{
+ "description": "Data-driven general academic concept lexicon for sci-research v3. Terms are strictly equivalent synonyms within the same scientific concept. Multi-word keys are matched as phrases before tokenization. No domain-specific keyword pairs are privileged.",
+ "version": "3.0",
+ "concepts": {
+  "machine learning": {
+   "category": "cs",
+   "synonyms": [
+    "machine learning",
+    "statistical learning",
+    "supervised learning",
+    "data-driven model",
+    "predictive model"
+   ],
+   "broad": [
+    "artificial intelligence",
+    "pattern recognition"
+   ]
+  },
+  "deep learning": {
+   "category": "cs",
+   "synonyms": [
+    "deep learning",
+    "deep neural network",
+    "deep neural networks",
+    "convolutional neural network",
+    "recurrent neural network",
+    "representation learning"
+   ],
+   "broad": [
+    "neural network",
+    "artificial intelligence"
+   ]
+  },
+  "large language model": {
+   "category": "cs",
+   "synonyms": [
+    "large language model",
+    "large language models",
+    "llm",
+    "foundation model",
+    "language model"
+   ],
+   "broad": [
+    "natural language processing",
+    "transformer model"
+   ]
+  },
+  "natural language processing": {
+   "category": "cs",
+   "synonyms": [
+    "natural language processing",
+    "nlp",
+    "text mining",
+    "computational linguistics",
+    "language understanding"
+   ],
+   "broad": [
+    "language model",
+    "text classification"
+   ]
+  },
+  "computer vision": {
+   "category": "cs",
+   "synonyms": [
+    "computer vision",
+    "image understanding",
+    "visual recognition",
+    "image recognition"
+   ],
+   "broad": [
+    "deep learning",
+    "image processing"
+   ]
+  },
+  "object detection": {
+   "category": "cs",
+   "synonyms": [
+    "object detection",
+    "instance detection",
+    "visual object detection",
+    "detector"
+   ],
+   "broad": [
+    "computer vision",
+    "image segmentation"
+   ]
+  },
+  "image segmentation": {
+   "category": "cs",
+   "synonyms": [
+    "image segmentation",
+    "semantic segmentation",
+    "instance segmentation",
+    "medical image segmentation"
+   ],
+   "broad": [
+    "computer vision",
+    "deep learning"
+   ]
+  },
+  "transformer": {
+   "category": "cs",
+   "synonyms": [
+    "transformer",
+    "transformers",
+    "vision transformer",
+    "transformer model",
+    "transformer architecture",
+    "transformer network",
+    "transformer encoder"
+   ],
+   "broad": [
+    "deep learning",
+    "attention mechanism"
+   ]
+  },
+  "graph neural network": {
+   "category": "cs",
+   "synonyms": [
+    "graph neural network",
+    "graph neural networks",
+    "graph convolutional network",
+    "gnn",
+    "graph learning",
+    "graph attention network"
+   ],
+   "broad": [
+    "deep learning",
+    "graph representation learning"
+   ]
+  },
+  "reinforcement learning": {
+   "category": "cs",
+   "synonyms": [
+    "reinforcement learning",
+    "reinforcement learning agent",
+    "policy learning",
+    "deep reinforcement learning",
+    "markov decision process"
+   ],
+   "broad": [
+    "machine learning",
+    "deep learning"
+   ]
+  },
+  "federated learning": {
+   "category": "cs",
+   "synonyms": [
+    "federated learning",
+    "federated optimization",
+    "distributed learning",
+    "privacy-preserving learning"
+   ],
+   "broad": [
+    "machine learning",
+    "distributed machine learning"
+   ]
+  },
+  "explainable artificial intelligence": {
+   "category": "cs",
+   "synonyms": [
+    "explainable artificial intelligence",
+    "explainable ai",
+    "interpretable machine learning",
+    "model interpretability",
+    "xai"
+   ],
+   "broad": [
+    "machine learning",
+    "artificial intelligence"
+   ]
+  },
+  "robotics": {
+   "category": "cs",
+   "synonyms": [
+    "robotics",
+    "robot",
+    "robots",
+    "autonomous robot",
+    "manipulator",
+    "mobile robot"
+   ],
+   "broad": [
+    "autonomous systems",
+    "control system"
+   ]
+  },
+  "autonomous driving": {
+   "category": "cs",
+   "synonyms": [
+    "autonomous driving",
+    "self-driving",
+    "autonomous vehicle",
+    "automated driving",
+    "driverless vehicle"
+   ],
+   "broad": [
+    "robotics",
+    "computer vision"
+   ]
+  },
+  "cybersecurity": {
+   "category": "cs",
+   "synonyms": [
+    "cybersecurity",
+    "computer security",
+    "network security",
+    "security attack",
+    "intrusion detection",
+    "malware detection"
+   ],
+   "broad": [
+    "information security",
+    "privacy"
+   ]
+  },
+  "blockchain": {
+   "category": "cs",
+   "synonyms": [
+    "blockchain",
+    "distributed ledger",
+    "smart contract",
+    "distributed ledger technology"
+   ],
+   "broad": [
+    "distributed system",
+    "cryptography"
+   ]
+  },
+  "internet of things": {
+   "category": "cs",
+   "synonyms": [
+    "internet of things",
+    "iot",
+    "wireless sensor network",
+    "sensor network",
+    "edge computing"
+   ],
+   "broad": [
+    "embedded system",
+    "sensor"
+   ]
+  },
+  "cloud computing": {
+   "category": "cs",
+   "synonyms": [
+    "cloud computing",
+    "cloud service",
+    "edge computing",
+    "serverless computing",
+    "distributed computing"
+   ],
+   "broad": [
+    "computer system",
+    "virtualization"
+   ]
+  },
+  "quantum computing": {
+   "category": "cs",
+   "synonyms": [
+    "quantum computing",
+    "quantum computer",
+    "quantum algorithm",
+    "quantum circuit",
+    "quantum simulation"
+   ],
+   "broad": [
+    "quantum information",
+    "quantum mechanics"
+   ]
+  },
+  "cryptography": {
+   "category": "cs",
+   "synonyms": [
+    "cryptography",
+    "cryptographic",
+    "encryption",
+    "post-quantum cryptography",
+    "secure communication"
+   ],
+   "broad": [
+    "information security",
+    "computer security"
+   ]
+  },
+  "recommender system": {
+   "category": "cs",
+   "synonyms": [
+    "recommender system",
+    "recommendation system",
+    "collaborative filtering",
+    "recommendation algorithm"
+   ],
+   "broad": [
+    "machine learning",
+    "information retrieval"
+   ]
+  },
+  "information retrieval": {
+   "category": "cs",
+   "synonyms": [
+    "information retrieval",
+    "document retrieval",
+    "search engine",
+    "passage retrieval",
+    "dense retrieval"
+   ],
+   "broad": [
+    "natural language processing",
+    "text mining"
+   ]
+  },
+  "software engineering": {
+   "category": "cs",
+   "synonyms": [
+    "software engineering",
+    "software development",
+    "code generation",
+    "program synthesis",
+    "software testing",
+    "bug detection"
+   ],
+   "broad": [
+    "computer science",
+    "program analysis"
+   ]
+  },
+  "speech recognition": {
+   "category": "cs",
+   "synonyms": [
+    "speech recognition",
+    "automatic speech recognition",
+    "speech processing",
+    "speech synthesis",
+    "text to speech"
+   ],
+   "broad": [
+    "deep learning",
+    "signal processing"
+   ]
+  },
+  "data mining": {
+   "category": "cs",
+   "synonyms": [
+    "data mining",
+    "knowledge discovery",
+    "data analysis",
+    "text mining",
+    "data science"
+   ],
+   "broad": [
+    "machine learning",
+    "statistics"
+   ]
+  },
+  "cancer": {
+   "category": "biomed",
+   "synonyms": [
+    "cancer",
+    "tumor",
+    "tumour",
+    "tumors",
+    "tumours",
+    "neoplasm",
+    "carcinoma",
+    "malignancy",
+    "oncology"
+   ],
+   "broad": [
+    "disease",
+    "tumor microenvironment"
+   ]
+  },
+  "immunotherapy": {
+   "category": "biomed",
+   "synonyms": [
+    "immunotherapy",
+    "immune checkpoint",
+    "immune checkpoint blockade",
+    "immunological therapy",
+    "car-t"
+   ],
+   "broad": [
+    "cancer",
+    "immune response"
+   ]
+  },
+  "immune response": {
+   "category": "biomed",
+   "synonyms": [
+    "immune response",
+    "immune responses",
+    "immunity",
+    "immunological response",
+    "adaptive immunity",
+    "innate immunity"
+   ],
+   "broad": [
+    "immunology",
+    "inflammation"
+   ]
+  },
+  "gene editing": {
+   "category": "biomed",
+   "synonyms": [
+    "gene editing",
+    "genome editing",
+    "crispr",
+    "crispr-cas9",
+    "crispr/cas9",
+    "cas9",
+    "base editing",
+    "prime editing",
+    "genome engineering"
+   ],
+   "broad": [
+    "genetic engineering",
+    "gene therapy"
+   ]
+  },
+  "off target": {
+   "category": "biomed",
+   "synonyms": [
+    "off-target",
+    "off target",
+    "off-targets",
+    "off-target effect",
+    "off-target activity",
+    "off-target cleavage",
+    "unintended editing"
+   ],
+   "broad": [
+    "gene editing",
+    "specificity"
+   ]
+  },
+  "vaccine": {
+   "category": "biomed",
+   "synonyms": [
+    "vaccine",
+    "vaccines",
+    "vaccination",
+    "immunization",
+    "mrna vaccine",
+    "subunit vaccine"
+   ],
+   "broad": [
+    "immunology",
+    "immune response"
+   ]
+  },
+  "lipid nanoparticle": {
+   "category": "biomed",
+   "synonyms": [
+    "lipid nanoparticle",
+    "lipid nanoparticles",
+    "lnp",
+    "ionizable lipid nanoparticle",
+    "lipid nanoparticle mrna"
+   ],
+   "broad": [
+    "drug delivery",
+    "nanomedicine"
+   ]
+  },
+  "drug delivery": {
+   "category": "biomed",
+   "synonyms": [
+    "drug delivery",
+    "targeted delivery",
+    "controlled release",
+    "nanocarrier",
+    "drug carrier"
+   ],
+   "broad": [
+    "nanomedicine",
+    "pharmacology"
+   ]
+  },
+  "antibiotic resistance": {
+   "category": "biomed",
+   "synonyms": [
+    "antibiotic resistance",
+    "antimicrobial resistance",
+    "amr",
+    "resistance gene",
+    "resistance genes",
+    "multidrug resistance"
+   ],
+   "broad": [
+    "microbiology",
+    "antimicrobial"
+   ]
+  },
+  "microbiome": {
+   "category": "biomed",
+   "synonyms": [
+    "microbiome",
+    "microbiota",
+    "gut microbiota",
+    "gut microbiome",
+    "intestinal microbiota",
+    "microbial community"
+   ],
+   "broad": [
+    "microorganism",
+    "metagenomics"
+   ]
+  },
+  "microorganism": {
+   "category": "biomed",
+   "synonyms": [
+    "microorganism",
+    "microorganisms",
+    "microbe",
+    "microbes",
+    "bacteria",
+    "microbial",
+    "pathogen",
+    "pathogenic bacteria"
+   ],
+   "broad": [
+    "microbiology",
+    "infection"
+   ]
+  },
+  "protein structure prediction": {
+   "category": "biomed",
+   "synonyms": [
+    "protein structure prediction",
+    "protein structure modeling",
+    "protein folding prediction",
+    "structure prediction",
+    "alphafold"
+   ],
+   "broad": [
+    "protein structure",
+    "computational biology"
+   ]
+  },
+  "protein": {
+   "category": "biomed",
+   "synonyms": [
+    "protein",
+    "proteins",
+    "peptide",
+    "polypeptide",
+    "protein structure"
+   ],
+   "broad": [
+    "proteomics",
+    "biochemistry"
+   ]
+  },
+  "enzyme": {
+   "category": "biomed",
+   "synonyms": [
+    "enzyme",
+    "enzymes",
+    "enzymatic",
+    "biocatalysis",
+    "enzyme engineering"
+   ],
+   "broad": [
+    "protein",
+    "catalysis"
+   ]
+  },
+  "gene": {
+   "category": "biomed",
+   "synonyms": [
+    "gene",
+    "genes",
+    "genetic",
+    "genomic",
+    "genome",
+    "gene expression"
+   ],
+   "broad": [
+    "genetics",
+    "genomics"
+   ]
+  },
+  "cell": {
+   "category": "biomed",
+   "synonyms": [
+    "cell",
+    "cells",
+    "cellular",
+    "cell biology"
+   ],
+   "broad": [
+    "molecular biology"
+   ]
+  },
+  "stem cell": {
+   "category": "biomed",
+   "synonyms": [
+    "stem cell",
+    "stem cells",
+    "induced pluripotent stem cell",
+    "pluripotent stem cell",
+    "es cell"
+   ],
+   "broad": [
+    "cell biology",
+    "regenerative medicine"
+   ]
+  },
+  "organoid": {
+   "category": "biomed",
+   "synonyms": [
+    "organoid",
+    "organoids",
+    "tumor organoid",
+    "patient-derived organoid",
+    "3d cell culture"
+   ],
+   "broad": [
+    "stem cell",
+    "cell culture"
+   ]
+  },
+  "single cell rna sequencing": {
+   "category": "biomed",
+   "synonyms": [
+    "single cell rna sequencing",
+    "single-cell rna sequencing",
+    "scrna-seq",
+    "single cell transcriptomics",
+    "single cell sequencing"
+   ],
+   "broad": [
+    "transcriptomics",
+    "genomics"
+   ]
+  },
+  "proteomics": {
+   "category": "biomed",
+   "synonyms": [
+    "proteomics",
+    "mass spectrometry proteomics",
+    "protein profiling",
+    "proteome"
+   ],
+   "broad": [
+    "protein",
+    "mass spectrometry"
+   ]
+  },
+  "genomics": {
+   "category": "biomed",
+   "synonyms": [
+    "genomics",
+    "genome sequencing",
+    "whole genome sequencing",
+    "genetic variant",
+    "genome-wide association"
+   ],
+   "broad": [
+    "gene",
+    "bioinformatics"
+   ]
+  },
+  "biomarker": {
+   "category": "biomed",
+   "synonyms": [
+    "biomarker",
+    "biomarkers",
+    "diagnostic marker",
+    "prognostic marker",
+    "molecular marker"
+   ],
+   "broad": [
+    "diagnosis",
+    "clinical biomarker"
+   ]
+  },
+  "alzheimer disease": {
+   "category": "biomed",
+   "synonyms": [
+    "alzheimer disease",
+    "alzheimer's disease",
+    "alzheimer",
+    "amyloid beta",
+    "tau pathology",
+    "cognitive decline"
+   ],
+   "broad": [
+    "neurodegenerative disease",
+    "dementia"
+   ]
+  },
+  "parkinson disease": {
+   "category": "biomed",
+   "synonyms": [
+    "parkinson disease",
+    "parkinson's disease",
+    "alpha-synuclein",
+    "dopaminergic neuron"
+   ],
+   "broad": [
+    "neurodegenerative disease",
+    "neurology"
+   ]
+  },
+  "cardiovascular disease": {
+   "category": "biomed",
+   "synonyms": [
+    "cardiovascular disease",
+    "heart disease",
+    "cardiovascular",
+    "atherosclerosis",
+    "cardiac"
+   ],
+   "broad": [
+    "heart failure",
+    "vascular biology"
+   ]
+  },
+  "diabetes": {
+   "category": "biomed",
+   "synonyms": [
+    "diabetes",
+    "diabetic",
+    "type 2 diabetes",
+    "insulin resistance",
+    "hyperglycemia"
+   ],
+   "broad": [
+    "metabolic disease",
+    "metabolism"
+   ]
+  },
+  "obesity": {
+   "category": "biomed",
+   "synonyms": [
+    "obesity",
+    "obese",
+    "overweight",
+    "adiposity"
+   ],
+   "broad": [
+    "metabolic disease",
+    "body weight"
+   ]
+  },
+  "inflammation": {
+   "category": "biomed",
+   "synonyms": [
+    "inflammation",
+    "inflammatory",
+    "anti-inflammatory",
+    "inflammatory response",
+    "cytokine"
+   ],
+   "broad": [
+    "immune response",
+    "pathology"
+   ]
+  },
+  "oxidative stress": {
+   "category": "biomed",
+   "synonyms": [
+    "oxidative stress",
+    "reactive oxygen species",
+    "ros",
+    "antioxidant",
+    "oxidative damage"
+   ],
+   "broad": [
+    "redox biology",
+    "inflammation"
+   ]
+  },
+  "tissue engineering": {
+   "category": "biomed",
+   "synonyms": [
+    "tissue engineering",
+    "regenerative medicine",
+    "scaffold",
+    "biomaterial scaffold",
+    "3d bioprinting"
+   ],
+   "broad": [
+    "biomaterials",
+    "stem cell"
+   ]
+  },
+  "nanomedicine": {
+   "category": "biomed",
+   "synonyms": [
+    "nanomedicine",
+    "nanoparticle drug delivery",
+    "therapeutic nanoparticle",
+    "nanocarrier",
+    "nanodrug"
+   ],
+   "broad": [
+    "drug delivery",
+    "nanoparticle"
+   ]
+  },
+  "clinical trial": {
+   "category": "biomed",
+   "synonyms": [
+    "clinical trial",
+    "randomized controlled trial",
+    "randomised controlled trial",
+    "clinical study",
+    "phase iii trial"
+   ],
+   "broad": [
+    "clinical research",
+    "evidence-based medicine"
+   ]
+  },
+  "epidemiology": {
+   "category": "biomed",
+   "synonyms": [
+    "epidemiology",
+    "epidemiological",
+    "incidence",
+    "prevalence",
+    "population study",
+    "cohort study"
+   ],
+   "broad": [
+    "public health",
+    "statistics"
+   ]
+  },
+  "meta analysis": {
+   "category": "biomed",
+   "synonyms": [
+    "meta-analysis",
+    "meta analysis",
+    "systematic review",
+    "pooled analysis",
+    "evidence synthesis"
+   ],
+   "broad": [
+    "research methodology",
+    "evidence-based medicine"
+   ]
+  },
+  "public health": {
+   "category": "biomed",
+   "synonyms": [
+    "public health",
+    "population health",
+    "health risk",
+    "health outcome",
+    "health policy"
+   ],
+   "broad": [
+    "epidemiology",
+    "preventive medicine"
+   ]
+  },
+  "tumor microenvironment": {
+   "category": "biomed",
+   "synonyms": [
+    "tumor microenvironment",
+    "tumour microenvironment",
+    "tme",
+    "cancer-associated fibroblast"
+   ],
+   "broad": [
+    "cancer",
+    "tumor immunology"
+   ]
+  },
+  "antimicrobial peptide": {
+   "category": "biomed",
+   "synonyms": [
+    "antimicrobial peptide",
+    "antimicrobial peptides",
+    "amp",
+    "host defense peptide"
+   ],
+   "broad": [
+    "peptide",
+    "antibiotic resistance"
+   ]
+  },
+  "crispr": {
+   "category": "biomed",
+   "synonyms": [
+    "crispr",
+    "crispr-cas9",
+    "crispr/cas9",
+    "cas9",
+    "cas12",
+    "crispr system"
+   ],
+   "broad": [
+    "gene editing",
+    "genome editing"
+   ]
+  },
+  "perovskite solar cell": {
+   "category": "materials",
+   "synonyms": [
+    "perovskite solar cell",
+    "perovskite solar cells",
+    "halide perovskite",
+    "perovskite photovoltaic",
+    "perovskite absorber",
+    "psc",
+    "pvk"
+   ],
+   "broad": [
+    "perovskite photovoltaic",
+    "solar cell"
+   ]
+  },
+  "perovskite": {
+   "category": "materials",
+   "synonyms": [
+    "perovskite",
+    "perovskites",
+    "halide perovskite",
+    "perovskite oxide",
+    "lead halide perovskite"
+   ],
+   "broad": [
+    "semiconductor",
+    "solar cell"
+   ]
+  },
+  "solar cell": {
+   "category": "materials",
+   "synonyms": [
+    "solar cell",
+    "solar cells",
+    "photovoltaic cell",
+    "photovoltaic device",
+    "photovoltaic",
+    "photovoltaics",
+    "pv"
+   ],
+   "broad": [
+    "renewable energy",
+    "semiconductor"
+   ]
+  },
+  "solid state electrolyte": {
+   "category": "materials",
+   "synonyms": [
+    "solid state electrolyte",
+    "solid-state electrolyte",
+    "solid electrolyte",
+    "solid polymer electrolyte",
+    "inorganic solid electrolyte",
+    "sulfide electrolyte",
+    "oxide electrolyte"
+   ],
+   "broad": [
+    "electrolyte",
+    "lithium ion battery"
+   ]
+  },
+  "electrolyte": {
+   "category": "materials",
+   "synonyms": [
+    "electrolyte",
+    "electrolytes",
+    "solid electrolyte",
+    "ionic conductivity",
+    "liquid electrolyte"
+   ],
+   "broad": [
+    "battery",
+    "ion transport"
+   ]
+  },
+  "electrode": {
+   "category": "materials",
+   "synonyms": [
+    "electrode",
+    "electrodes",
+    "anode",
+    "cathode",
+    "current collector"
+   ],
+   "broad": [
+    "battery",
+    "electrochemistry"
+   ]
+  },
+  "lithium ion battery": {
+   "category": "energy",
+   "synonyms": [
+    "lithium ion battery",
+    "lithium-ion battery",
+    "li-ion battery",
+    "li ion battery",
+    "lithium battery",
+    "li-ion cell"
+   ],
+   "broad": [
+    "battery",
+    "energy storage"
+   ]
+  },
+  "sodium ion battery": {
+   "category": "energy",
+   "synonyms": [
+    "sodium ion battery",
+    "sodium-ion battery",
+    "na-ion battery",
+    "sodium battery"
+   ],
+   "broad": [
+    "battery",
+    "energy storage"
+   ]
+  },
+  "lithium sulfur battery": {
+   "category": "energy",
+   "synonyms": [
+    "lithium sulfur battery",
+    "lithium-sulfur battery",
+    "li-s battery",
+    "lithium sulfur"
+   ],
+   "broad": [
+    "lithium ion battery",
+    "battery"
+   ]
+  },
+  "battery": {
+   "category": "energy",
+   "synonyms": [
+    "battery",
+    "batteries",
+    "electrochemical cell",
+    "energy storage",
+    "electrode",
+    "cell"
+   ],
+   "broad": [
+    "energy storage",
+    "electrochemistry"
+   ]
+  },
+  "fuel cell": {
+   "category": "energy",
+   "synonyms": [
+    "fuel cell",
+    "fuel cells",
+    "solid oxide fuel cell",
+    "sofc",
+    "pemfc",
+    "polymer electrolyte fuel cell"
+   ],
+   "broad": [
+    "electrochemistry",
+    "hydrogen"
+   ]
+  },
+  "supercapacitor": {
+   "category": "energy",
+   "synonyms": [
+    "supercapacitor",
+    "supercapacitors",
+    "ultracapacitor",
+    "electrochemical capacitor",
+    "energy storage device"
+   ],
+   "broad": [
+    "electrode",
+    "energy storage"
+   ]
+  },
+  "hydrogen evolution": {
+   "category": "energy",
+   "synonyms": [
+    "hydrogen evolution",
+    "hydrogen production",
+    "hydrogen evolution reaction",
+    "her",
+    "water splitting"
+   ],
+   "broad": [
+    "electrocatalysis",
+    "hydrogen"
+   ]
+  },
+  "water splitting": {
+   "category": "energy",
+   "synonyms": [
+    "water splitting",
+    "electrocatalytic water splitting",
+    "hydrogen evolution",
+    "oxygen evolution",
+    "oxygen evolution reaction"
+   ],
+   "broad": [
+    "electrocatalysis",
+    "hydrogen evolution"
+   ]
+  },
+  "co2 reduction": {
+   "category": "energy",
+   "synonyms": [
+    "co2 reduction",
+    "carbon dioxide reduction",
+    "co2 electroreduction",
+    "electrochemical co2 reduction",
+    "co2 conversion"
+   ],
+   "broad": [
+    "electrocatalysis",
+    "carbon capture"
+   ]
+  },
+  "carbon capture": {
+   "category": "environment",
+   "synonyms": [
+    "carbon capture",
+    "co2 capture",
+    "carbon sequestration",
+    "co2 sequestration",
+    "carbon storage"
+   ],
+   "broad": [
+    "climate change",
+    "carbon"
+   ]
+  },
+  "catalysis": {
+   "category": "materials",
+   "synonyms": [
+    "catalysis",
+    "catalytic",
+    "catalyst",
+    "catalysts",
+    "electrocatalysis",
+    "electrocatalyst",
+    "photocatalysis",
+    "photocatalyst"
+   ],
+   "broad": [
+    "chemistry",
+    "reaction mechanism"
+   ]
+  },
+  "photocatalytic degradation": {
+   "category": "materials",
+   "synonyms": [
+    "photocatalytic degradation",
+    "photocatalysis degradation",
+    "photocatalytic removal",
+    "photodegradation",
+    "photocatalytic oxidation"
+   ],
+   "broad": [
+    "catalysis",
+    "degradation"
+   ]
+  },
+  "electrocatalysis": {
+   "category": "materials",
+   "synonyms": [
+    "electrocatalysis",
+    "electrocatalyst",
+    "electrocatalytic",
+    "electrochemical catalyst"
+   ],
+   "broad": [
+    "catalysis",
+    "electrochemistry"
+   ]
+  },
+  "graphene": {
+   "category": "materials",
+   "synonyms": [
+    "graphene",
+    "graphene oxide",
+    "reduced graphene oxide",
+    "rgo",
+    "graphene nanosheet"
+   ],
+   "broad": [
+    "2d material",
+    "carbon nanomaterial"
+   ]
+  },
+  "graphene oxide": {
+   "category": "materials",
+   "synonyms": [
+    "graphene oxide",
+    "graphene oxide membrane",
+    "reduced graphene oxide",
+    "graphene oxide nanosheet"
+   ],
+   "broad": [
+    "graphene",
+    "membrane"
+   ]
+  },
+  "carbon nanotube": {
+   "category": "materials",
+   "synonyms": [
+    "carbon nanotube",
+    "carbon nanotubes",
+    "cnt",
+    "mwcnt",
+    "swcnt"
+   ],
+   "broad": [
+    "nanomaterial",
+    "carbon"
+   ]
+  },
+  "mxene": {
+   "category": "materials",
+   "synonyms": [
+    "mxene",
+    "mxenes",
+    "ti3c2",
+    "transition metal carbide",
+    "mxene nanosheet"
+   ],
+   "broad": [
+    "2d material",
+    "nanomaterial"
+   ]
+  },
+  "metal organic framework": {
+   "category": "materials",
+   "synonyms": [
+    "metal organic framework",
+    "metal-organic framework",
+    "mof",
+    "mofs",
+    "zeolitic imidazolate framework"
+   ],
+   "broad": [
+    "porous material",
+    "coordination polymer"
+   ]
+  },
+  "covalent organic framework": {
+   "category": "materials",
+   "synonyms": [
+    "covalent organic framework",
+    "covalent organic frameworks",
+    "cof",
+    "cofs"
+   ],
+   "broad": [
+    "porous material",
+    "organic framework"
+   ]
+  },
+  "nanoparticle": {
+   "category": "materials",
+   "synonyms": [
+    "nanoparticle",
+    "nanoparticles",
+    "nanomaterial",
+    "nanomaterials",
+    "nanostructure",
+    "nanostructures"
+   ],
+   "broad": [
+    "nanotechnology",
+    "nanochemistry"
+   ]
+  },
+  "composite": {
+   "category": "materials",
+   "synonyms": [
+    "composite",
+    "composites",
+    "hybrid material",
+    "heterostructure",
+    "nanocomposite"
+   ],
+   "broad": [
+    "materials science",
+    "nanomaterial"
+   ]
+  },
+  "alloy": {
+   "category": "materials",
+   "synonyms": [
+    "alloy",
+    "alloys",
+    "high entropy alloy",
+    "medium entropy alloy",
+    "metallic glass"
+   ],
+   "broad": [
+    "metallurgy",
+    "materials science"
+   ]
+  },
+  "semiconductor": {
+   "category": "materials",
+   "synonyms": [
+    "semiconductor",
+    "semiconductors",
+    "semiconducting",
+    "bandgap",
+    "band gap",
+    "charge carrier"
+   ],
+   "broad": [
+    "materials science",
+    "electronic structure"
+   ]
+  },
+  "superconductor": {
+   "category": "physics",
+   "synonyms": [
+    "superconductor",
+    "superconductors",
+    "superconductivity",
+    "high temperature superconductor",
+    "unconventional superconductor"
+   ],
+   "broad": [
+    "condensed matter physics",
+    "quantum material"
+   ]
+  },
+  "magnetic material": {
+   "category": "materials",
+   "synonyms": [
+    "magnetic material",
+    "magnetism",
+    "ferromagnetic",
+    "ferrimagnetic",
+    "magnetic property",
+    "magnetic skyrmion"
+   ],
+   "broad": [
+    "condensed matter physics",
+    "materials science"
+   ]
+  },
+  "polymer": {
+   "category": "materials",
+   "synonyms": [
+    "polymer",
+    "polymers",
+    "polymeric",
+    "polymerization",
+    "copolymer",
+    "hydrogel"
+   ],
+   "broad": [
+    "materials science",
+    "macromolecule"
+   ]
+  },
+  "membrane": {
+   "category": "materials",
+   "synonyms": [
+    "membrane",
+    "membranes",
+    "membrane separation",
+    "nanofiltration",
+    "ultrafiltration",
+    "reverse osmosis",
+    "ion exchange membrane"
+   ],
+   "broad": [
+    "separation process",
+    "water treatment"
+   ]
+  },
+  "adsorption": {
+   "category": "chemistry",
+   "synonyms": [
+    "adsorption",
+    "sorption",
+    "adsorbent",
+    "adsorbents",
+    "absorption",
+    "uptake",
+    "adsorption capacity",
+    "adsorption performance"
+   ],
+   "broad": [
+    "separation process",
+    "surface chemistry"
+   ]
+  },
+  "degradation": {
+   "category": "chemistry",
+   "synonyms": [
+    "degradation",
+    "photodegradation",
+    "biodegradation",
+    "decomposition",
+    "chemical degradation",
+    "environmental degradation"
+   ],
+   "broad": [
+    "chemical stability",
+    "environmental fate"
+   ]
+  },
+  "stability": {
+   "category": "materials",
+   "synonyms": [
+    "stability",
+    "durability",
+    "aging",
+    "ageing",
+    "moisture stability",
+    "operational stability",
+    "long-term stability",
+    "thermal stability"
+   ],
+   "broad": [
+    "reliability",
+    "performance"
+   ]
+  },
+  "efficiency": {
+   "category": "materials",
+   "synonyms": [
+    "efficiency",
+    "power conversion efficiency",
+    "pce",
+    "yield",
+    "conversion efficiency"
+   ],
+   "broad": [
+    "performance",
+    "optimization"
+   ]
+  },
+  "catalyst support": {
+   "category": "chemistry",
+   "synonyms": [
+    "catalyst support",
+    "supported catalyst",
+    "catalyst loading",
+    "active site",
+    "reaction mechanism"
+   ],
+   "broad": [
+    "catalysis",
+    "surface science"
+   ]
+  },
+  "green synthesis": {
+   "category": "chemistry",
+   "synonyms": [
+    "green synthesis",
+    "green chemistry",
+    "sustainable synthesis",
+    "eco-friendly synthesis",
+    "biogenic synthesis"
+   ],
+   "broad": [
+    "synthesis",
+    "nanoparticle"
+   ]
+  },
+  "electrochemistry": {
+   "category": "chemistry",
+   "synonyms": [
+    "electrochemistry",
+    "electrochemical",
+    "electrochemical reaction",
+    "electrode reaction",
+    "cyclic voltammetry"
+   ],
+   "broad": [
+    "chemistry",
+    "electrode"
+   ]
+  },
+  "mass spectrometry": {
+   "category": "chemistry",
+   "synonyms": [
+    "mass spectrometry",
+    "mass spectrum",
+    "liquid chromatography",
+    "gas chromatography",
+    "lc-ms",
+    "gc-ms"
+   ],
+   "broad": [
+    "analytical chemistry",
+    "analytical method"
+   ]
+  },
+  "climate change": {
+   "category": "environment",
+   "synonyms": [
+    "climate change",
+    "global warming",
+    "climate warming",
+    "climatic change",
+    "global heating"
+   ],
+   "broad": [
+    "environmental change",
+    "atmospheric science"
+   ]
+  },
+  "ocean acidification": {
+   "category": "environment",
+   "synonyms": [
+    "ocean acidification",
+    "seawater acidification",
+    "marine acidification",
+    "acidified seawater",
+    "ocean carbon"
+   ],
+   "broad": [
+    "climate change",
+    "marine chemistry"
+   ]
+  },
+  "coral reef": {
+   "category": "environment",
+   "synonyms": [
+    "coral reef",
+    "coral reefs",
+    "scleractinian coral",
+    "reef-building coral",
+    "stony coral",
+    "coral"
+   ],
+   "broad": [
+    "marine ecology",
+    "biodiversity"
+   ]
+  },
+  "microplastics": {
+   "category": "environment",
+   "synonyms": [
+    "microplastics",
+    "microplastic",
+    "microplastic particle",
+    "microplastic particles",
+    "nanoplastics"
+   ],
+   "broad": [
+    "environmental pollution",
+    "plastic pollution"
+   ]
+  },
+  "heavy metal": {
+   "category": "environment",
+   "synonyms": [
+    "heavy metal",
+    "heavy metals",
+    "trace metal",
+    "trace element",
+    "potentially toxic element",
+    "toxic metal"
+   ],
+   "broad": [
+    "environmental pollution",
+    "trace element"
+   ]
+  },
+  "air pollution": {
+   "category": "environment",
+   "synonyms": [
+    "air pollution",
+    "atmospheric pollution",
+    "air pollutant",
+    "air quality",
+    "ambient air"
+   ],
+   "broad": [
+    "environmental pollution",
+    "atmospheric chemistry"
+   ]
+  },
+  "particulate matter": {
+   "category": "environment",
+   "synonyms": [
+    "particulate matter",
+    "fine particulate matter",
+    "pm2.5",
+    "pm10",
+    "aerosol particles"
+   ],
+   "broad": [
+    "air pollution",
+    "aerosol"
+   ]
+  },
+  "aerosol": {
+   "category": "environment",
+   "synonyms": [
+    "aerosol",
+    "aerosols",
+    "atmospheric aerosol",
+    "particulate matter",
+    "aerosol particle"
+   ],
+   "broad": [
+    "atmospheric science",
+    "air pollution"
+   ]
+  },
+  "water treatment": {
+   "category": "environment",
+   "synonyms": [
+    "water treatment",
+    "wastewater treatment",
+    "water purification",
+    "water remediation",
+    "drinking water treatment"
+   ],
+   "broad": [
+    "environmental engineering",
+    "water"
+   ]
+  },
+  "wastewater": {
+   "category": "environment",
+   "synonyms": [
+    "wastewater",
+    "waste water",
+    "sewage",
+    "effluent",
+    "wastewater treatment",
+    "wastewater treatment plant"
+   ],
+   "broad": [
+    "water treatment",
+    "water pollution"
+   ]
+  },
+  "drinking water": {
+   "category": "environment",
+   "synonyms": [
+    "drinking water",
+    "tap water",
+    "bottled water",
+    "potable water",
+    "drinking-water"
+   ],
+   "broad": [
+    "water quality",
+    "public health"
+   ]
+  },
+  "water": {
+   "category": "environment",
+   "synonyms": [
+    "water",
+    "groundwater",
+    "seawater",
+    "freshwater",
+    "surface water",
+    "water column",
+    "aqueous"
+   ],
+   "broad": [
+    "hydrology",
+    "water quality"
+   ]
+  },
+  "remote sensing": {
+   "category": "environment",
+   "synonyms": [
+    "remote sensing",
+    "satellite imagery",
+    "satellite remote sensing",
+    "earth observation",
+    "aerial imagery"
+   ],
+   "broad": [
+    "geospatial analysis",
+    "image processing"
+   ]
+  },
+  "ecosystem": {
+   "category": "environment",
+   "synonyms": [
+    "ecosystem",
+    "ecosystems",
+    "ecosystem service",
+    "ecological",
+    "ecology",
+    "biodiversity"
+   ],
+   "broad": [
+    "environmental science",
+    "conservation biology"
+   ]
+  },
+  "carbon cycle": {
+   "category": "environment",
+   "synonyms": [
+    "carbon cycle",
+    "carbon flux",
+    "carbon sequestration",
+    "carbon dioxide",
+    "co2"
+   ],
+   "broad": [
+    "climate change",
+    "biogeochemistry"
+   ]
+  },
+  "groundwater": {
+   "category": "environment",
+   "synonyms": [
+    "groundwater",
+    "ground water",
+    "aquifer",
+    "subsurface water",
+    "hydrogeology"
+   ],
+   "broad": [
+    "hydrology",
+    "water"
+   ]
+  },
+  "hydrology": {
+   "category": "environment",
+   "synonyms": [
+    "hydrology",
+    "hydrological",
+    "watershed",
+    "catchment",
+    "runoff",
+    "precipitation"
+   ],
+   "broad": [
+    "earth science",
+    "water cycle"
+   ]
+  },
+  "earthquake": {
+   "category": "earth",
+   "synonyms": [
+    "earthquake",
+    "seismic",
+    "seismicity",
+    "seismic activity",
+    "fault rupture",
+    "earthquake rupture"
+   ],
+   "broad": [
+    "geophysics",
+    "seismology"
+   ]
+  },
+  "focal mechanism": {
+   "category": "earth",
+   "synonyms": [
+    "focal mechanism",
+    "earthquake source mechanism",
+    "source mechanism",
+    "moment tensor"
+   ],
+   "broad": [
+    "earthquake",
+    "seismology"
+   ]
+  },
+  "volcano": {
+   "category": "earth",
+   "synonyms": [
+    "volcano",
+    "volcanic",
+    "volcanology",
+    "volcanic eruption",
+    "magma"
+   ],
+   "broad": [
+    "geology",
+    "earth science"
+   ]
+  },
+  "glacier": {
+   "category": "earth",
+   "synonyms": [
+    "glacier",
+    "glacial",
+    "ice sheet",
+    "permafrost",
+    "glacier retreat"
+   ],
+   "broad": [
+    "cryosphere",
+    "climate change"
+   ]
+  },
+  "geochemistry": {
+   "category": "earth",
+   "synonyms": [
+    "geochemistry",
+    "geochemical",
+    "trace element",
+    "isotope geochemistry",
+    "mineralogy"
+   ],
+   "broad": [
+    "earth science",
+    "chemistry"
+   ]
+  },
+  "environmental pollution": {
+   "category": "environment",
+   "synonyms": [
+    "environmental pollution",
+    "environmental contamination",
+    "pollutant distribution",
+    "pollution",
+    "contamination"
+   ],
+   "broad": [
+    "environmental science",
+    "environmental monitoring"
+   ]
+  },
+  "pollutant": {
+   "category": "environment",
+   "synonyms": [
+    "pollutant",
+    "pollutants",
+    "contaminant",
+    "contaminants",
+    "contamination",
+    "emerging contaminant"
+   ],
+   "broad": [
+    "environmental pollution",
+    "environmental chemistry"
+   ]
+  },
+  "water pollution": {
+   "category": "environment",
+   "synonyms": [
+    "water pollution",
+    "water contamination",
+    "aquatic pollution",
+    "river pollution",
+    "water quality"
+   ],
+   "broad": [
+    "environmental pollution",
+    "water"
+   ]
+  },
+  "quantum mechanics": {
+   "category": "physics",
+   "synonyms": [
+    "quantum mechanics",
+    "quantum theory",
+    "quantum state",
+    "quantum system",
+    "wave function"
+   ],
+   "broad": [
+    "quantum physics",
+    "theoretical physics"
+   ]
+  },
+  "quantum entanglement": {
+   "category": "physics",
+   "synonyms": [
+    "quantum entanglement",
+    "entangled state",
+    "entanglement entropy",
+    "quantum correlation",
+    "bell inequality"
+   ],
+   "broad": [
+    "quantum information",
+    "quantum mechanics"
+   ]
+  },
+  "quantum information": {
+   "category": "physics",
+   "synonyms": [
+    "quantum information",
+    "quantum computation",
+    "quantum communication",
+    "quantum error correction",
+    "qubit"
+   ],
+   "broad": [
+    "quantum mechanics",
+    "quantum computing"
+   ]
+  },
+  "condensed matter physics": {
+   "category": "physics",
+   "synonyms": [
+    "condensed matter physics",
+    "condensed matter",
+    "solid state physics",
+    "strongly correlated system",
+    "topological material"
+   ],
+   "broad": [
+    "materials science",
+    "quantum material"
+   ]
+  },
+  "topological insulator": {
+   "category": "physics",
+   "synonyms": [
+    "topological insulator",
+    "topological semimetal",
+    "topological material",
+    "dirac semimetal",
+    "weyl semimetal"
+   ],
+   "broad": [
+    "condensed matter physics",
+    "quantum material"
+   ]
+  },
+  "gravitational wave": {
+   "category": "physics",
+   "synonyms": [
+    "gravitational wave",
+    "gravitational waves",
+    "ligo",
+    "black hole merger",
+    "binary neutron star"
+   ],
+   "broad": [
+    "astrophysics",
+    "general relativity"
+   ]
+  },
+  "black hole": {
+   "category": "physics",
+   "synonyms": [
+    "black hole",
+    "black holes",
+    "event horizon",
+    "accretion disk",
+    "supermassive black hole"
+   ],
+   "broad": [
+    "astrophysics",
+    "general relativity"
+   ]
+  },
+  "dark matter": {
+   "category": "physics",
+   "synonyms": [
+    "dark matter",
+    "dark energy",
+    "weakly interacting massive particle",
+    "wimp",
+    "cosmological constant"
+   ],
+   "broad": [
+    "cosmology",
+    "astrophysics"
+   ]
+  },
+  "astrophysics": {
+   "category": "physics",
+   "synonyms": [
+    "astrophysics",
+    "astronomical",
+    "astronomy",
+    "exoplanet",
+    "stellar",
+    "galaxy",
+    "cosmology"
+   ],
+   "broad": [
+    "physics",
+    "space science"
+   ]
+  },
+  "plasma physics": {
+   "category": "physics",
+   "synonyms": [
+    "plasma physics",
+    "plasma",
+    "fusion plasma",
+    "tokamak",
+    "magnetic confinement",
+    "nuclear fusion"
+   ],
+   "broad": [
+    "physics",
+    "fusion energy"
+   ]
+  },
+  "spin electronics": {
+   "category": "physics",
+   "synonyms": [
+    "spintronics",
+    "spin electronics",
+    "spin transport",
+    "spin current",
+    "magnetic memory"
+   ],
+   "broad": [
+    "condensed matter physics",
+    "magnetism"
+   ]
+  },
+  "statistical mechanics": {
+   "category": "physics",
+   "synonyms": [
+    "statistical mechanics",
+    "thermodynamics",
+    "phase transition",
+    "critical phenomenon",
+    "entropy"
+   ],
+   "broad": [
+    "theoretical physics",
+    "condensed matter physics"
+   ]
+  },
+  "partial differential equation": {
+   "category": "math",
+   "synonyms": [
+    "partial differential equation",
+    "partial differential equations",
+    "pde",
+    "differential equation",
+    "boundary value problem"
+   ],
+   "broad": [
+    "mathematics",
+    "numerical analysis"
+   ]
+  },
+  "numerical simulation": {
+   "category": "math",
+   "synonyms": [
+    "numerical simulation",
+    "numerical modeling",
+    "finite element method",
+    "computational fluid dynamics",
+    "molecular dynamics"
+   ],
+   "broad": [
+    "computational science",
+    "mathematics"
+   ]
+  },
+  "optimization": {
+   "category": "math",
+   "synonyms": [
+    "optimization",
+    "optimisation",
+    "optimization algorithm",
+    "convex optimization",
+    "combinatorial optimization",
+    "metaheuristic"
+   ],
+   "broad": [
+    "mathematics",
+    "operations research"
+   ]
+  },
+  "graph theory": {
+   "category": "math",
+   "synonyms": [
+    "graph theory",
+    "combinatorics",
+    "network analysis",
+    "spectral graph theory",
+    "random graph"
+   ],
+   "broad": [
+    "mathematics",
+    "discrete mathematics"
+   ]
+  },
+  "probability theory": {
+   "category": "math",
+   "synonyms": [
+    "probability theory",
+    "probability",
+    "stochastic process",
+    "random variable",
+    "statistical inference"
+   ],
+   "broad": [
+    "mathematics",
+    "statistics"
+   ]
+  },
+  "energy storage": {
+   "category": "energy",
+   "synonyms": [
+    "energy storage",
+    "energy storage system",
+    "electrochemical energy storage",
+    "grid storage",
+    "battery storage"
+   ],
+   "broad": [
+    "battery",
+    "renewable energy"
+   ]
+  },
+  "wind energy": {
+   "category": "energy",
+   "synonyms": [
+    "wind energy",
+    "wind turbine",
+    "wind power",
+    "offshore wind",
+    "wind farm"
+   ],
+   "broad": [
+    "renewable energy",
+    "turbine"
+   ]
+  },
+  "smart grid": {
+   "category": "energy",
+   "synonyms": [
+    "smart grid",
+    "power grid",
+    "microgrid",
+    "grid integration",
+    "power system"
+   ],
+   "broad": [
+    "energy system",
+    "electrical engineering"
+   ]
+  },
+  "power electronics": {
+   "category": "energy",
+   "synonyms": [
+    "power electronics",
+    "power converter",
+    "inverter",
+    "dc-dc converter",
+    "converters"
+   ],
+   "broad": [
+    "electrical engineering",
+    "power system"
+   ]
+  },
+  "additive manufacturing": {
+   "category": "engineering",
+   "synonyms": [
+    "additive manufacturing",
+    "3d printing",
+    "laser powder bed fusion",
+    "selective laser melting",
+    "direct ink writing"
+   ],
+   "broad": [
+    "manufacturing",
+    "materials processing"
+   ]
+  },
+  "structural health monitoring": {
+   "category": "engineering",
+   "synonyms": [
+    "structural health monitoring",
+    "damage detection",
+    "nondestructive testing",
+    "fault diagnosis",
+    "condition monitoring"
+   ],
+   "broad": [
+    "engineering",
+    "sensor"
+   ]
+  },
+  "control system": {
+   "category": "engineering",
+   "synonyms": [
+    "control system",
+    "control theory",
+    "model predictive control",
+    "adaptive control",
+    "feedback control"
+   ],
+   "broad": [
+    "automation",
+    "systems engineering"
+   ]
+  },
+  "microfluidics": {
+   "category": "engineering",
+   "synonyms": [
+    "microfluidics",
+    "microfluidic",
+    "lab on a chip",
+    "droplet microfluidics",
+    "organ on a chip"
+   ],
+   "broad": [
+    "engineering",
+    "bioengineering"
+   ]
+  },
+  "sensor": {
+   "category": "engineering",
+   "synonyms": [
+    "sensor",
+    "sensors",
+    "biosensor",
+    "chemical sensor",
+    "gas sensor",
+    "wearable sensor"
+   ],
+   "broad": [
+    "measurement",
+    "instrumentation"
+   ]
+  },
+  "membrane separation": {
+   "category": "engineering",
+   "synonyms": [
+    "membrane separation",
+    "membrane filtration",
+    "nanofiltration",
+    "ultrafiltration",
+    "reverse osmosis"
+   ],
+   "broad": [
+    "membrane",
+    "water treatment"
+   ]
+  },
+  "photocatalysis": {
+   "category": "materials",
+   "synonyms": [
+    "photocatalysis",
+    "photocatalyst",
+    "photocatalytic",
+    "photocatalytic activity"
+   ],
+   "broad": [
+    "catalysis",
+    "environmental remediation"
+   ]
+  },
+  "supply chain": {
+   "category": "social",
+   "synonyms": [
+    "supply chain",
+    "supply chains",
+    "supply chain management",
+    "logistics",
+    "supply chain resilience"
+   ],
+   "broad": [
+    "management",
+    "operations research"
+   ]
+  },
+  "digital economy": {
+   "category": "social",
+   "synonyms": [
+    "digital economy",
+    "digital transformation",
+    "digital platform",
+    "platform economy",
+    "e-commerce"
+   ],
+   "broad": [
+    "economics",
+    "information technology"
+   ]
+  },
+  "corporate governance": {
+   "category": "social",
+   "synonyms": [
+    "corporate governance",
+    "board composition",
+    "corporate social responsibility",
+    "esg",
+    "sustainable finance"
+   ],
+   "broad": [
+    "management",
+    "finance"
+   ]
+  },
+  "financial risk": {
+   "category": "social",
+   "synonyms": [
+    "financial risk",
+    "credit risk",
+    "market risk",
+    "systemic risk",
+    "risk management"
+   ],
+   "broad": [
+    "finance",
+    "economics"
+   ]
+  },
+  "behavioral economics": {
+   "category": "social",
+   "synonyms": [
+    "behavioral economics",
+    "behavioural economics",
+    "nudge",
+    "decision making",
+    "bounded rationality"
+   ],
+   "broad": [
+    "economics",
+    "psychology"
+   ]
+  },
+  "education": {
+   "category": "social",
+   "synonyms": [
+    "education",
+    "educational",
+    "learning outcome",
+    "teaching",
+    "curriculum",
+    "students"
+   ],
+   "broad": [
+    "social science",
+    "pedagogy"
+   ]
+  },
+  "urbanization": {
+   "category": "social",
+   "synonyms": [
+    "urbanization",
+    "urbanisation",
+    "urban development",
+    "smart city",
+    "land use change"
+   ],
+   "broad": [
+    "urban planning",
+    "geography"
+   ]
+  },
+  "machine learning ethics": {
+   "category": "social",
+   "synonyms": [
+    "machine learning ethics",
+    "algorithmic fairness",
+    "responsible ai",
+    "ai ethics",
+    "bias in machine learning",
+    "fairness"
+   ],
+   "broad": [
+    "artificial intelligence",
+    "social science"
+   ]
+  },
+  "bayesian inference": {
+   "category": "math",
+   "synonyms": [
+    "Bayesian inference",
+    "bayesian inference",
+    "bayesian model",
+    "bayesian statistics",
+    "markov chain monte carlo",
+    "posterior distribution"
+   ],
+   "broad": [
+    "statistics",
+    "machine learning"
+   ]
+  },
+  "attention mechanism": {
+   "category": "cs",
+   "synonyms": [
+    "attention mechanism",
+    "attention mechanisms",
+    "attention",
+    "self-attention",
+    "cross-attention",
+    "attention layer",
+    "multi-head attention",
+    "attention model",
+    "transformer attention"
+   ],
+   "broad": [
+    "transformer",
+    "deep learning"
+   ]
+  },
+  "drug discovery": {
+   "category": "biomed",
+   "synonyms": [
+    "drug discovery",
+    "drug design",
+    "lead compound",
+    "hit compound",
+    "virtual screening",
+    "molecular docking"
+   ],
+   "broad": [
+    "pharmacology",
+    "machine learning"
+   ]
+  }
+ }
+}
