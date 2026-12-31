@@ -24,7 +24,7 @@ multilingual/
 │   ├── tokenizer.json
 │   └── onnx/model_quantized.onnx
 ├── embeddings/term_embeddings.npz  # NOT shipped — rebuild below
-└── scripts/                        # shipped build pipeline
+└── ../tools/lexicon_build/        # shipped build pipeline
 ```
 
 Missing files never break search: `sci_multilingual` degrades to a no-op and
@@ -33,19 +33,19 @@ Missing files never break search: `sci_multilingual` degrades to a no-op and
 ## Rebuild steps
 
 ```bash
-cd multilingual
+cd multilingual   # build scripts live in ../tools/lexicon_build/
 # 1) raw terminology pulls (resumable; writes raw/wd/*.jsonl)
-python3 scripts/fetch_wikidata2.py mesh cas classes seeds
-python3 scripts/assemble_wikidata.py
+python3 ../tools/lexicon_build/fetch_wikidata2.py mesh cas classes seeds
+python3 ../tools/lexicon_build/assemble_wikidata.py
 # 2) Wiktionary translations (download raw/kaikki_en.jsonl.gz from kaikki.org first)
-python3 scripts/kaikki_extract.py
+python3 ../tools/lexicon_build/kaikki_extract.py
 # 3) MUSE dictionaries (raw/muse/<lang>-en.txt from dl.fbaipublicfiles.com/arrival/dictionaries)
-python3 scripts/muse_filter.py
+python3 ../tools/lexicon_build/muse_filter.py
 # 4) unified lexicon
-python3 scripts/build_lexicon.py
+python3 ../tools/lexicon_build/build_lexicon.py
 # 5) embedding model (Hugging Face mirror accepted) + term index
 #    files: tokenizer.json + onnx/model_quantized.onnx from Xenova/paraphrase-multilingual-MiniLM-L12-v2
-python3 scripts/build_embeddings.py
+python3 ../tools/lexicon_build/build_embeddings.py
 ```
 
 Python dependencies: `requests numpy onnxruntime tokenizers==0.20.3 opencc-python-reimplemented orjson`.

@@ -1,10 +1,10 @@
 {
-  "name": "sci-research",
-  "display_name": "Sci Research",
-  "version": "4.0.0",
-  "description": "End-to-end academic research skill: domain-agnostic multilingual multi-source literature retrieval, a persistent reviewable literature library (SQLite + BibTeX/RIS/CSL-JSON/CSV + offline single-file HTML browser with manual triage), and citation-budgeted report writing (Nature-style structure, TikZ figures and visual-interpretation chapters, citation verification, red-team review, LaTeX/PDF export).",
+  "name": "sci-research-beta",
+  "display_name": "SCI 研究 Beta",
+  "version": "4.1.0-beta.1",
+  "description": "SCI research beta: end-to-end academic research skill with bundled OpenDataLoader PDF extraction (odl-pdf) and SAG2 local multi-hop retrieval. Multilingual multi-source literature retrieval, persistent reviewable literature library (SQLite + BibTeX/RIS/CSL-JSON/CSV + offline HTML), PDF-to-Markdown/JSON extraction with verification, local incremental full-text index and multi-hop search, citation-budgeted report writing, TikZ figures, citation audit and LaTeX/PDF export.",
   "author": "gxuzhanhong-netizen",
-  "license": "MIT",
+  "license": "MIT (bundled integrations: odl-pdf Apache-2.0, sag2 MIT)",
   "capabilities": [
     "bibtex_export",
     "csl_json_export",
@@ -29,13 +29,27 @@
     "report_writing",
     "citation_audit",
     "tikz_figures",
-    "manuscript_review"
+    "manuscript_review",
+    "pdf_extraction",
+    "odl_pdf_integration",
+    "table_and_layout_json",
+    "pdf_ocr_fallback_guidance",
+    "sag2_local_index",
+    "sag2_multi_hop_retrieval",
+    "related_document_explore",
+    "local_grep",
+    "incremental_index_update",
+    "library_to_sag2_corpus"
   ],
   "scripts": {
     "bootstrap": "python3 bootstrap.py [--install|--system|--models|--json]",
     "plan": "python3 report_plan.py --cites N --genre review",
     "search": "python3 sci_research.py \"<query>\" --target 1000 --out-dir results/run1",
     "library": "python3 library.py ingest|list|show|mark|tag|export|html|stats|runs",
+    "pdf_extract": "python3 scripts/pdf_extract.py <pdf-or-dir> --out-dir extracted/",
+    "library_corpus": "python3 scripts/library_corpus.py export|build",
+    "odl_pdf": "integrations/odl-pdf/scripts/odl <pdf> -f json,markdown -o out -q",
+    "sag2": "integrations/sag2/scripts/sag2 build|search|read|explore|grep|update",
     "audit": "python3 scripts/manuscript_audit.py draft.tex",
     "verify": "python3 scripts/ref_verify.py refs.bib",
     "tikz": "python3 scripts/tikz/lint_tikz.py fig.tex && python3 scripts/tikz/render_tikz.py fig.tex",
@@ -44,8 +58,30 @@
     "curator": "python3 lexicon_curator.py gaps|validate|install"
   },
   "requires": {
-    "core": ["Python 3.10+", "requests"],
-    "report": ["XeLaTeX + ctex", "poppler (pdftoppm)", "PyMuPDF", "TikZ/pgfplots", "Noto CJK fonts"],
-    "optional": ["numpy", "onnxruntime", "tokenizers", "pdfplumber", "opencc"]
+    "core": [
+      "Python 3.10+",
+      "requests"
+    ],
+    "report": [
+      "XeLaTeX + ctex",
+      "poppler (pdftoppm)",
+      "PyMuPDF",
+      "TikZ/pgfplots",
+      "Noto CJK fonts"
+    ],
+    "pdf": [
+      "Java 11+",
+      "opendataloader-pdf 2.7.0 (uv tool install; optional [hybrid] for OCR)"
+    ],
+    "local_search": [
+      "bundled integrations/sag2/bin/sag2-cli (Rust >= 1.88 only if rebuilding from source)"
+    ],
+    "optional": [
+      "numpy",
+      "onnxruntime",
+      "tokenizers",
+      "pdfplumber",
+      "opencc"
+    ]
   }
 }

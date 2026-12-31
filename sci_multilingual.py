@@ -294,39 +294,37 @@ class MultilingualLexicon:
         had_nonlatin = bool(CJK_RE.search(out) or KANA_RE.search(out) or
                             CYRILLIC_RE.search(out) or ARABIC_RE.search(out) or
                             HANGUL_RE.search(out))
+
+        def apply(fn, lang):
+            nonlocal out, all_hits
+            t, h = fn(out, lang)
+            out, all_hits = t, all_hits + h
+
         # script-based languages
         if CJK_RE.search(out) or KANA_RE.search(out):
             lang = "ja" if (KANA_RE.search(out) and "ja" in self.index and self.index["ja"]) else "zh"
             if KANA_RE.search(out) and CJK_RE.search(out):
                 # mixed Japanese: try ja first, then zh for leftover kanji
-                t, h = self._translate_cjk_greedy(out, "ja")
-                out, all_hits = t, all_hits + h
+                apply(self._translate_cjk_greedy, "ja")
                 if CJK_RE.search(out):
-                    t, h = self._translate_cjk_greedy(out, "zh")
-                    out, all_hits = t, all_hits + h
+                    apply(self._translate_cjk_greedy, "zh")
             else:
-                t, h = self._translate_cjk_greedy(out, lang)
-                out, all_hits = t, all_hits + h
+                apply(self._translate_cjk_greedy, lang)
         if CYRILLIC_RE.search(out):
             lang = "uk" if any(c in out for c in "іїєґІЇЄҐ") else "ru"
-            t, h = self._translate_space_tokens(out, lang)
-            out, all_hits = t, all_hits + h
+            apply(self._translate_space_tokens, lang)
             if lang == "uk" and CYRILLIC_RE.search(out):
-                t, h = self._translate_space_tokens(out, "ru")
-                out, all_hits = t, all_hits + h
+                apply(self._translate_space_tokens, "ru")
         if ARABIC_RE.search(out):
-            t, h = self._translate_space_tokens(out, "ar")
-            out, all_hits = t, all_hits + h
+            apply(self._translate_space_tokens, "ar")
         if HANGUL_RE.search(out):
-            t, h = self._translate_space_tokens(out, "ko")
-            out, all_hits = t, all_hits + h
+            apply(self._translate_space_tokens, "ko")
         # Latin-script languages (skip when the query already had a non-Latin script:
         # the remaining Latin tokens are canonical English terms produced above)
         if LATIN_RE.search(out) and not had_nonlatin:
             lang = self._detect_latin_lang(out)
             if lang and lang in self.index:
-                t, h = self._translate_space_tokens(out, lang)
-                out, all_hits = t, all_hits + h
+                apply(self._translate_space_tokens, lang)
             elif not lang:
                 # no stopword/diacritic cue: pick the Latin language with most lexicon hits
                 best = None
@@ -334,8 +332,8 @@ class MultilingualLexicon:
                     if cand not in self.index:
                         continue
                     t, h = self._translate_space_tokens(out, cand)
-                    if h and (best is None or len(h) > len(best[2])):
-                        best = (t, h, h)
+                    if h and (best is None or len(h) > len(best[1])):
+                        best = (t, h)
                 if best is not None:
                     out, all_hits = best[0], all_hits + best[1]
         out = re.sub(r"\s+", " ", out).strip()
@@ -400,7 +398,6 @@ def translate_text(text: str) -> str:
 # Multilingual embedding fallback (ONNX MiniLM, 384-d, 50 languages)
 # ---------------------------------------------------------------------------
 _EMB_CACHE = {"session": None, "tokenizer": None, "matrix": None, "terms": None}
-_EMB_IMPORT_RE = re.compile(r"[A-Za-z0-9]")
 
 
 def embeddings_available() -> bool:

@@ -12,7 +12,7 @@ from pathlib import Path
 
 import requests
 
-HERE = Path(__file__).resolve().parent.parent
+HERE = Path(__file__).resolve().parents[2] / "multilingual"
 WD = HERE / "raw" / "wd"
 UA = "Mozilla/5.0 (compatible; sci-search-terminology-research/1.0)"
 PREFIXES = ("PREFIX wdt: <http://www.wikidata.org/prop/direct/>\n"

@@ -1,8 +1,8 @@
-# sci-research (v4.0.0)
+# sci-research-beta (v4.1.0-beta.1)
 
 > **检索 → 文献库 → 成稿：一个技能完成。** 任意学科、任意语言的一条研究问题，变成可人工核对的文献库，再变成按指定引用篇数写成的论文、综述或专著。
 
-开源仓库：[gxuzhanhong-netizen/sci-research](https://github.com/gxuzhanhong-netizen/sci-research)（`sci-search` v2.2 的后继；v4 并入原 `sci-report`）。
+开源上游：[gxuzhanhong-netizen/sci-research](https://github.com/gxuzhanhong-netizen/sci-research)（`sci-search` v2.2 的后继；v4 并入原 `sci-report`）。本目录是独立的 **v4.1-beta 技能**（slug `sci-research-beta`，中文名「SCI 研究 Beta」），在 v4.0.0 基础上完整内置 `odl-pdf` 与 `sag2` 两个子技能。
 
 v3 的检索内核保持不变：领域无关的数据驱动查询规划、15+ 语言词表、多源检索、去重与透明排序、BibTeX/RIS/CSL-JSON 导出、可复现 manifest。v4 在其上补了三件事——**调用即自检依赖**、**调用即询问是否写报告与引用多少篇**、**每次检索都沉淀成可人工查看的文献库**。
 
@@ -18,6 +18,14 @@ v3 的检索内核保持不变：领域无关的数据驱动查询规划、15+ �
 | 引用与正文脱节 | 引文漂移、凑引用 | claim–evidence matrix + `manuscript_audit.py` + `ref_verify.py` |
 | 结构图靠生成式图片 | 文字乱码、箭头错位 | TikZ 按构造布局 + `lint_tikz.py`（编译/缺字/几何重叠）+ 人工看图 |
 
+## v4.1-beta 新增（融合 odl-pdf 与 sag2）
+
+- **内置 PDF 结构化提取（`integrations/odl-pdf/`）**：OpenDataLoader PDF（ODL）2.7.0；`scripts/pdf_extract.py` 批量把 PDF 转成 JSON（含页码/坐标/元素类型）+ Markdown + `manifest.json`；遇到 PDF 附件、表格、版面、扫描件判断时自动走该流程。ODL 原生命令、静默失败排查、Hybrid/OCR 指南完整保留在 `integrations/odl-pdf/SKILL.md` 与 references/scripts 中。
+- **内置 SAG2 本地多跳检索（`integrations/sag2/`）**：自带 `bin/sag2-cli`；`scripts/library_corpus.py` 把文献库与 PDF Markdown 导出为语料目录，并构建可增量更新、可 `read`/`grep` 的 contentless 索引；支持 `search → read → explore/新 query` 的 2–4 跳循环，引用可回溯到 `path`/`doc=`。
+- **依赖自检扩展**：`bootstrap.py` 新增 `pdf`（Java + ODL）与 `local`（SAG2）两级检查，缺失只降级对应扩展，不影响 v4 主流程。
+- **法规/流程整合**：`references/08-pdf-and-multihop.md` 给出两条链路的触发条件、命令、验证、证据回写与失败处理；写作质量闸门扩到 17 问，交付契约新增 PDF/SAG2 产物与 `multihop_log.csv`。
+- **集成测试**：新增 `tests/test_beta_integrations.py`，覆盖 PDF 批量抽取、文献库/PDF→语料导出、SAG2 增量建索引与 `search`/`read` 端到端。
+
 ## v4 新增
 
 - **调用即自检**：`bootstrap.py` 分 core / report / optional 三级检查依赖；`--install` 自动补 Python 包，`--system` 给出系统包命令，`--models` 拉取可选多语模型。
@@ -29,6 +37,11 @@ v3 的检索内核保持不变：领域无关的数据驱动查询规划、15+ �
 - **32 项离线测试**：查询规划、评分、导出、清单、引用核验、稿件审计、文献库、预算、TikZ 编译。
 
 ## 快速开始
+
+```bash
+# 0. 环境自检（core / report / pdf / local / optional）
+python3 bootstrap.py
+```
 
 ```bash
 # 1. 环境自检（缺什么直接告诉你，并给修复命令）
@@ -49,6 +62,17 @@ python3 library.py export --out library/refs.bib --format bib --status keep
 
 # 5. 规划并写作（示例：200 篇引用的综述）
 python3 report_plan.py --cites 200 --genre review --json report_plan.json
+
+# 6. 可选：PDF → 结构化提取（触发 odl-pdf）
+python3 scripts/pdf_extract.py paper.pdf --out-dir extracted/paper
+
+# 7. 可选：文献库 + PDF → SAG2 本地多跳检索
+python3 scripts/library_corpus.py export --library library/library.sqlite3 \
+  --pdf-dir extracted/markdown --out-dir local_corpus
+python3 scripts/library_corpus.py build --corpus local_corpus \
+  --index local_corpus.sag2.sqlite --index-workers 2
+integrations/sag2/scripts/sag2 search --index local_corpus.sag2.sqlite \
+  --source-dir local_corpus --query "你的问题" --limit 10 --json
 ```
 
 ## 三层能力
@@ -111,6 +135,7 @@ python3 library.py runs
    - 用户已明确 → 不重复问；
    - 用户拒答 → 默认"标准综述 + 100 篇"，并在开头声明假设。
 3. **然后按预算执行**：`report_plan.py` 给出检索目标与写作规模；检索 → 入库 → HTML 核对 → 分诊 → 写作 → 审计 → 导出。
+4. **路由扩展**：遇到 PDF 走 `scripts/pdf_extract.py` / `integrations/odl-pdf/`；遇到多级/多跳/本地全文检索走 `scripts/library_corpus.py` + `integrations/sag2/`，两者产物都回写文献库并纳入引用证据链。
 
 ## 环境要求
 
@@ -119,12 +144,16 @@ python3 library.py runs
 | core | Python ≥ 3.10、`requests` | 无法检索 |
 | report | XeLaTeX + `ctex`、`pdftoppm`、`PyMuPDF`、TikZ/pgfplots、Noto CJK 字体 | 可检索建库，不能出 PDF/图 |
 | optional | `numpy`、`onnxruntime`、`tokenizers`、`pdfplumber`、`opencc` | 多语 OOV 回退、PDF 表格抽取、简繁转换降级 |
+| pdf | Java 11+、`opendataloader-pdf` 2.7.0（内置 `integrations/odl-pdf/` 包装器；Hybrid/OCR 为可选 extra） | 不能从 PDF 提取结构化文本 |
+| local | 内置 `integrations/sag2/bin/sag2-cli`（Rust >= 1.88 仅在重编译时需要） | 本地多跳检索不可用 |
 
 ```bash
 python3 bootstrap.py --install          # Python 包
 python3 bootstrap.py --system           # 打印 apt/brew 命令（root 下会执行）
 python3 bootstrap.py --models           # 可选多语模型（ONNX + tokenizer）
 python3 bootstrap.py --build-embeddings # 重建 term_embeddings.npz
+bash integrations/odl-pdf/scripts/ensure_cli.sh   # 检查/补齐 Java+ODL（当前环境已装）
+bash integrations/sag2/scripts/ensure_cli.sh      # 检查内置 SAG2 二进制（缺失时才需 Rust 重建）
 ```
 
 ## 目录结构
@@ -147,8 +176,11 @@ sci-research/
 ├── multilingual/                # lexicon.json.gz、INSTALL.md、构建脚本
 ├── references/01..07            # 写作规范
 ├── assets/tikz-template.tex
-├── scripts/                     # manuscript_audit、ref_verify、tikz/*
-├── tests/                       # 32 项离线测试
+├── scripts/                     # manuscript_audit、ref_verify、tikz/*、pdf_extract.py、library_corpus.py
+├── integrations/odl-pdf/        # 内置 PDF 结构化提取子技能（Apache-2.0）
+├── integrations/sag2/           # 内置 SAG2 多跳检索子技能 + bin/sag2-cli（MIT）
+├── references/08-pdf-and-multihop.md  # PDF 与多跳检索规程
+├── tests/                       # 32 项原有测试 + beta 集成测试
 ├── benchmarks/cases.json
 └── docs/                        # 学术规范与版本报告
 ```
@@ -163,10 +195,16 @@ sci-research/
 ## 测试与评测
 
 ```bash
-python3 -m unittest discover -s tests -v          # 32 项离线测试
+python3 -m unittest discover -s tests -v          # 36 项离线测试（32 项原有 + 4 项 beta 集成）
 python3 sci_eval.py --case benchmarks/cases.json --all --target 1000 --out-dir eval_all
+
+# Beta 基线与集成基准：核心一致性 + 查询规划/预算/文献库导出 + PDF + SAG2
+python3 benchmarks/beta_benchmark.py --baseline ../sci-research \
+  --library library/library.sqlite3 --work-dir /tmp/beta-bench
 ```
+
+最近一次基准结果见 `docs/V4_1_BETA_BENCHMARK.md`：核心文件 54/54 SHA-256 一致、查询规划 10/10 一致、文献库导出格式一致、基线 32 项与 beta 36 项测试全部通过；PDF 文本/表格/无文本拦截通过；SAG2 在 2,773 条真实文献库上建索引约 1.6 s、索引 8.95 MB、检索中位约 0.10 s，增量更新通过。
 
 ## 许可与致谢
 
-MIT。方法论来源与数据许可见 [NOTICE.md](NOTICE.md)；版本变更见 [CHANGELOG.md](CHANGELOG.md)。
+MIT（`integrations/odl-pdf/` 为 Apache-2.0，`integrations/sag2/` 为 MIT；详见 [NOTICE.md](NOTICE.md)）。方法论来源与数据许可见 NOTICE；版本变更见 [CHANGELOG.md](CHANGELOG.md)。

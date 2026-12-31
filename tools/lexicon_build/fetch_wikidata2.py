@@ -17,7 +17,7 @@ from pathlib import Path
 
 import requests
 
-HERE = Path(__file__).resolve().parent.parent
+HERE = Path(__file__).resolve().parents[2] / "multilingual"
 WD = HERE / "raw" / "wd"
 WD.mkdir(parents=True, exist_ok=True)
 

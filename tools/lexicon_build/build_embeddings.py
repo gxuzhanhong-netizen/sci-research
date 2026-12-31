@@ -11,7 +11,7 @@ from pathlib import Path
 
 import numpy as np
 
-HERE = Path(__file__).resolve().parent.parent
+HERE = Path(__file__).resolve().parents[2] / "multilingual"
 SKILL = HERE.parent
 sys.path.insert(0, str(SKILL))
 

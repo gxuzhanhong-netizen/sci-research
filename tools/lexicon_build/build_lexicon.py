@@ -17,7 +17,7 @@ import time
 from collections import defaultdict
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent.parent
+HERE = Path(__file__).resolve().parents[2] / "multilingual"
 RAW = HERE / "raw"
 
 LANGS = ["zh", "ru", "de", "fr", "es", "pt", "it", "ja", "ko", "ar",

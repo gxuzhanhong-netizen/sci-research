@@ -19,6 +19,13 @@ Data and model sources used by the retrieval and multilingual layers:
 | MUSE bilingual dictionaries | bilingual term pairs | CC BY-SA 3.0 |
 | `Xenova/paraphrase-multilingual-MiniLM-L12-v2` | optional ONNX sentence embeddings | Apache-2.0 |
 
-No code or substantial verbatim text from third-party repositories is copied into this skill. The library,
-bootstrap, planning, audit and figure-checking scripts were written or adapted for this workspace and are
-MIT-licensed together with the rest of the skill.
+The library, bootstrap, planning, audit and figure-checking scripts were written or adapted for this workspace and are MIT-licensed together with the rest of the skill, **except** the bundled files under `integrations/` noted below.
+
+## v4.1-beta bundled integrations
+
+| Bundled path | Upstream source | Version / commit | License | Notes |
+|---|---|---|---|---|
+| `integrations/odl-pdf/` | `https://github.com/opendataloader-project/opendataloader-pdf` (`skills/odl-pdf/`) | commit `8c7310ba3260d3f0368dfb4f08d69777be89bebf`; runtime `opendataloader-pdf` 2.7.0 (official PyPI release, installed separately via `uv tool`) | Apache-2.0 | Upstream `SKILL.md`、6 份 `references/`、4 个 scripts、LICENSE、NOTICE 原样收录；本地增加 `scripts/odl`、`scripts/odl-hybrid`、`scripts/ensure_cli.sh` 包装器与部署说明。许可证见 `integrations/odl-pdf/assets/LICENSE-Apache-2.0.txt` 与 `NOTICE-opendataloader-pdf.txt`。 |
+| `integrations/sag2/` | `https://github.com/brianmiller123/sag2-rs` | source commit `9f932623f735ab691f00cfef865c0aa75a9ddea7`; `bin/sag2-cli` built from that source | MIT | 上游技能 `SKILL.md`、`references/`、`scripts/` 与本机构建的 `bin/sag2-cli` 收录；许可证见 `integrations/sag2/assets/LICENSE-sag2-rs.txt`。 |
+
+Scripts added by the beta integration (`scripts/pdf_extract.py`, `scripts/library_corpus.py`, `references/08-pdf-and-multihop.md`) are original to this workspace and MIT-licensed. The bundled `integrations/` files remain under their upstream licenses.

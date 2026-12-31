@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Wrapper that locates the skill-bundled sag2-cli binary, an override, or PATH.
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+if [[ -n "${SAG2_CLI:-}" && -x "${SAG2_CLI}" ]]; then
+  exec "${SAG2_CLI}" "$@"
+fi
+if [[ -x "$ROOT/bin/sag2-cli" ]]; then
+  exec "$ROOT/bin/sag2-cli" "$@"
+fi
+if command -v sag2-cli >/dev/null 2>&1; then
+  exec sag2-cli "$@"
+fi
+echo "sag2-cli not found. Run: $ROOT/scripts/ensure_cli.sh (requires Rust >= 1.88 for a source build)." >&2
+exit 3

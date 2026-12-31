@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root{--ink:#1c2430;--muted:#6b7785;--line:#e3e8ef;--bg:#f7f9fc;--accent:#1f4e79;--keep:#1f7a4d;--ex:#b23b3b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 -apple-system,"Segoe UI","Noto Sans CJK SC","PingFang SC",sans-serif}
+header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);padding:14px 22px}
+h1{margin:0 0 8px;font-size:17px;font-weight:700;color:var(--accent)}
+.sub{color:var(--muted);font-size:12px;margin-bottom:10px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search],select{padding:6px 9px;border:1px solid var(--line);border-radius:6px;font-size:13px;background:#fff}
+input[type=search]{min-width:280px;flex:1}
+button{padding:6px 11px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;font-size:13px}
+button:hover{border-color:var(--accent);color:var(--accent)}
+.count{color:var(--muted);font-size:12px;margin-left:auto}
+.starwrap{display:inline-flex;align-items:center;gap:5px;font-size:13px;color:var(--muted);cursor:pointer;white-space:nowrap}
+main{padding:16px 22px 60px;max-width:1180px;margin:0 auto}
+.row{background:#fff;border:1px solid var(--line);border-radius:8px;padding:11px 14px;margin-bottom:8px}
+.row:hover{border-color:#b9c6d6}
+.hd{display:flex;gap:10px;align-items:baseline;cursor:pointer}
+.y{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px;min-width:42px}
+.t{font-weight:600;flex:1}
+.badge{font-size:11px;padding:1px 6px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.badge.keep{color:var(--keep);border-color:#bfe0cd}
+.badge.exclude{color:var(--ex);border-color:#e8c4c4}
+.meta{color:var(--muted);font-size:12px;margin:4px 0 0 52px}
+.ab{margin:10px 0 0 52px;white-space:pre-wrap;font-size:13px;color:#2c3745;display:none}
+.ab.open{display:block}
+.acts{margin:8px 0 0 52px;display:none;gap:8px;flex-wrap:wrap}
+.acts.open{display:flex}
+.acts a{font-size:12px;color:var(--accent);text-decoration:none;border-bottom:1px dotted var(--accent)}
+.tag{background:#eef3f9;color:#34506e;border-radius:4px;padding:0 5px;font-size:11px;margin-left:4px}
+footer{color:var(--muted);font-size:12px;padding:0 22px 30px;max-width:1180px;margin:0 auto}
+kbd{background:#eef1f5;border-radius:3px;padding:0 4px;font-size:11px}
+</style></head>
+<body>
+<header>
+  <h1>__TITLE__</h1>
+  <div class="sub">离线浏览页 · 数据来自本地文献库（SQLite） · 不含任何网络请求</div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="搜索标题 / 摘要 / 作者 / 期刊 / DOI（按 / 聚焦）">
+    <select id="status"><option value="all">全部状态</option><option value="inbox">待读（inbox）</option><option value="keep">保留（keep）</option><option value="maybe">待定（maybe）</option><option value="exclude">排除（exclude）</option></select>
+    <select id="yfrom"></select><select id="yto"></select>
+    <label class="starwrap"><input type="checkbox" id="star"> 只看星标</label>
+    <select id="sort"><option value="score">按相关度</option><option value="year">按年份</option><option value="cited">按被引</option></select>
+    <button id="dl">下载筛选结果 .bib</button>
+    <span class="count" id="count"></span>
+  </div>
+</header>
+<main id="list"></main>
+<footer>
+  单击条目展开摘要与操作；<kbd>/</kbd> 聚焦搜索框。分诊写回用命令行：
+  <code>python3 library.py mark &lt;ID&gt; --status keep --star --note "..."</code>。
+  本页为只读快照，重新生成即可看到最新状态。
+</footer>
+<script>
+const DATA = __DATA__;
+const $ = id => document.getElementById(id);
+const esc = s => (s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const years = DATA.map(d=>d.year).filter(y=>y);
+const ymin = years.length?Math.min(...years):0, ymax = years.length?Math.max(...years):0;
+function fillYear(sel, val){ for(let y=ymax;y>=ymin;y--){const o=document.createElement("option");o.value=y;o.textContent=y;sel.appendChild(o);} sel.value=val; }
+fillYear($("yfrom"),""); fillYear($("yto"),"");
+$("yfrom").insertAdjacentHTML("afterbegin",'<option value="">起始年</option>');
+$("yto").insertAdjacentHTML("afterbegin",'<option value="">截止年</option>');
+$("yfrom").value=""; $("yto").value="";
+let current = [];
+function match(d){
+  const q = $("q").value.trim().toLowerCase();
+  if(q && !(d.title+" "+d.abstract+" "+d.authors.join(" ")+" "+d.journal+" "+d.doi+" "+d.tags).toLowerCase().includes(q)) return false;
+  const st = $("status").value; if(st!=="all" && d.status!==st) return false;
+  if($("star").checked && !d.star) return false;
+  if($("yfrom").value && (!d.year || d.year < +$("yfrom").value)) return false;
+  if($("yto").value && (!d.year || d.year > +$("yto").value)) return false;
+  return true;
+}
+function render(){
+  const sort = $("sort").value;
+  current = DATA.filter(match).sort((a,b)=> sort==="year" ? (b.year||0)-(a.year||0) : sort==="cited" ? b.cited-a.cited : b.score-a.score);
+  $("count").textContent = current.length + " / " + DATA.length + " 条";
+  $("list").innerHTML = current.map((d,i)=>`
+    <div class="row" data-i="${i}">
+      <div class="hd" onclick="toggle(${i})">
+        <span class="y">${d.year||"—"}</span>
+        <span class="t">${esc(d.title)||"(无标题)"}</span>
+        ${d.oa?'<span class="badge">OA</span>':''}
+        <span class="badge ${d.status}">${d.status}${d.star?" ★":""}</span>
+      </div>
+      <div class="meta">${esc(d.first||"—")} · ${esc(d.journal||"—")} · 相关度 ${(d.score||0).toFixed(1)} · 被引 ${d.cited||0}${d.tags?` <span class="tag">${esc(d.tags)}</span>`:""}</div>
+      <div class="ab" id="ab${i}">${esc(d.abstract)||"(无摘要)"}${d.notes?`\n\n【笔记】${esc(d.notes)}`:""}</div>
+      <div class="acts" id="ac${i}">
+        ${d.url?`<a href="${esc(d.url)}" target="_blank" rel="noopener">打开原文</a>`:""}
+        ${d.doi?`<a href="https://doi.org/${esc(d.doi)}" target="_blank" rel="noopener">DOI</a>`:""}
+        <a href="#" onclick="copyBib(${i});return false;">复制 BibTeX</a>
+        <a href="#" onclick="copyId(${i});return false;">复制 ID（${d.id}）</a>
+        <span class="badge">来源：${esc((d.sources||[]).join(", ")||"—")}</span>
+      </div>
+    </div>`).join("");
+}
+function toggle(i){ $("ab"+i).classList.toggle("open"); $("ac"+i).classList.toggle("open"); }
+function copyBib(i){ navigator.clipboard.writeText(current[i].bib).then(()=>toast("BibTeX 已复制")); }
+function copyId(i){ navigator.clipboard.writeText(current[i].id).then(()=>toast("ID 已复制")); }
+let t;
+function toast(msg){ let el=document.getElementById("toast"); if(!el){el=document.createElement("div");el.id="toast";
+  el.style.cssText="position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1c2430;color:#fff;padding:8px 14px;border-radius:6px;font-size:13px;z-index:99";
+  document.body.appendChild(el);} el.textContent=msg; clearTimeout(t); t=setTimeout(()=>el.remove(),1600); }
+$("dl").onclick = () => {
+  const bib = current.map(d=>d.bib).join("\n\n");
+  const blob = new Blob([bib], {type:"application/x-bibtex;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "library_selection.bib"; a.click();
+  URL.revokeObjectURL(a.href);
+};
+["q","status","yfrom","yto","sort"].forEach(id=>$(id).addEventListener("input",render));
+$("star").addEventListener("change",render);
+document.addEventListener("keydown",e=>{ if(e.key==="/" && document.activeElement.tagName!=="INPUT"){e.preventDefault();$("q").focus();} });
+render();
+</script></body></html>

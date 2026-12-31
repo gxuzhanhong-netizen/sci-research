@@ -248,7 +248,6 @@ from research_planner import (
     CONCEPTS,
     prep_text,
     term_regex,
-    tokenize as _tokenize_query,
     build_query_plan,
     boolean_query,
     build_source_query,
@@ -389,6 +388,42 @@ def _deadline_left(deadline):
     return deadline - time.time()
 
 
+def _set_error(status, exc, *, rate_limited=False, redact=None, limit=160):
+    """Record a fetch failure without leaking credentials or changing control flow."""
+    if not status:
+        return
+    msg = redact(str(exc)) if redact else str(exc)
+    status.status = 'rate_limited' if rate_limited else 'error'
+    status.message = msg[:limit]
+
+
+def _set_hit_count(status, value):
+    if status is None:
+        return
+    try:
+        status.hit_count = int(value)
+    except Exception:
+        pass
+
+
+def _parallel_pages(fetch_page, first, pages_total, deadline):
+    """Fetch pages 2..N concurrently; page 1 is already available as ``first``."""
+    pages_data = {1: first}
+    if pages_total > 1:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            futs = {pool.submit(fetch_page, p): p for p in range(2, pages_total + 1)}
+            for fut in as_completed(futs):
+                p = futs[fut]
+                if _deadline_left(deadline) <= 5:
+                    fut.cancel()
+                    continue
+                try:
+                    pages_data[p] = fut.result()
+                except Exception:
+                    pass
+    return pages_data
+
+
 # ---------------------------------------------------------------------------
 # Source fetchers (each returns list of normalized paper dicts)
 # ---------------------------------------------------------------------------
@@ -439,9 +474,8 @@ class ArxivFetcher(BaseFetcher):
             try:
                 content = http_get(url, timeout=30, retries=2).decode('utf-8')
             except FetchError as e:
-                if status and not papers:
-                    status.status = 'error'
-                    status.message = str(e)[:160]
+                if not papers:
+                    _set_error(status, e)
                 break
             root = ET.fromstring(content)
             entries = root.findall('atom:entry', self.NS)
@@ -620,16 +654,11 @@ class PubmedFetcher(BaseFetcher):
                 'retmax': min(int(max_results), 10000), 'sort': 'relevance',
             }).decode('utf-8'))
         except FetchError as e:
-            if status:
-                status.status = 'error'
-                status.message = str(e)[:160]
+            _set_error(status, e)
             return []
         result = search_data.get('esearchresult', {})
         if status and result.get('count'):
-            try:
-                status.hit_count = int(result['count'])
-            except Exception:
-                pass
+            _set_hit_count(status, result['count'])
         ids = result.get('idlist', [])
         if status:
             status.hit_count = status.hit_count if status.hit_count is not None else len(ids)
@@ -679,34 +708,16 @@ class EuropePMCFetcher(BaseFetcher):
         try:
             first = fetch_page(1)
         except Exception as e:
-            if status:
-                status.status = 'error'
-                status.message = str(e)[:160]
+            _set_error(status, e)
             return []
         total = first.get('hitCount') or 0
-        if status:
-            try:
-                status.hit_count = int(total)
-            except Exception:
-                pass
+        _set_hit_count(status, total)
         if total == 0:
             return []
         page_size = 100
         pages_total = min(int(math.ceil(min(total, max_results) / page_size)), 12)
-        pages_data = {1: first}
-        if pages_total > 1:
-            # Parallel page fetching (page param is independent per request)
-            with ThreadPoolExecutor(max_workers=6) as pool:
-                futs = {pool.submit(fetch_page, p, page_size): p for p in range(2, pages_total + 1)}
-                for fut in as_completed(futs):
-                    p = futs[fut]
-                    if _deadline_left(deadline) <= 5:
-                        fut.cancel()
-                        continue
-                    try:
-                        pages_data[p] = fut.result()
-                    except Exception:
-                        pass
+        # Parallel page fetching (page param is independent per request)
+        pages_data = _parallel_pages(lambda p: fetch_page(p, page_size), first, pages_total, deadline)
 
         papers = []
         for p in sorted(pages_data):
@@ -810,11 +821,8 @@ class OpenAlexFetcher(BaseFetcher):
                         status.status = 'rate_limited' if e.status_code == 429 else 'error'
                     status.message = (f'partial page {page - 1}: ' if page > 1 else '') + str(e)[:150]
                 break
-            if page == 1 and status:
-                try:
-                    status.hit_count = int(data.get('meta', {}).get('count', 0))
-                except Exception:
-                    pass
+            if page == 1:
+                _set_hit_count(status, data.get('meta', {}).get('count', 0))
             results = data.get('results', []) or []
             if not results:
                 break
@@ -1015,16 +1023,12 @@ class CrossrefFetcher(BaseFetcher):
             try:
                 data = json.loads(http_get(url, timeout=45, retries=2, backoff=3).decode('utf-8'))
             except FetchError as e:
-                if status and not papers:
-                    status.status = 'rate_limited' if e.status_code == 429 else 'error'
-                    status.message = str(e)[:160]
+                if not papers:
+                    _set_error(status, e, rate_limited=(e.status_code == 429))
                 break
             msg = data.get('message', {})
-            if status and not papers:
-                try:
-                    status.hit_count = int(msg.get('total-results', 0))
-                except Exception:
-                    pass
+            if not papers:
+                _set_hit_count(status, msg.get('total-results', 0))
             items = msg.get('items', []) or []
             if not items:
                 break
@@ -1100,9 +1104,7 @@ class OpenAIREFetcher(BaseFetcher):
         try:
             first = fetch_page(1)
         except Exception as e:
-            if status:
-                status.status = 'error'
-                status.message = str(e)[:160]
+            _set_error(status, e)
             return []
         header = first.get('response', {}).get('header', {})
         total = header.get('total', {})
@@ -1114,19 +1116,7 @@ class OpenAIREFetcher(BaseFetcher):
         if status:
             status.hit_count = total_n
         pages_total = min(int(math.ceil(min(total_n or max_results, max_results) / page_size)), 40)
-        pages_data = {1: first}
-        if pages_total > 1:
-            with ThreadPoolExecutor(max_workers=6) as pool:
-                futs = {pool.submit(fetch_page, p): p for p in range(2, pages_total + 1)}
-                for fut in as_completed(futs):
-                    p = futs[fut]
-                    if _deadline_left(deadline) <= 5:
-                        fut.cancel()
-                        continue
-                    try:
-                        pages_data[p] = fut.result()
-                    except Exception:
-                        pass
+        pages_data = _parallel_pages(fetch_page, first, pages_total, deadline)
 
         papers = []
         for p in sorted(pages_data):
@@ -1216,15 +1206,9 @@ class WoSFetcher(BaseFetcher):
             data = json.loads(http_get(url, headers={'X-ApiKey': self.api_key, 'Accept': 'application/json'},
                                        timeout=30, retries=2).decode('utf-8'))
         except FetchError as e:
-            if status:
-                status.status = 'error'
-                status.message = str(e)[:160]
+            _set_error(status, e)
             return []
-        if status:
-            try:
-                status.hit_count = int(data.get('metadata', {}).get('totalHits', 0) or 0)
-            except Exception:
-                pass
+        _set_hit_count(status, data.get('metadata', {}).get('totalHits', 0) or 0)
         papers = []
         for hit in data.get('hits', []) or []:
             names_raw = hit.get('names', {})
@@ -1272,15 +1256,9 @@ class SpringerFetcher(BaseFetcher):
         try:
             data = json.loads(http_get(url, timeout=30, retries=2).decode('utf-8'))
         except FetchError as e:
-            if status:
-                status.status = 'error'
-                status.message = re.sub(r'(api_key=)[^&\s]+', r'\1[REDACTED]', str(e))[:160]
+            _set_error(status, e, redact=lambda m: re.sub(r'(api_key=)[^&\s]+', r'\1[REDACTED]', m))
             return []
-        if status:
-            try:
-                status.hit_count = int(data.get('result', [{}])[0].get('total', 0))
-            except Exception:
-                pass
+        _set_hit_count(status, data.get('result', [{}])[0].get('total', 0))
         papers = []
         for record in data.get('records', []) or []:
             authors = [c.get('creator', '') for c in record.get('creators', []) if c.get('creator')]
@@ -1329,15 +1307,9 @@ class ScopusFetcher(BaseFetcher):
         try:
             data = json.loads(http_get(url, headers=headers, timeout=30, retries=2).decode('utf-8'))
         except FetchError as e:
-            if status:
-                status.status = 'error'
-                status.message = re.sub(r'(apiKey|api_key)=[^&\s]+', r'\1=[REDACTED]', str(e))[:160]
+            _set_error(status, e, redact=lambda m: re.sub(r'(apiKey|api_key)=[^&\s]+', r'\1=[REDACTED]', m))
             return []
-        if status:
-            try:
-                status.hit_count = int(data.get('search-results', {}).get('opensearch:totalResults', 0))
-            except Exception:
-                pass
+        _set_hit_count(status, data.get('search-results', {}).get('opensearch:totalResults', 0))
         papers = []
         for entry in data.get('search-results', {}).get('entry', []) or []:
             if entry.get('@_fa') == 'true' or 'error' in entry:
@@ -1426,8 +1398,7 @@ def fetch_all_sources(plan: dict, source_names: list, per_source_limit,
         try:
             fetcher = FETCHER_CLASSES[name]()
         except Exception as e:
-            st.status = 'error'
-            st.message = str(e)[:160]
+            _set_error(st, e)
             continue
         if not fetcher.is_available():
             st.status = 'skipped'
@@ -1453,8 +1424,7 @@ def fetch_all_sources(plan: dict, source_names: list, per_source_limit,
                 st.status = 'ok'
         except Exception as e:
             res = []
-            st.status = 'error'
-            st.message = str(e)[:160]
+            _set_error(st, e)
         st.elapsed_s = time.time() - t0
         st.fetched = len(res)
         stamp = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())

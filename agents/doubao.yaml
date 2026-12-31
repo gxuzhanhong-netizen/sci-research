@@ -1,0 +1,7 @@
+interface:
+  display_name: "SCI 研究 Beta"
+  short_description: "检索、文献库与成稿，内置 PDF 结构化提取和 SAG2 多跳检索"
+  default_prompt: "使用 $sci-research-beta 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true

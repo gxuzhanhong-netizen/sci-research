@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""bootstrap.py — 调用前的环境自检与依赖安装（sci-research v4）。
+"""bootstrap.py — 调用前的环境自检与依赖安装（sci-research-beta v4.1）。
 
 用法
 ----
@@ -14,6 +14,8 @@
 ----
 core     : Python>=3.10、requests —— 缺了无法检索
 report   : XeLaTeX + ctex、poppler(pdftoppm)、PyMuPDF、TikZ 宏包、中文字体 —— 缺了无法出 PDF/图
+pdf      : Java 11+、内置 integrations/odl-pdf/ —— 缺了 PDF 识别不可用
+local    : 内置 integrations/sag2/ —— 缺了本地多跳检索不可用
 optional : numpy / onnxruntime / tokenizers / pdfplumber / opencc —— 缺了只降级
 
 退出码：0 = core 齐全（默认）；1 = core 缺失；加 --strict 时 report 缺失也返回 1。
@@ -123,6 +125,47 @@ def check_binaries() -> list[dict]:
     return rows
 
 
+def check_integrations() -> list[dict]:
+    """v4.1-beta 内置扩展：PDF 结构化提取（odl-pdf）与本地多跳检索（SAG2）。
+
+    缺失只降级相应扩展能力，不影响 v4 的检索/文献库/成稿主流程；
+    修复脚本随技能打包，不在自检阶段自动改环境。
+    """
+    rows = []
+    java = shutil.which("java")
+    if java:
+        rc, out = run(["java", "-version"], timeout=10)
+        first = (out or "").splitlines()[0] if out else "java 可用"
+        rows.append({"tier": "pdf", "name": "bin:java", "status": OK if rc == 0 else WARN,
+                     "detail": first, "fix": "安装 Java 11+ 并加入 PATH"})
+    else:
+        rows.append({"tier": "pdf", "name": "bin:java", "status": MISS, "detail": "未找到 java",
+                     "fix": "安装 Java 11+（OpenDataLoader PDF 运行时依赖）"})
+
+    odl = HERE / "integrations" / "odl-pdf" / "scripts" / "odl"
+    if odl.exists():
+        rc, out = run([str(odl), "--help"], timeout=20)
+        ok = rc == 0
+        detail = "内置 odl-pdf 可用" if ok else (out or "调用失败").splitlines()[-1][:120]
+    else:
+        ok, detail = False, "缺少 integrations/odl-pdf/scripts/odl"
+    rows.append({"tier": "pdf", "name": "ext:odl-pdf", "status": OK if ok else MISS,
+                 "detail": detail,
+                 "fix": f"bash {HERE / 'integrations/odl-pdf/scripts/ensure_cli.sh'}"})
+
+    sag2 = HERE / "integrations" / "sag2" / "scripts" / "sag2"
+    if sag2.exists():
+        rc, out = run([str(sag2), "--help"], timeout=20)
+        ok = rc == 0
+        detail = "内置 sag2-cli 可用" if ok else (out or "调用失败").splitlines()[-1][:120]
+    else:
+        ok, detail = False, "缺少 integrations/sag2/scripts/sag2"
+    rows.append({"tier": "local", "name": "ext:sag2", "status": OK if ok else MISS,
+                 "detail": detail,
+                 "fix": f"bash {HERE / 'integrations/sag2/scripts/ensure_cli.sh'}"})
+    return rows
+
+
 def check_latex_packages() -> list[dict]:
     rows = []
     if not shutil.which("xelatex"):
@@ -197,7 +240,7 @@ def download_models(force: bool = False) -> int:
 
 
 def build_embeddings() -> int:
-    script = HERE / "multilingual" / "scripts" / "build_embeddings.py"
+    script = HERE / "tools" / "lexicon_build" / "build_embeddings.py"
     if not script.exists():
         print(f"缺少脚本：{script}")
         return 1
@@ -234,6 +277,7 @@ def main(argv=None) -> int:
     py_rows, missing = check_py_packages()
     rows += py_rows
     rows += check_binaries()
+    rows += check_integrations()
     rows += check_latex_packages()
     rows += check_fonts()
 
@@ -242,7 +286,7 @@ def main(argv=None) -> int:
         # 重新检测
         rows = check_python()
         rows += check_py_packages()[0]
-        rows += check_binaries() + check_latex_packages() + check_fonts()
+        rows += check_binaries() + check_integrations() + check_latex_packages() + check_fonts()
 
     if not args.quiet:
         print(f"sci-research 环境自检 — {platform.system()} / Python {platform.python_version()}\n")
@@ -250,6 +294,8 @@ def main(argv=None) -> int:
 
     core_bad = [r for r in rows if r["tier"] == "core" and r["status"] == MISS]
     report_bad = [r for r in rows if r["tier"] == "report" and r["status"] == MISS]
+    pdf_bad = [r for r in rows if r["tier"] == "pdf" and r["status"] == MISS]
+    local_bad = [r for r in rows if r["tier"] == "local" and r["status"] == MISS]
 
     if args.system:
         print("\n系统依赖安装命令：")
@@ -271,8 +317,10 @@ def main(argv=None) -> int:
         Path(args.json).write_text(json.dumps(
             {"platform": platform.platform(), "python": platform.python_version(),
              "checks": rows, "core_missing": [r["name"] for r in core_bad],
-             "report_missing": [r["name"] for r in report_bad]}, ensure_ascii=False, indent=1),
-            encoding="utf-8")
+             "report_missing": [r["name"] for r in report_bad],
+             "pdf_missing": [r["name"] for r in pdf_bad],
+             "local_search_missing": [r["name"] for r in local_bad]},
+            ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"\n报告已写入 {args.json}")
 
     print("\n结论：", end="")
@@ -282,7 +330,12 @@ def main(argv=None) -> int:
     if report_bad:
         print(f"检索可用；成稿/出图缺 {len(report_bad)} 项（见上），可先只做检索与文献库。")
         return 1 if (args.strict or rc) else 0
-    print("检索与成稿环境齐全。")
+    ext_bad = pdf_bad + local_bad
+    if ext_bad:
+        print(f"检索与成稿可用；PDF 解析/多跳检索扩展缺 {len(ext_bad)} 项"
+              f"（{', '.join(r['name'] for r in ext_bad)}），按上方 fix 补齐即可。")
+        return rc
+    print("检索、成稿、PDF 解析与多跳检索环境齐全。")
     return rc
 
 

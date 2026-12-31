@@ -26,69 +26,52 @@ _LEX_DIR = _DIR / "lexicons"
 
 VERSION = "4.0"
 
+def _words(text: str) -> set[str]:
+    return set(text.split())
+
 # ---------------------------------------------------------------------------
 # Generic academic vocabulary (domain independent)
 # ---------------------------------------------------------------------------
-STOPWORDS = {
-    'a', 'an', 'the', 'of', 'in', 'on', 'at', 'to', 'for', 'with', 'from', 'by', 'as',
-    'is', 'are', 'was', 'were', 'be', 'been', 'being', 'and', 'or', 'not', 'no', 'nor',
-    'this', 'that', 'these', 'those', 'it', 'its', 'their', 'our', 'we', 'i', 'you',
-    'about', 'into', 'over', 'under', 'between', 'through', 'during', 'per', 'via',
-    'including', 'include', 'includes', 'such', 'like', 'than', 'then', 'also',
-    'can', 'could', 'should', 'would', 'may', 'might', 'will', 'shall', 'do', 'does',
-    'how', 'what', 'which', 'when', 'where', 'why', 'who', 'whom', 'whose',
-    'give', 'me', 'show', 'find', 'get', 'list', 'need', 'want', 'please',
-    'paper', 'papers', 'literature', 'article', 'articles', 'study', 'studies',
-    'research', 'review', 'reviews', 'publication', 'publications', 'work', 'works',
-    'based', 'using', 'use', 'used', 'toward', 'towards', 'among', 'within', 'without',
-    'across', 'both', 'each', 'other', 'more', 'most', 'some', 'any', 'all',
-    'new', 'novel', 'recent', 'latest', 'high', 'low', 'large', 'small', 'simple',
-    'facile', 'efficient', 'effective', 'improved', 'improving', 'enhanced', 'enhancing',
-}
+STOPWORDS = _words(
+    "a about across all also among an and any are article articles as at based be been being between both by "
+    "can could do does during each effective efficient enhanced enhancing facile find for from get give high "
+    "how i improved improving in include includes including into is it its large latest like list literature "
+    "low may me might more most need new no nor not novel of on or other our over paper papers per please "
+    "publication publications recent research review reviews shall should show simple small some studies "
+    "study such than that the their then these this those through to toward towards under use used using via "
+    "want was we were what when where which who whom whose why will with within without work works would you"
+)
 
 # Words that state the information need / study design rather than the scientific entity.
-INTENT_WORDS = {
-    'data', 'dataset', 'datasets', 'measurement', 'measurements', 'measured', 'measure',
-    'measuring', 'detection', 'detect', 'determination', 'determine', 'determined',
-    'analysis', 'analyze', 'analyse', 'analyses', 'value', 'values', 'level', 'levels',
-    'content', 'contents', 'concentration', 'concentrations', 'activity', 'activities',
-    'sample', 'samples', 'sampling', 'survey', 'monitoring', 'observation', 'observations',
-    'observed', 'experimental', 'experiment', 'experiments', 'field', 'report', 'reports',
-    'profile', 'profiles', 'depth', 'depths', 'surface', 'vertical', 'layer', 'layers',
-    'distribution', 'migration', 'inventory', 'deposition', 'isotope', 'isotopes',
-    'quantification', 'quantitative', 'qualitative', 'spectroscopy', 'spectrometry',
-    'chromatography', 'characterization', 'characterisation', 'synthesis', 'fabrication',
-    'preparation', 'performance', 'evaluation', 'assessment', 'comparison', 'optimization',
-    'optimisation', 'mechanism', 'mechanisms', 'effect', 'effects', 'impact', 'impacts',
-    'influence', 'role', 'behavior', 'behaviour', 'property', 'properties',
-    'characteristic', 'characteristics', 'application', 'applications', 'method', 'methods',
-    'approach', 'approaches', 'progress', 'advances', 'advance', 'development', 'design',
-    'strategy', 'strategies', 'insight', 'insights', 'understanding', 'overview',
-    'perspective', 'challenge', 'challenges', 'opportunity', 'opportunities', 'trend',
-    'trends', 'status', 'potential', 'prospect', 'prospects', 'future', 'investigation',
-    'exploration', 'review', 'systematic', 'randomized', 'randomised', 'controlled',
-    'trial', 'trials', 'cohort', 'case', 'control', 'model', 'models', 'modeling',
-    'modelling', 'simulation', 'simulations', 'prediction', 'prediction', 'classification',
-    'segmentation', 'diagnosis', 'prognosis', 'treatment', 'therapy', 'therapeutic',
-    'screening', 'assay', 'protocol', 'validation', 'verification', 'standard',
-    'standardization', 'standardisation', 'quality', 'safety', 'risk', 'exposure',
-    'toxicity', 'biocompatibility', 'cytotoxicity',
-}
+INTENT_WORDS = _words(
+    "activities activity advance advances analyse analyses analysis analyze application applications approach "
+    "approaches assay assessment behavior behaviour biocompatibility case challenge challenges "
+    "characterisation characteristic characteristics characterization chromatography classification cohort "
+    "comparison concentration concentrations content contents control controlled cytotoxicity data dataset "
+    "datasets deposition depth depths design detect detection determination determine determined development "
+    "diagnosis distribution effect effects evaluation experiment experimental experiments exploration "
+    "exposure fabrication field future impact impacts influence insight insights inventory investigation "
+    "isotope isotopes layer layers level levels measure measured measurement measurements measuring mechanism "
+    "mechanisms method methods migration model modeling modelling models monitoring observation observations "
+    "observed opportunities opportunity optimisation optimization overview performance perspective potential "
+    "prediction preparation profile profiles prognosis progress properties property prospect prospects "
+    "protocol qualitative quality quantification quantitative randomised randomized report reports review "
+    "risk role safety sample samples sampling screening segmentation simulation simulations spectrometry "
+    "spectroscopy standard standardisation standardization status strategies strategy surface survey "
+    "synthesis systematic therapeutic therapy toxicity treatment trend trends trial trials understanding "
+    "validation value values verification vertical"
+)
 
-GENERIC_ACADEMIC_WORDS = {
-    'effect', 'effects', 'impact', 'impacts', 'influence', 'mechanism', 'mechanisms',
-    'application', 'applications', 'method', 'methods', 'approach', 'approaches',
-    'performance', 'evaluation', 'assessment', 'review', 'progress', 'advance', 'advances',
-    'development', 'role', 'behavior', 'behaviour', 'property', 'properties',
-    'characteristic', 'characteristics', 'investigation', 'exploration', 'overview',
-    'perspective', 'challenge', 'challenges', 'opportunity', 'opportunities', 'trend',
-    'trends', 'status', 'potential', 'prospect', 'prospects', 'future', 'recent', 'latest',
-    'new', 'novel', 'based', 'using', 'toward', 'towards', 'improved', 'improving',
-    'enhanced', 'enhancing', 'high', 'low', 'large', 'small', 'simple', 'facile',
-    'efficient', 'effective', 'analysis', 'strategies', 'strategy', 'design', 'synthesis',
-    'fabrication', 'characterization', 'preparation', 'insight', 'insights', 'understanding',
-    'comparison', 'comparative', 'evaluation', 'optimization', 'modification',
-}
+GENERIC_ACADEMIC_WORDS = _words(
+    "advance advances analysis application applications approach approaches assessment based behavior "
+    "behaviour challenge challenges characteristic characteristics characterization comparative comparison "
+    "design development effect effective effects efficient enhanced enhancing evaluation exploration "
+    "fabrication facile future high impact impacts improved improving influence insight insights "
+    "investigation large latest low mechanism mechanisms method methods modification new novel opportunities "
+    "opportunity optimization overview performance perspective potential preparation progress properties "
+    "property prospect prospects recent review role simple small status strategies strategy synthesis toward "
+    "towards trend trends understanding using"
+)
 
 # ---------------------------------------------------------------------------
 # Lexicon loading
@@ -310,29 +293,15 @@ ARABIC_RE = re.compile(r'[\u0600-\u06FF]')
 NON_LATIN_RE = re.compile(r'[\u0400-\u04FF\u0600-\u06FF\u3040-\u30ff\uac00-\ud7af\u4e00-\u9fff]')
 CJK_PUNCT_RE = re.compile(r'[，。、；：？！“”‘’（）【】《》]')
 
-_EN_HINTS = {'the', 'of', 'and', 'for', 'with', 'using', 'study', 'analysis', 'effect',
-             'effects', 'in', 'on', 'by', 'from', 'to', 'a', 'an', 'is', 'are', 'was',
-             'were', 'between', 'under', 'performance', 'properties', 'applications'}
-_FOREIGN_HINTS = {'der', 'die', 'das', 'und', 'mit', 'für', 'von', 'im', 'zur', 'zum',
-                  'les', 'des', 'une', 'dans', 'pour', 'avec', 'sur', 'et', 'du',
-                  'los', 'las', 'una', 'para', 'con', 'del', 'y', 'de', 'la', 'el',
-                  'gli', 'della', 'delle', 'per', 'con', 'che', 'di', 'lo',
-                  'na', 'do', 'da', 'dos', 'das', 'em', 'para', 'com', 'não',
-                  'het', 'een', 'van', 'voor', 'met', 'in', 'op', 'te', 'en',
-                  'w', 'na', 'dla', 'przez', 'oraz', 'i', 'z', 'do', 'jest', 'są'}
+_EN_HINTS = _words(
+    "a an analysis and applications are between by effect effects for from in is of on performance properties "
+    "study the to under using was were with"
+)
+_FOREIGN_HINTS = _words(
+    "der die das und mit für im les des une dans pour aux los las una para del gli della delle "
+    "het een van voor dla przez oraz ve veya için dan atau untuk dengan"
+)
 
-# lang -> short Latin stopwords / diacritic clues
-_LATIN_HINT_SETS = {
-    'de': {'der', 'die', 'das', 'und', 'mit', 'für', 'von', 'im', 'zur', 'zum', 'bei', 'aus', 'ist', 'sind'},
-    'fr': {'le', 'la', 'les', 'des', 'une', 'dans', 'pour', 'avec', 'sur', 'et', 'du', 'au', 'aux', 'est'},
-    'es': {'el', 'la', 'los', 'las', 'una', 'para', 'con', 'del', 'por', 'entre', 'es', 'son'},
-    'pt': {'o', 'a', 'os', 'as', 'uma', 'para', 'com', 'do', 'da', 'dos', 'das', 'em', 'não', 'são'},
-    'it': {'il', 'lo', 'la', 'gli', 'le', 'una', 'per', 'con', 'della', 'delle', 'che', 'di', 'è', 'sono'},
-    'nl': {'het', 'een', 'van', 'voor', 'met', 'op', 'te', 'en', 'bij', 'uit', 'is', 'zijn'},
-    'pl': {'dla', 'przez', 'oraz', 'oraz', 'jest', 'są', 'nie', 'od', 'do', 'ze', 'na'},
-    'tr': {'ve', 'veya', 'için', 'ile', 'bir', 'bu', 'da', 'de', 'olan', 'olarak'},
-    'id': {'dan', 'atau', 'untuk', 'dengan', 'di', 'dari', 'yang', 'ini', 'itu', 'pada'},
-}
 _DIACRITIC_HINTS = {
     'de': 'äöüß', 'fr': 'éèêëàâçùûœ', 'es': 'ñ¿¡', 'pt': 'ãõçáâê',
     'it': 'ìòù', 'pl': 'łżźćńęą', 'tr': 'ğış',
@@ -347,12 +316,7 @@ def _looks_like_english(text: str) -> bool:
         # diacritics present: likely a Latin-script foreign language
         return False
     en_hits = sum(1 for t in toks if t in _EN_HINTS)
-    foreign_hits = sum(1 for t in toks if t in {'der', 'die', 'das', 'und', 'mit', 'für', 'im',
-                                                'les', 'des', 'une', 'dans', 'pour', 'aux',
-                                                'los', 'las', 'una', 'para', 'del', 'gli',
-                                                'della', 'delle', 'het', 'een', 'van', 'voor',
-                                                'dla', 'przez', 'oraz', 've', 'veya', 'için',
-                                                'dan', 'atau', 'untuk', 'dengan'})
+    foreign_hits = sum(1 for t in toks if t in _FOREIGN_HINTS)
     if foreign_hits > 0 and foreign_hits >= en_hits:
         return False
     # Plain ASCII without foreign function words: treat as English.  This avoids
@@ -548,7 +512,7 @@ def build_query_plan(query: str, expansion_level: int = 1, max_core: int = 3) ->
     # scholarly query syntax such as "solid state electrolyte" or "graph neural network").
     quoted, rest = _extract_quoted(original)
     translated_quoted, _ = _extract_quoted(translated)
-    quoted_phrases = quoted_phrases = _dedupe_keep_order([q.lower() for q in (translated_quoted or quoted)])
+    quoted_phrases = _dedupe_keep_order([q.lower() for q in (translated_quoted or quoted)])
 
     tokens = tokenize(rest if quoted or translated_quoted else translated)
     # remove tokens that came from quoted segments (already consumed) if they were concatenated

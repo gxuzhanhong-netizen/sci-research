@@ -9,7 +9,7 @@ import re
 import sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent.parent
+HERE = Path(__file__).resolve().parents[2] / "multilingual"
 RAW = HERE / "raw"
 TARGET_LANGS = ["zh", "ru", "de", "fr", "es", "pt", "it", "ja", "ko", "ar",
                 "pl", "tr", "id", "nl", "uk"]

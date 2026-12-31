@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# 可选 hybrid 后端入口（需要先安装 opendataloader-pdf[hybrid]）。
+set -euo pipefail
+if command -v opendataloader-pdf-hybrid >/dev/null 2>&1; then
+  exec opendataloader-pdf-hybrid "$@"
+fi
+for bin in "$HOME/.local/bin/opendataloader-pdf-hybrid" "/usr/local/bin/opendataloader-pdf-hybrid"; do
+  if [ -x "$bin" ]; then
+    exec "$bin" "$@"
+  fi
+done
+echo "opendataloader-pdf-hybrid 未找到。请先安装 optional extra：uv tool install 'opendataloader-pdf[hybrid]==2.7.0'，或参考 references/hybrid-guide.md。" >&2
+exit 127

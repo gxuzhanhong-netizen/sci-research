@@ -15,7 +15,7 @@ import sys
 import time
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent.parent
+HERE = Path(__file__).resolve().parents[2] / "multilingual"
 RAW = HERE / "raw"
 
 TARGET_LANGS = {"zh", "ru", "de", "fr", "es", "pt", "it", "ja", "ko", "ar",
