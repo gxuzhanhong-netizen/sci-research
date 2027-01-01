@@ -1,10 +1,12 @@
 ---
 name: sci-research-beta
-display_name: "SCI 研究 Beta"
-description: "从文献检索到成稿的一体化科研 Beta 技能（v4.1-beta），在 sci-research v4 基础上内置 OpenDataLoader PDF 结构化提取（odl-pdf）与 SAG2 本地全文/多跳检索。一条研究问题 → 多源检索（PubMed/Europe PMC/OpenAlex/Semantic Scholar/Crossref/OpenAIRE/arXiv，可选 WoS/Scopus/Springer）→ 本地文献库（SQLite + BibTeX/RIS/CSL-JSON/CSV + 离线 HTML 人工分诊）→ 按用户指定引用篇数写论文/综述/专著/技术报告（Nature 风格结构、TikZ 图与可视化解读、引用核验、模拟审稿、LaTeX/PDF 导出）。遇到 PDF 文本/表格/版面/扫描件识别时走内置 odl-pdf 流程；遇到多级检索、多跳检索、本地全文检索、相关文档探索或多轮追问证据时走内置 SAG2 流程。调用时先自检依赖并询问是否写报告、报告引用多少篇文献。支持中英俄德法西日韩阿等 15+ 语言。"
+display_name: "SCI Research Beta"
+description: "SCI Research Beta（sci-research-beta）：从文献检索到成稿的一体化科研 Beta 技能（v4.1-beta），在 sci-research v4 基础上内置 OpenDataLoader PDF 结构化提取（odl-pdf）与 SAG2 本地全文/多跳检索。一条研究问题 → 多源检索（PubMed/Europe PMC/OpenAlex/Semantic Scholar/Crossref/OpenAIRE/arXiv，可选 WoS/Scopus/Springer）→ 本地文献库（SQLite + BibTeX/RIS/CSL-JSON/CSV + 离线 HTML 人工分诊）→ 按用户指定引用篇数写论文/综述/专著/技术报告（Nature 风格结构、TikZ 图与可视化解读、引用核验、模拟审稿、LaTeX/PDF 导出）。遇到 PDF 文本/表格/版面/扫描件识别时走内置 odl-pdf 流程；遇到多级检索、多跳检索、本地全文检索、相关文档探索或多轮追问证据时走内置 SAG2 流程。调用时先自检依赖并询问是否写报告、报告引用多少篇文献。支持中英俄德法西日韩阿等 15+ 语言。"
 ---
 
-# SCI 研究 Beta
+# SCI Research Beta
+
+> **统一名称：SCI Research Beta**（slug：`sci-research-beta`）。所有 Agent 在文档、对话、报告与交付物中统一使用此名称，不使用旧中文名。
 
 **一条研究问题 → 可人工核对的文献库 → 按指定引用篇数写成的报告；PDF 识别与多跳检索也已内置。**
 

@@ -1,8 +1,8 @@
 {
   "name": "sci-research-beta",
-  "display_name": "SCI 研究 Beta",
+  "display_name": "SCI Research Beta",
   "version": "4.1.0-beta.1",
-  "description": "SCI research beta: end-to-end academic research skill with bundled OpenDataLoader PDF extraction (odl-pdf) and SAG2 local multi-hop retrieval. Multilingual multi-source literature retrieval, persistent reviewable literature library (SQLite + BibTeX/RIS/CSL-JSON/CSV + offline HTML), PDF-to-Markdown/JSON extraction with verification, local incremental full-text index and multi-hop search, citation-budgeted report writing, TikZ figures, citation audit and LaTeX/PDF export.",
+  "description": "SCI Research Beta: end-to-end academic research skill with bundled OpenDataLoader PDF extraction (odl-pdf) and SAG2 local multi-hop retrieval. Multilingual multi-source literature retrieval, persistent reviewable literature library (SQLite + BibTeX/RIS/CSL-JSON/CSV + offline HTML), PDF-to-Markdown/JSON extraction with verification, local incremental full-text index and multi-hop search, citation-budgeted report writing, TikZ figures, citation audit and LaTeX/PDF export.",
   "author": "gxuzhanhong-netizen",
   "license": "MIT (bundled integrations: odl-pdf Apache-2.0, sag2 MIT)",
   "capabilities": [

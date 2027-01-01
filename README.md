@@ -1,8 +1,10 @@
-# sci-research-beta (v4.1.0-beta.1)
+# SCI Research Beta (v4.1.0-beta.1)
+
+> **统一名称：SCI Research Beta**（slug `sci-research-beta`）。所有 Agent 与文档统一使用此名称，不使用旧中文名。
 
 > **检索 → 文献库 → 成稿：一个技能完成。** 任意学科、任意语言的一条研究问题，变成可人工核对的文献库，再变成按指定引用篇数写成的论文、综述或专著。
 
-开源上游：[gxuzhanhong-netizen/sci-research](https://github.com/gxuzhanhong-netizen/sci-research)（`sci-search` v2.2 的后继；v4 并入原 `sci-report`）。本目录是独立的 **v4.1-beta 技能**（slug `sci-research-beta`，中文名「SCI 研究 Beta」），在 v4.0.0 基础上完整内置 `odl-pdf` 与 `sag2` 两个子技能。
+开源上游：[gxuzhanhong-netizen/sci-research](https://github.com/gxuzhanhong-netizen/sci-research)（`sci-search` v2.2 的后继；v4 并入原 `sci-report`）。本目录是独立的 **v4.1-beta 技能 SCI Research Beta**（slug `sci-research-beta`），在 v4.0.0 基础上完整内置 `odl-pdf` 与 `sag2` 两个子技能。
 
 v3 的检索内核保持不变：领域无关的数据驱动查询规划、15+ 语言词表、多源检索、去重与透明排序、BibTeX/RIS/CSL-JSON 导出、可复现 manifest。v4 在其上补了三件事——**调用即自检依赖**、**调用即询问是否写报告与引用多少篇**、**每次检索都沉淀成可人工查看的文献库**。
 

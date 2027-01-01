@@ -1,9 +1,13 @@
 # Changelog
 
+## 名称统一 — 2027-01-01
+
+- 本 Skill 统一名称为 **SCI Research Beta**（slug `sci-research-beta`）；SKILL.md、README、`_meta.json` 与 `agents/` 显示配置全部同步，不再使用旧中文名。
+
 ## 4.1.0-beta.1 — 2027-01-01（SCI Research Beta：内置 odl-pdf + SAG2）
 
 新增
-- 建立独立 beta 技能 `sci-research-beta`（中文显示名「SCI 研究 Beta」），完整承继 `sci-research` v4.0.0 的检索、文献库、成稿、TikZ 与审计能力。
+- 建立独立 beta 技能 `sci-research-beta`（统一名称「SCI Research Beta」），完整承继 `sci-research` v4.0.0 的检索、文献库、成稿、TikZ 与审计能力。
 - 完整内置 `integrations/odl-pdf/`（上游 OpenDataLoader PDF 技能提交 `8c7310ba`，Apache-2.0；运行时 `opendataloader-pdf` 2.7.0），保留 SKILL.md、6 份 references、4 个上游脚本，并补充 `scripts/odl`、`scripts/odl-hybrid`、`scripts/ensure_cli.sh`。
 - 完整内置 `integrations/sag2/`（SAG2 源码提交 `9f932623`，MIT；含本机构建的 `bin/sag2-cli`、references、包装脚本与许可证）。
 - 新增 `scripts/pdf_extract.py`：批量调用内置 ODL 抽取 JSON/Markdown，写出 `manifest.json` 并做意图级校验（无文本扫描件标 `ok=false`，失败时去掉 `-q` 抓取诊断）。
