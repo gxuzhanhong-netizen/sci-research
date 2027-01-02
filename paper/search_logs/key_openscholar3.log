@@ -1,0 +1,10 @@
+[sci-research v4.0.0] Query: OpenScholar Synthesizing Scientific Literature Retrieval Augmented
+  Plan: synthesizing(2 terms) AND openscholar(2 terms) AND scientific(2 terms) | facets: retrieval, augmented
+  - openalex         ok           fetched=200   hits=307 (3.3s) 
+  - arxiv            ok           fetched=1     hits=None (43.5s) 
+  - pubmed           ok           fetched=1     hits=1 (2.8s) 
+  => unique=199 | core-relevant=2 | target=8 | SHORT | 43.5s
+  => outputs: results/key_openscholar3
+  Top 5:
+    [1] (20.8) OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs (2024)
+    [2] (19.527) Synthesizing scientific literature with retrieval-augmented language models. (2026)

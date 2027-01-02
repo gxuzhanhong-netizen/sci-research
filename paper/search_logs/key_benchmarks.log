@@ -1,0 +1,9 @@
+[sci-research v4.0.0] Query: LitSearch LitQA2 ScholarQA scientific literature retrieval benchmark
+  Plan: litqa2(2 terms) AND scientific(2 terms) AND litsearch(3 terms) | facets: scholarqa, retrieval, benchmark
+  - openalex         ok           fetched=5     hits=5 (1.4s) 
+  - arxiv            ok           fetched=0     hits=None (15.6s) 
+  - pubmed           ok           fetched=0     hits=0 (1.0s) 
+  Stage 2 expansion: only 0/60 kept; re-querying 3 source(s) with extended synonyms
+  => unique=5 | core-relevant=0 | target=60 | SHORT | 17.0s
+  => outputs: results/key_benchmarks
+No results found.

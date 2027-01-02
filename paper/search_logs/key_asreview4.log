@@ -1,0 +1,12 @@
+[sci-research v4.0.0] Query: ASReview
+  Plan: asreview(2 terms)
+  - openalex         ok           fetched=200   hits=1989 (2.6s) 
+  - pubmed           ok           fetched=120   hits=140 (5.3s) 
+  => unique=269 | core-relevant=262 | target=5 | TARGET MET | 6.4s
+  => outputs: results/key_asreview4
+  Top 5:
+    [1] (4.886) Utilizing ASReview in screening primary studies for meta-research in SLA: A step-by-step t (2024)
+    [2] (4.774) ASReview LAB v.2: Open-source text screening with multiple agents and a crowd of experts (2025)
+    [3] (4.693) The risk and protective factors for entering organized crime groups and their association  (2024)
+    [4] (4.461) Machine-learning assisted screening for evidence synthesis: Methodological case study of t (2025)
+    [5] (4.439) When to stop reviewing: validation of stop criteria in ASReview (2026)

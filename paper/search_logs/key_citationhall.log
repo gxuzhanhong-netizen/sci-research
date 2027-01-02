@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: fabricated references large language models citation hallucination
+  Plan: large language model(5 terms) AND hallucination(2 terms) | facets: fabricated, references, citation
+  - openalex         ok           fetched=200   hits=186111 (3.0s) 
+  - arxiv            error        fetched=0     hits=None (53.2s) HTTP 429: Rate exceeded.
+  - pubmed           ok           fetched=120   hits=1434 (4.2s) 
+  => unique=312 | core-relevant=303 | target=8 | TARGET MET | 53.3s
+  => outputs: results/key_citationhall
+  Top 5:
+    [1] (20.322) Large Language Model Hallucinations in Spine Surgery: A Comparative Analysis of Clinician  (2026)
+    [2] (17.163) LLM-Check: Investigating Detection of Hallucinations in Large Language Models (2024)
+    [3] (16.8) Reference Hallucination, Citation Reliability, and Readability of Large Language Models in (2026)
+    [4] (16.0) Artificial intelligence hallucinations in large language models for medical education and  (2026)
+    [5] (16.0) Fine-Tuning Large Language Models Using Entity Hallucination Index for Text Summarization. (2026)

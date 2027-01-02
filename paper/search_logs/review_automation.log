@@ -1,0 +1,16 @@
+[sci-research v4.0.0] Query: systematic review automation screening data extraction artificial intelligence ASReview Elicit Rayyan
+  Plan: meta analysis(5 terms) AND intelligence(2 terms) | facets: automation, screening, data, extraction, artificial, asreview, elicit, rayyan
+  - openalex         ok           fetched=400   hits=1361995 (10.4s) 
+  - semantic_scholar ok           fetched=250   hits=9550 (15.6s) 
+  - arxiv            ok           fetched=152   hits=None (5.1s) 
+  - pubmed           ok           fetched=600   hits=15008 (15.2s) 
+  - europepmc        ok           fetched=300   hits=144102 (15.8s) 
+  - crossref         ok           fetched=400   hits=7855005 (9.9s) 
+  => unique=1789 | core-relevant=1019 | target=250 | TARGET MET | 16.4s
+  => outputs: results/review_automation
+  Top 5:
+    [1] (26.0) Accuracy and reliability of artificial intelligence - based posteroanterior cephalometric  (2026)
+    [2] (23.997) The Role of Artificial Intelligence on Market Performance: Evidence from Scientific Review (2024)
+    [3] (22.959) Can artificial intelligence-driven cephalometric analysis replace manual tracing? A system (2024)
+    [4] (22.693) Artificial Intelligence in Pediatric Dentistry: A Systematic Review and Meta-Analysis (2026)
+    [5] (22.0) Artificial intelligence and energy security: a systematic review and meta-analysis (2026)

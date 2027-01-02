@@ -1,0 +1,16 @@
+[sci-research v4.0.0] Query: multi-hop retrieval dense retrieval BM25 full-text search scholarly documents
+  Plan: information retrieval(5 terms) AND retrieval(2 terms) | facets: multi, hop, bm25, full, text, scholarly, documents
+  - openalex         ok           fetched=400   hits=1957871 (4.4s) 
+  - semantic_scholar ok           fetched=250   hits=204591 (2.8s) 
+  - arxiv            ok           fetched=375   hits=None (10.6s) 
+  - pubmed           ok           fetched=600   hits=5125 (11.0s) 
+  - europepmc        ok           fetched=300   hits=31625 (15.3s) 
+  - crossref         ok           fetched=393   hits=2908740 (11.1s) 
+  => unique=2047 | core-relevant=1399 | target=250 | TARGET MET | 15.7s
+  => outputs: results/multihop_retrieval
+  Top 5:
+    [1] (24.0) Wikipedia-based Datasets in Russian Information Retrieval Benchmark RusBEIR (2025)
+    [2] (23.0) A Cognitive Method for Automatically Retrieving Complex Information on a Large Scale. (2020)
+    [3] (22.026) Approaches to passage retrieval in full text information systems (1993)
+    [4] (21.6) Towards a unified search: Improving PubMed retrieval with full text. (2022)
+    [5] (21.5) Unsupervised Dense Information Retrieval with Contrastive Learning (2022)

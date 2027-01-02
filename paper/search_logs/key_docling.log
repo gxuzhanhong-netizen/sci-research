@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: Docling technical report document conversion
+  Plan: conversion(2 terms) AND technical(2 terms) AND document(2 terms) | facets: docling, report
+  - openalex         ok           fetched=200   hits=729892 (5.4s) 
+  - arxiv            error        fetched=0     hits=None (40.9s) HTTP 503: upstream connect error or disconnect/reset before 
+  - pubmed           ok           fetched=120   hits=1867 (4.1s) 
+  => unique=310 | core-relevant=130 | target=8 | TARGET MET | 41.0s
+  => outputs: results/key_docling
+  Top 5:
+    [1] (15.586) Docling Technical Report (2024)
+    [2] (14.8) Digits in Notation Are Not Numbers: A Scoring Pitfall in PDF-to-Markdown Conversion of Jap (2026)
+    [3] (13.209) SmolDocling: An Ultra-Compact Vision-Language Model for End-To-End Multi-Modal Document Co (2025)
+    [4] (12.739) Information and Analytical Support for Digital Conversion of Archive Documents (2026)
+    [5] (12.58) Image Processing Software Conversion. User's Manual and Technical Report. (1977)

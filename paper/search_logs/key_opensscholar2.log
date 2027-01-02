@@ -1,0 +1,12 @@
+[sci-research v4.0.0] Query: OpenScholar
+  Plan: openscholar(2 terms)
+  - openalex         ok           fetched=200   hits=1243 (2.1s) 
+  - arxiv            ok           fetched=5     hits=None (15.4s) 
+  => unique=200 | core-relevant=24 | target=20 | TARGET MET | 16.5s
+  => outputs: results/key_opensscholar2
+  Top 5:
+    [1] (4.461) Tool for creating learning modules developed on the basis of open source OpenScholar softw (2014)
+    [2] (4.0) What is Openscholar? (2026)
+    [3] (4.0) Openscholar: Frequently asked questions (2026)
+    [4] (4.0) Supplementary material for "What is Openscholar?" (2026)
+    [5] (4.0) Supplementary material for "Openscholar: Frequently asked questions" (2026)

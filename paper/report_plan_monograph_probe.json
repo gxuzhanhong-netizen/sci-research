@@ -1,0 +1,26 @@
+{
+ "cites": 300,
+ "genre": "monograph",
+ "genre_label": "专著 / 长报告",
+ "language": "zh",
+ "retrieval_target": 1800,
+ "candidate_pool": 1800,
+ "reading_queue": 480,
+ "verification_batches": 12,
+ "words": {
+  "min": 49500,
+  "target": 66000,
+  "max": 85800
+ },
+ "sections": 25,
+ "figures": 20,
+ "est_retrieval_seconds": 351,
+ "warnings": [],
+ "next_commands": [
+  "python3 bootstrap.py --install",
+  "python3 sci_research.py \"<你的检索式>\" --target 1800 --out-dir results/run1",
+  "python3 library.py ingest results/run1/results.json --run-id run1",
+  "python3 library.py html --out library/library.html",
+  "python3 library.py export --out library/refs.bib --format bib --status keep"
+ ]
+}

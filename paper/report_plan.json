@@ -1,0 +1,26 @@
+{
+ "cites": 300,
+ "genre": "review",
+ "genre_label": "综述",
+ "language": "en",
+ "retrieval_target": 2400,
+ "candidate_pool": 2400,
+ "reading_queue": 480,
+ "verification_batches": 12,
+ "words": {
+  "min": 29250,
+  "target": 39000,
+  "max": 50700
+ },
+ "sections": 12,
+ "figures": 10,
+ "est_retrieval_seconds": 468,
+ "warnings": [],
+ "next_commands": [
+  "python3 bootstrap.py --install",
+  "python3 sci_research.py \"<你的检索式>\" --target 2400 --out-dir results/run1",
+  "python3 library.py ingest results/run1/results.json --run-id run1",
+  "python3 library.py html --out library/library.html",
+  "python3 library.py export --out library/refs.bib --format bib --status keep"
+ ]
+}

@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: open source machine learning framework efficient transparent systematic reviews
+  Plan: machine learning(5 terms) AND meta analysis(5 terms) | facets: open, source, framework, transparent, academic
+  - openalex         ok           fetched=200   hits=1025017 (3.0s) 
+  - arxiv            ok           fetched=152   hits=None (22.4s) 
+  - pubmed           ok           fetched=120   hits=7336 (7.0s) 
+  => unique=435 | core-relevant=335 | target=8 | TARGET MET | 22.5s
+  => outputs: results/key_asreview2
+  Top 5:
+    [1] (17.52) Open Source Software for Efficient and Transparent Reviews (2020)
+    [2] (16.907) Remote Sensing and Machine Learning Tools to Support Wetland Monitoring: A Meta-Analysis o (2022)
+    [3] (16.893) Accuracy of Machine Learning Algorithms for the Diagnosis of Autism Spectrum Disorder: Sys (2019)
+    [4] (16.0) Machine Learning Models for Predicting Pain, Fatigue, Depression, Anxiety, and Malnutritio (2026)
+    [5] (15.4) The largest EEG-based BCI reproducibility study for open science: the MOABB benchmark (2024)

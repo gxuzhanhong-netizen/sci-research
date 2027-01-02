@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: Elicit language model systematic review screening extraction
+  Plan: large language model(5 terms) AND meta analysis(5 terms) | facets: elicit, screening, extraction
+  - openalex         ok           fetched=200   hits=1594702 (2.8s) 
+  - arxiv            ok           fetched=51    hits=None (1.5s) 
+  - pubmed           ok           fetched=144   hits=1136 (7.7s) 
+  => unique=354 | core-relevant=316 | target=60 | TARGET MET | 7.8s
+  => outputs: results/key_elicit
+  Top 5:
+    [1] (15.756) Potential Roles of Large Language Models in the Production of Systematic Reviews and Meta- (2024)
+    [2] (15.608) Evaluating large language models for title/abstract screening: a systematic review and met (2025)
+    [3] (15.28) Large language model enhanced framework for systematic reviews and meta-analyses (2025)
+    [4] (15.2) Accuracy of large language models for data extraction in evidence synthesis: a prospective (2026)
+    [5] (15.158) Large language models in systematic review and meta-analysis of surgical treatments for va (2026)

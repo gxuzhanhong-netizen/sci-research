@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: PRISMA 2020 statement
+  Plan: statement(2 terms) AND prisma(2 terms)
+  - openalex         ok           fetched=200   hits=510819 (2.6s) 
+  - arxiv            ok           fetched=10    hits=None (8.4s) 
+  - pubmed           ok           fetched=120   hits=8726 (3.9s) 
+  => unique=269 | core-relevant=258 | target=8 | TARGET MET | 8.4s
+  => outputs: results/key_prisma2020
+  Top 5:
+    [1] (9.5) The PRISMA 2020 statement: an updated guideline for reporting systematic reviews (2021)
+    [2] (9.5) Preferred reporting items for systematic reviews and meta-analyses: The PRISMA statement (2010)
+    [3] (9.5) Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 201 (2015)
+    [4] (9.5) The PRISMA statement for reporting systematic reviews and meta-analyses of studies that ev (2009)
+    [5] (9.5) The PRISMA Statement for Reporting Systematic Reviews and Meta-Analyses of Studies That Ev (2009)

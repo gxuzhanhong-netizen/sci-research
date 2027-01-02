@@ -1,0 +1,26 @@
+{
+  "manuscript_file": "manuscript.pdf",
+  "pages": 53,
+  "citation_keys_in_tex": 300,
+  "bibitems": 300,
+  "refs_bib_entries": 300,
+  "missing_from_bib": [],
+  "uncited_bibitems": [],
+  "duplicate_keys": 0,
+  "duplicate_dois": 0,
+  "duplicate_titles": 0,
+  "records_marked_keep": 300,
+  "unresolved_placeholders": false,
+  "missing_authors": 0,
+  "year_min": 1997,
+  "year_max": 2026,
+  "word_count_pdf_text": 23993,
+  "main_text_words_approx": 8397,
+  "claim_evidence_map_paragraphs": 33,
+  "claim_evidence_verification": "bibliographic metadata/abstract record only; page-level claim verification not performed for this manuscript",
+  "pdf_warnings": {
+    "overfull_hbox": 0,
+    "undefined_citations": 0,
+    "missing_characters": 0
+  }
+}

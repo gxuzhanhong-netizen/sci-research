@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: ASReview active learning software systematic review screening
+  Plan: meta analysis(5 terms) AND asreview(2 terms) | facets: active, learning, software, screening
+  - openalex         ok           fetched=200   hits=1439 (2.7s) 
+  - arxiv            error        fetched=0     hits=None (66.9s) The read operation timed out
+  - pubmed           ok           fetched=86    hits=86 (4.9s) 
+  => unique=255 | core-relevant=110 | target=60 | TARGET MET | 67.0s
+  => outputs: results/key_asreview
+  Top 5:
+    [1] (22.472) The SAFE procedure: a practical stopping heuristic for active learning-based screening in  (2024)
+    [2] (22.184) An open source machine learning framework for efficient and transparent systematic reviews (2021)
+    [3] (20.857) Fast-Track Your Abstract Screening: Mastering ASReview for Accelerating Abstract Screening (2026)
+    [4] (20.716) Optimizing ASReview Simulations: A generic Multiprocessing Solution for ‘Light-data’ and ‘ (2024)
+    [5] (20.3) Assessing the health status of migrants upon arrival in Europe: a systematic review of the (2024)

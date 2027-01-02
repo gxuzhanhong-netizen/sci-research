@@ -1,0 +1,12 @@
+[sci-research v4.0.0] Query: ScholarQA
+  Plan: scholarqa(2 terms)
+  - openalex         ok           fetched=80    hits=80 (4.4s) 
+  - arxiv            error        fetched=0     hits=None (48.0s) overall deadline reached
+  => unique=78 | core-relevant=10 | target=20 | SHORT | 49.0s
+  => outputs: results/key_scholarqa
+  Top 5:
+    [1] (4.0) ScholarQA-Multi DISCO-KGC (2026)
+    [2] (4.0) Europe PMC retrieval for 1,451 ScholarQA-Bio claims (2026)
+    [3] (3.22) The Rise of Agent-Based Deep Research: Exploring OpenAI's Deep Research, Gemini Deep Resea (2025)
+    [4] (2.118) SciRAG: Adaptive, Citation-Aware, and Outline-Guided Retrieval and Synthesis for Scientifi (2026)
+    [5] (1.939) Deep Research, Shallow Evaluation: A Case Study in Meta-Evaluation for Long-Form QA Benchm (2026)

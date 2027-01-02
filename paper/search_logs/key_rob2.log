@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: RoB 2 revised tool risk bias randomised trials
+  Plan: revised(2 terms) AND tool(2 terms) AND bias(2 terms) | facets: rob, risk, randomised, trials
+  - openalex         ok           fetched=200   hits=1093842 (8.3s) 
+  - arxiv            ok           fetched=38    hits=None (8.7s) 
+  - pubmed           ok           fetched=120   hits=2705 (7.1s) 
+  => unique=325 | core-relevant=170 | target=8 | TARGET MET | 8.8s
+  => outputs: results/key_rob2
+  Top 5:
+    [1] (27.14) RoB 2: a revised tool for assessing risk of bias in randomised trials. (2019)
+    [2] (23.851) The revised Cochrane risk of bias tool for randomized trials (RoB 2) showed low interrater (2020)
+    [3] (23.659) Risk-of-bias assessment using Cochrane's revised tool for randomized trials (RoB 2) was us (2023)
+    [4] (22.38) Research Quality of Clinical Trials Reported for Foods with Function Claims in Japan, 2023 (2024)
+    [5] (21.88) Is the revised cochrane risk of bias tool research ready for the era of open science and p (2019)

@@ -1,0 +1,5712 @@
+[
+ {
+  "key": "ref001",
+  "theme": "foundations",
+  "id": "e0e22b5f07b5",
+  "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+  "year": 2021,
+  "journal": "BMJ",
+  "doi": "10.1136/bmj.n71",
+  "authors": [
+   "Matthew James Page",
+   "Joanne E. McKenzie",
+   "Patrick M.M. Bossuyt",
+   "Isabelle Boutron",
+   "Tammy C Hoffmann",
+   "Cynthia D. Mulrow",
+   "Larissa Shamseer",
+   "Jennifer Marie Tetzlaff",
+   "Elie A. Akl",
+   "Sue Brennan",
+   "Roger Chou",
+   "Julie M Glanville",
+   "Jeremy Grimshaw",
+   "Asbjørn Hróbjartsson",
+   "Manoj Mathew Lalu",
+   "Tianjing Li",
+   "Elizabeth Loder",
+   "Evan Mayo-Wilson",
+   "Steve J McDonald",
+   "Luke Aidan McGuinness",
+   "Lesley A. Stewart",
+   "James Thomas",
+   "Andrea C. Tricco",
+   "Vivian Andrea Welch",
+   "Penny F. Whiting",
+   "David Moher",
+   "Juan José Yepes-Núñez",
+   "Gerard Urrútia",
+   "Marta Romero-García",
+   "Sergio Alonso-Fernández"
+  ],
+  "first_author": "Matthew James Page"
+ },
+ {
+  "key": "ref002",
+  "theme": "foundations",
+  "id": "3e7369125bf6",
+  "title": "PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews",
+  "year": 2021,
+  "journal": "BMJ",
+  "doi": "10.1136/bmj.n160",
+  "authors": [
+   "Matthew James Page",
+   "David Moher",
+   "Patrick M.M. Bossuyt",
+   "Isabelle Boutron",
+   "Tammy C Hoffmann",
+   "Cynthia D. Mulrow",
+   "Larissa Shamseer",
+   "Jennifer Marie Tetzlaff",
+   "Elie A. Akl",
+   "Sue Brennan",
+   "Roger Chou",
+   "Julie M Glanville",
+   "Jeremy Grimshaw",
+   "Asbjørn Hróbjartsson",
+   "Manoj Mathew Lalu",
+   "Tianjing Li",
+   "Elizabeth Loder",
+   "Evan Mayo-Wilson",
+   "Steve J McDonald",
+   "Luke Aidan McGuinness",
+   "Lesley A. Stewart",
+   "James Thomas",
+   "Andrea C. Tricco",
+   "Vivian Andrea Welch",
+   "Penny F. Whiting",
+   "Joanne E. McKenzie"
+  ],
+  "first_author": "Matthew James Page"
+ },
+ {
+  "key": "ref003",
+  "theme": "foundations",
+  "id": "872a5a516b11",
+  "title": "Updating guidance for reporting systematic reviews: development of the PRISMA 2020 statement",
+  "year": 2021,
+  "journal": "Journal of Clinical Epidemiology",
+  "doi": "10.1016/j.jclinepi.2021.02.003",
+  "authors": [
+   "Matthew James Page",
+   "Joanne E. McKenzie",
+   "Patrick M.M. Bossuyt",
+   "Isabelle Boutron",
+   "Tammy C Hoffmann",
+   "Cynthia D. Mulrow",
+   "Larissa Shamseer",
+   "Jennifer Marie Tetzlaff",
+   "David Moher"
+  ],
+  "first_author": "Matthew James Page"
+ },
+ {
+  "key": "ref004",
+  "theme": "foundations",
+  "id": "7950641026d3",
+  "title": "Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Statement",
+  "year": 2009,
+  "journal": "PLoS Medicine",
+  "doi": "10.1371/journal.pmed.1000097",
+  "authors": [
+   "David Moher",
+   "Alessandro Liberati",
+   "Jennifer Marie Tetzlaff",
+   "Douglas G. Altman",
+   "The PRISMA Group"
+  ],
+  "first_author": "David Moher"
+ },
+ {
+  "key": "ref005",
+  "theme": "foundations",
+  "id": "96eb2152e1ac",
+  "title": "Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015 statement",
+  "year": 2015,
+  "journal": "Systematic Reviews",
+  "doi": "10.1186/2046-4053-4-1",
+  "authors": [
+   "PRISMA-P Group",
+   "David Moher",
+   "Larissa Shamseer",
+   "Mike J Clarke",
+   "Davina Ghersi",
+   "Alessandro Liberati",
+   "Mark Patrick Petticrew",
+   "Paul G Shekelle",
+   "Lesley A. Stewart"
+  ],
+  "first_author": "PRISMA-P Group"
+ },
+ {
+  "key": "ref006",
+  "theme": "foundations",
+  "id": "c695f64721ca",
+  "title": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+  "year": 2021,
+  "journal": "Systematic Reviews",
+  "doi": "10.1186/s13643-020-01542-z",
+  "authors": [
+   "Melissa Lyle Rethlefsen",
+   "Shona Kirtley",
+   "Siw Waffenschmidt",
+   "Ana Patricia Ayala",
+   "David Moher",
+   "Matthew James Page",
+   "Jonathan B. Koffel",
+   "PRISMA-S Group",
+   "Heather B. Blunt",
+   "Tara Brigham",
+   "Steven Chang",
+   "Justin Michael Clark",
+   "Aislinn Conway",
+   "Rachel Couban",
+   "Shelley de Kock",
+   "Kelly Farrah",
+   "Paul G. Fehrmann",
+   "Margaret J. Foster",
+   "Susan A. Fowler",
+   "Julie M Glanville",
+   "Elizabeth Harris",
+   "Lilian Hoffecker",
+   "Jaana Isojärvi",
+   "David Kaunelis",
+   "Hans Ket",
+   "Paul Levay",
+   "Jennifer A. Lyon",
+   "Jessie L. McGowan",
+   "Mohammed Murad",
+   "Joey Nicholson",
+   "Virginia Pannabecker",
+   "Robin A. Paynter",
+   "Rachel Pinotti",
+   "Amanda Ross-White",
+   "Margaret Sampson",
+   "Tracy C. Shields",
+   "Adrienne Stevens",
+   "Anthea Sutton",
+   "Elizabeth Weinfurter",
+   "Kath E. Wright",
+   "Sarah Young"
+  ],
+  "first_author": "Melissa Lyle Rethlefsen"
+ },
+ {
+  "key": "ref007",
+  "theme": "foundations",
+  "id": "20a6d9e03806",
+  "title": "Transparent Reporting of AI in Systematic Literature Reviews: Development of the PRISMA-trAIce Checklist.",
+  "year": 2025,
+  "journal": "JMIR AI",
+  "doi": "10.2196/80247",
+  "authors": [
+   "Holst D",
+   "Moenck K",
+   "Koch J",
+   "Schmedemann O",
+   "Schüppstuhl T"
+  ],
+  "first_author": "Holst D"
+ },
+ {
+  "key": "ref008",
+  "theme": "foundations",
+  "id": "c902412d84f6",
+  "title": "PRISMA 2020 statement: What's new and the importance of reporting guidelines",
+  "year": 2021,
+  "journal": "International Journal of Surgery",
+  "doi": "10.1016/j.ijsu.2021.105918",
+  "authors": [
+   "Catrin Sohrabi",
+   "Thomas Franchi",
+   "Ginimol Mathew",
+   "Ahmed Kerwan",
+   "Maria Nicola",
+   "M. Griffin",
+   "Maliha Agha",
+   "Riaz Ahmed Agha"
+  ],
+  "first_author": "Catrin Sohrabi"
+ },
+ {
+  "key": "ref009",
+  "theme": "foundations",
+  "id": "13134afb1e04",
+  "title": "Preferred reporting items for systematic reviews and meta‐analyses in ecology and evolutionary biology: a PRISMA extension",
+  "year": 2021,
+  "journal": "Biological Reviews",
+  "doi": "10.1111/brv.12721",
+  "authors": [
+   "Rose E. O'Dea",
+   "Malgorzata Lagisz",
+   "Michael D. Jennions",
+   "Julia Koricheva",
+   "Daniel W. A. Noble",
+   "Timothy H. Parker",
+   "Jessica Gurevitch",
+   "Matthew James Page",
+   "Gavin Bruce Stewart",
+   "David Moher",
+   "Shinichi Nakagawa"
+  ],
+  "first_author": "Rose E. O'Dea"
+ },
+ {
+  "key": "ref010",
+  "theme": "foundations",
+  "id": "6144970c58b4",
+  "title": "PRISMA harms checklist: improving harms reporting in systematic reviews",
+  "year": 2016,
+  "journal": "BMJ",
+  "doi": "10.1136/bmj.i157",
+  "authors": [
+   "Liliane Zorzela",
+   "Yoon Kong Loke",
+   "John P. A. Ioannidis",
+   "Su Golder",
+   "Pasqualina L. Santaguida",
+   "Douglas G. Altman",
+   "David Moher",
+   "Sunita Vohra",
+   "PRISMA harms group"
+  ],
+  "first_author": "Liliane Zorzela"
+ },
+ {
+  "key": "ref011",
+  "theme": "foundations",
+  "id": "e32ed93d272d",
+  "title": "Preferred Reporting Items for a Systematic Review and Meta-analysis of Diagnostic Test Accuracy Studies: The PRISMA-DTA Statement",
+  "year": 2018,
+  "journal": "JAMA",
+  "doi": "10.1001/jama.2017.19163",
+  "authors": [
+   "Matthew D. F. McInnes",
+   "David Moher",
+   "Brett D. Thombs",
+   "Trevor Adam McGrath",
+   "Patrick M.M. Bossuyt",
+   "and the PRISMA-DTA Group",
+   "Tammy Clifford",
+   "Jérémie F. Cohen",
+   "Jonathan James Deeks",
+   "Constantine A. Gatsonis",
+   "Lotty Hooft",
+   "Harriet A. Hunt",
+   "Christopher Hyde",
+   "Daniël A. Korevaar",
+   "Mariska M.G. Leeflang",
+   "Petra Macaskill",
+   "Johannes B. Reitsma",
+   "Rachel Rodin",
+   "Anne WS Rutjes",
+   "Jean-Paul Salameh",
+   "Adrienne Stevens",
+   "Yemisi Takwoingi",
+   "Marcello A. Tonelli",
+   "Laura Weeks",
+   "Penny F. Whiting",
+   "Brian Harvey Willis"
+  ],
+  "first_author": "Matthew D. F. McInnes"
+ },
+ {
+  "key": "ref012",
+  "theme": "foundations",
+  "id": "c1f2d138a1e5",
+  "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations",
+  "year": 2008,
+  "journal": "BMJ",
+  "doi": "10.1136/bmj.39489.470347.ad",
+  "authors": [
+   "Guyatt GH",
+   "Oxman AD",
+   "Vist GE",
+   "Kunz R",
+   "Falck-Ytter Y",
+   "Alonso-Coello P",
+   "Schünemann HJ",
+   "GRADE Working Group"
+  ],
+  "first_author": "Guyatt GH"
+ },
+ {
+  "key": "ref013",
+  "theme": "foundations",
+  "id": "746350f7cedd",
+  "title": "RoB 2: a revised tool for assessing risk of bias in randomised trials.",
+  "year": 2019,
+  "journal": "BMJ (Clinical research ed.)",
+  "doi": "10.1136/bmj.l4898",
+  "authors": [
+   "Sterne JAC",
+   "Savović J",
+   "Page MJ",
+   "Elbers RG",
+   "Blencowe NS",
+   "Boutron I",
+   "Cates CJ",
+   "Cheng HY",
+   "Corbett MS",
+   "Eldridge SM",
+   "Emberson JR",
+   "Hernán MA",
+   "Hopewell S",
+   "Hróbjartsson A",
+   "Junqueira DR",
+   "Jüni P",
+   "Kirkham JJ",
+   "Lasserson T",
+   "Li T",
+   "McAleenan A",
+   "Reeves BC",
+   "Shepperd S",
+   "Shrier I",
+   "Stewart LA",
+   "Tilling K",
+   "White IR",
+   "Whiting PF",
+   "Higgins JPT"
+  ],
+  "first_author": "Sterne JAC"
+ },
+ {
+  "key": "ref014",
+  "theme": "foundations",
+  "id": "23f02b221d3b",
+  "title": "The revised Cochrane risk of bias tool for randomized trials (RoB 2) showed low interrater reliability and challenges in its application.",
+  "year": 2020,
+  "journal": "Journal of clinical epidemiology",
+  "doi": "10.1016/j.jclinepi.2020.06.015",
+  "authors": [
+   "Minozzi S",
+   "Cinquini M",
+   "Gianola S",
+   "Gonzalez-Lorenzo M",
+   "Banzi R"
+  ],
+  "first_author": "Minozzi S"
+ },
+ {
+  "key": "ref015",
+  "theme": "foundations",
+  "id": "bcb70ac7fff0",
+  "title": "Impact of prompt engineering on large language models for risk of bias assessment: a comparative study.",
+  "year": 2026,
+  "journal": "BMJ evidence-based medicine",
+  "doi": "10.1136/bmjebm-2025-114055",
+  "authors": [
+   "Xiong YT",
+   "Wang YC",
+   "Sun YN",
+   "Zhan Z",
+   "Liu W",
+   "Liu HN",
+   "Meng RY",
+   "Tang W",
+   "Liu C"
+  ],
+  "first_author": "Xiong YT"
+ },
+ {
+  "key": "ref016",
+  "theme": "foundations",
+  "id": "e8f29f12e248",
+  "title": "Risk of Bias Assessment Tools for Evidence Synthesis: Evolution, Comparison, and Future Directions in the Era of Artificial Intelligence",
+  "year": 2026,
+  "journal": "Acupuncture and Herbal Medicine",
+  "doi": "10.1097/hm9.0000000000000220",
+  "authors": [
+   "Qingyong Zheng",
+   "Seyed Ehsan Saffari",
+   "Jianguo Xu",
+   "Min Tian",
+   "ZHOU Yongjia",
+   "Caihua Xu",
+   "Yating Cui",
+   "Ming Liu",
+   "Fengwen Yang",
+   "Jinhui Tian"
+  ],
+  "first_author": "Qingyong Zheng"
+ },
+ {
+  "key": "ref017",
+  "theme": "foundations",
+  "id": "3cf852704ee0",
+  "title": "Frequency of use of the revised Cochrane Risk of Bias tool (RoB 2) in Cochrane and non‐Cochrane systematic reviews published in 2023 and 2024",
+  "year": 2024,
+  "journal": "Research Synthesis Methods",
+  "doi": "10.1002/jrsm.1755",
+  "authors": [
+   "Alejandro Sandoval-Lentisco",
+   "José A López-López",
+   "Julio Sánchez-Meca"
+  ],
+  "first_author": "Alejandro Sandoval-Lentisco"
+ },
+ {
+  "key": "ref018",
+  "theme": "foundations",
+  "id": "23299cb7f2fa",
+  "title": "The revised JBI critical appraisal tool for the assessment of risk of bias for quasi-experimental studies.",
+  "year": 2024,
+  "journal": "JBI evidence synthesis",
+  "doi": "10.11124/jbies-23-00268",
+  "authors": [
+   "Barker TH",
+   "Habibi N",
+   "Aromataris E",
+   "Stone JC",
+   "Leonardi-Bee J",
+   "Sears K",
+   "Hasanoff S",
+   "Klugar M",
+   "Tufanaru C",
+   "Moola S",
+   "Munn Z"
+  ],
+  "first_author": "Barker TH"
+ },
+ {
+  "key": "ref019",
+  "theme": "foundations",
+  "id": "d271bdf6eba1",
+  "title": "The revised JBI critical appraisal tool for the assessment of risk of bias for cohort studies.",
+  "year": 2025,
+  "journal": "JBI evidence synthesis",
+  "doi": "10.11124/jbies-24-00103",
+  "authors": [
+   "Barker TH",
+   "Hasanoff S",
+   "Aromataris E",
+   "Stone JC",
+   "Leonardi-Bee J",
+   "Sears K",
+   "Habibi N",
+   "Klugar M",
+   "Tufanaru C",
+   "Moola S",
+   "Liu XL",
+   "Munn Z"
+  ],
+  "first_author": "Barker TH"
+ },
+ {
+  "key": "ref020",
+  "theme": "foundations",
+  "id": "e6382b1302cf",
+  "title": "The revised JBI critical appraisal tool for the assessment of risk of bias for analytical cross-sectional studies.",
+  "year": 2026,
+  "journal": "JBI evidence synthesis",
+  "doi": "10.11124/jbies-24-00523",
+  "authors": [
+   "Barker TH",
+   "Hasanoff S",
+   "Aromataris E",
+   "Stone JC",
+   "Leonardi-Bee J",
+   "Sears K",
+   "Klugar M",
+   "Tufanaru C",
+   "Moola S",
+   "Liu XL",
+   "Munn Z"
+  ],
+  "first_author": "Barker TH"
+ },
+ {
+  "key": "ref021",
+  "theme": "foundations",
+  "id": "57df2c09ae0d",
+  "title": "QUADAS-3: A Revised Tool for the Quality Assessment of Diagnostic Test Accuracy Studies.",
+  "year": 2026,
+  "journal": "Annals of internal medicine",
+  "doi": "10.7326/annals-25-02104",
+  "authors": [
+   "Whiting PF",
+   "Tomlinson E",
+   "Rutjes AWS",
+   "Davenport CF",
+   "Yang B",
+   "Westwood ME",
+   "Takwoingi Y",
+   "Reitsma JB",
+   "Hyde C",
+   "Bossuyt PMM",
+   "Deeks JJ",
+   "Leeflang MMG",
+   "Mallett S"
+  ],
+  "first_author": "Whiting PF"
+ },
+ {
+  "key": "ref022",
+  "theme": "foundations",
+  "id": "bb46ef60925d",
+  "title": "The FAIR Guiding Principles for scientific data management and stewardship.",
+  "year": 2016,
+  "journal": "Scientific data",
+  "doi": "10.1038/sdata.2016.18",
+  "authors": [
+   "Wilkinson MD",
+   "Dumontier M",
+   "Aalbersberg IJ",
+   "Appleton G",
+   "Axton M",
+   "Baak A",
+   "Blomberg N",
+   "Boiten JW",
+   "da Silva Santos LB",
+   "Bourne PE",
+   "Bouwman J",
+   "Brookes AJ",
+   "Clark T",
+   "Crosas M",
+   "Dillo I",
+   "Dumon O",
+   "Edmunds S",
+   "Evelo CT",
+   "Finkers R",
+   "Gonzalez-Beltran A",
+   "Gray AJ",
+   "Groth P",
+   "Goble C",
+   "Grethe JS",
+   "Heringa J",
+   "'t Hoen PA",
+   "Hooft R",
+   "Kuhn T",
+   "Kok R",
+   "Kok J",
+   "Lusher SJ",
+   "Martone ME",
+   "Mons A",
+   "Packer AL",
+   "Persson B",
+   "Rocca-Serra P",
+   "Roos M",
+   "van Schaik R",
+   "Sansone SA",
+   "Schultes E",
+   "Sengstag T",
+   "Slater T",
+   "Strawn G",
+   "Swertz MA",
+   "Thompson M",
+   "van der Lei J",
+   "van Mulligen E",
+   "Velterop J",
+   "Waagmeester A",
+   "Wittenburg P",
+   "Wolstencroft K",
+   "Zhao J",
+   "Mons B"
+  ],
+  "first_author": "Wilkinson MD"
+ },
+ {
+  "key": "ref023",
+  "theme": "foundations",
+  "id": "88bd69b2e278",
+  "title": "Initiatives, Concepts, and Implementation Practices of FAIR (Findable, Accessible, Interoperable, and Reusable) Data Principles in Health Data Stewardship Practice: Protocol for a Scoping Review",
+  "year": 2021,
+  "journal": "JMIR Research Protocols",
+  "doi": "10.2196/22505",
+  "authors": [
+   "Esther Thea Inau",
+   "Jean Sack",
+   "Dagmar Waltemath",
+   "Atinkut Alamirrew Zeleke"
+  ],
+  "first_author": "Esther Thea Inau"
+ },
+ {
+  "key": "ref024",
+  "theme": "foundations",
+  "id": "46418fb0d26a",
+  "title": "Software citation principles",
+  "year": 2016,
+  "journal": "PeerJ Computer Science",
+  "doi": "10.7717/peerj-cs.86",
+  "authors": [
+   "Arfon M. Smith",
+   "Daniel S. Katz",
+   "Kyle Evan Niemeyer",
+   "FORCE11 Software Citation Working Group"
+  ],
+  "first_author": "Arfon M. Smith"
+ },
+ {
+  "key": "ref025",
+  "theme": "foundations",
+  "id": "b232d07032bc",
+  "title": "Software Citation Implementation Challenges",
+  "year": 2019,
+  "journal": "elib (German Aerospace Center)",
+  "doi": "10.48550/arxiv.1905.08674",
+  "authors": [
+   "Daniel S. Katz",
+   "Daina R. Bouquin",
+   "Neil Chue Hong",
+   "Jessica Hausman",
+   "Catherine Mary Jones",
+   "Daniel Chivvis",
+   "Tim W. Clark",
+   "Mercè Crosas",
+   "Stephan Druskat",
+   "Martin H Fenner",
+   "Tom Gillespie",
+   "Alejandra N Gonzalez-Beltran",
+   "Morane Gruenpeter",
+   "Ted Habermann",
+   "Robert Haines",
+   "Melissa Harrison",
+   "Edwin A. Henneken",
+   "Lorraine Hwang",
+   "Matthew B. Jones",
+   "Alastair A. Kelly",
+   "David N. Kennedy",
+   "Katrin Leinweber",
+   "Fernando Rios",
+   "Carly B. Robinson",
+   "Ilian T. Todorov",
+   "Mingfang Wu",
+   "Zhang, Qian"
+  ],
+  "first_author": "Daniel S. Katz"
+ },
+ {
+  "key": "ref026",
+  "theme": "foundations",
+  "id": "273cd21cbe28",
+  "title": "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts",
+  "year": 2022,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2205.01833",
+  "authors": [
+   "Jason R Priem",
+   "Heather A. Piwowar",
+   "Richard Orr"
+  ],
+  "first_author": "Jason R Priem"
+ },
+ {
+  "key": "ref027",
+  "theme": "foundations",
+  "id": "4398e12d7e56",
+  "title": "The Semantic Scholar Open Data Platform",
+  "year": 2023,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2301.10140",
+  "authors": [
+   "Rodney Kinney",
+   "Chloe Anastasiades",
+   "Russell Authur",
+   "Iz Beltagy",
+   "Jonathan Bragg",
+   "Alexandra Buraczynski",
+   "Isabel Alyssa Cachola",
+   "Stefan Candra",
+   "Yoganand Chandrasekhar",
+   "Arman Cohan",
+   "Miles Crawford",
+   "Doug Downey",
+   "Jason Dunkelberger",
+   "Oren Etzioni",
+   "Rob Evans",
+   "Sergey Feldman",
+   "Joseph Gorney",
+   "Graham, David",
+   "Fangzhou Hu",
+   "Regan Huff",
+   "Daniel King",
+   "Sebastian Kohlmeier",
+   "Bailey Kuehl",
+   "Michael Langan",
+   "Lin, Daniel",
+   "Haokun Liu",
+   "Kyle Lo",
+   "Jaron Lochner",
+   "Kelsey MacMillan",
+   "Tyler Murray",
+   "Chris Newell",
+   "Smita Rao",
+   "Shaurya Rohatgi",
+   "Sayre, Paul",
+   "Zejiang Shen",
+   "Amanpreet Singh",
+   "Luca Soldaini",
+   "Shivashankar Subramanian",
+   "Amber Tanaka",
+   "Alex D. Wade",
+   "L Wagner",
+   "Lucy Lu Wang",
+   "Christopher Wilhelm",
+   "Caroline Wu",
+   "Jiangjiang Yang",
+   "Angele Zamarron",
+   "Madeleine van Zuylen",
+   "Daniel S. Weld"
+  ],
+  "first_author": "Rodney Kinney"
+ },
+ {
+  "key": "ref028",
+  "theme": "foundations",
+  "id": "fac9a093a6ee",
+  "title": "Rayyan—a web and mobile app for systematic reviews",
+  "year": 2016,
+  "journal": "Systematic Reviews",
+  "doi": "10.1186/s13643-016-0384-4",
+  "authors": [
+   "Mourad Ouzzani",
+   "Hossam M. Hammady",
+   "Zbys Fedorowicz",
+   "Ahmed K. Elmagarmid"
+  ],
+  "first_author": "Mourad Ouzzani"
+ },
+ {
+  "key": "ref029",
+  "theme": "foundations",
+  "id": "cd4d80c6f07d",
+  "title": "An open source machine learning framework for efficient and transparent systematic reviews",
+  "year": 2021,
+  "journal": "Nature Machine Intelligence",
+  "doi": "10.1038/s42256-020-00287-7",
+  "authors": [
+   "Rens van de Schoot",
+   "Jonathan De Bruin",
+   "Raoul D. Schram",
+   "Parisa Zahedi",
+   "Jan de Boer",
+   "Felix Weijdema",
+   "Bianca M. R. Kramer",
+   "Martijn Huijts",
+   "Maarten Hoogerwerf",
+   "Gerbrich Ferdinands",
+   "Albert Harkema",
+   "Joukje E. Willemsen",
+   "Yongchao Ma",
+   "Qixiang Fang",
+   "Sybren Hindriks",
+   "Lars G. Tummers",
+   "Daniel L. Oberski"
+  ],
+  "first_author": "Rens van de Schoot"
+ },
+ {
+  "key": "ref030",
+  "theme": "foundations",
+  "id": "bbb5712a6086",
+  "title": "Using Elicit AI research assistant for data extraction in systematic reviews: A feasibility study across environmental and life sciences.",
+  "year": 2026,
+  "journal": "Research synthesis methods",
+  "doi": "10.1017/rsm.2026.10080",
+  "authors": [
+   "Lagisz M",
+   "Mizuno A",
+   "Morrison K",
+   "Pollo P",
+   "Ricolfi L",
+   "Yang Y",
+   "Nakagawa S"
+  ],
+  "first_author": "Lagisz M"
+ },
+ {
+  "key": "ref031",
+  "theme": "foundations",
+  "id": "4b4bfa0f4b15",
+  "title": "PRISMA-trAIce: A Name Without Endorsement",
+  "year": 2026,
+  "journal": "JMIR AI",
+  "doi": "10.2196/104210",
+  "authors": [
+   "David Moher",
+   "Matthew James Page",
+   "Joanne E. McKenzie",
+   "Yemisi Takwoingi",
+   "Evan Mayo-Wilson"
+  ],
+  "first_author": "David Moher"
+ },
+ {
+  "key": "ref032",
+  "theme": "foundations",
+  "id": "90f208765cbd",
+  "title": "Reporting guidelines in medical artificial intelligence: a systematic review and meta-analysis",
+  "year": 2024,
+  "journal": "Communications Medicine",
+  "doi": "10.1038/s43856-024-00492-0",
+  "authors": [
+   "Fiona R. Kolbinger",
+   "Gregory Patrick Veldhuizen",
+   "Jiefu Zhu",
+   "Daniel Truhn",
+   "Jakob Nikolas Kather"
+  ],
+  "first_author": "Fiona R. Kolbinger"
+ },
+ {
+  "key": "ref033",
+  "theme": "foundations",
+  "id": "9fc64f8ac846",
+  "title": "Evaluations of the uptake and impact of the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) Statement and extensions: a scoping review",
+  "year": 2017,
+  "journal": "Systematic Reviews",
+  "doi": "10.1186/s13643-017-0663-8",
+  "authors": [
+   "Matthew James Page",
+   "David Moher"
+  ],
+  "first_author": "Matthew James Page"
+ },
+ {
+  "key": "ref034",
+  "theme": "foundations",
+  "id": "364327533b57",
+  "title": "Do reporting guidelines have an impact? Empirical assessment of changes in reporting before and after the PRISMA extension statement for network meta-analysis",
+  "year": 2021,
+  "journal": "Systematic Reviews",
+  "doi": "10.1186/s13643-021-01780-9",
+  "authors": [
+   "Areti Angeliki Veroniki",
+   "Sofia Tsokani",
+   "Stella Zevgiti",
+   "Irene Pagkalidou",
+   "Katerina-Maria Kontouli",
+   "Pınar AMBARCIOĞLU",
+   "Nikos Pandis",
+   "Carole Lunny",
+   "Adriani Nikolakopoulou",
+   "Theodoros Papakonstantinou",
+   "Anna Chaimani",
+   "Sharon Elizabeth Straus",
+   "Brian F. Hutton",
+   "Andrea C. Tricco",
+   "Dimitris Mavridis",
+   "Georgia Salanti"
+  ],
+  "first_author": "Areti Angeliki Veroniki"
+ },
+ {
+  "key": "ref035",
+  "theme": "foundations",
+  "id": "7421b3fac48d",
+  "title": "Automated analyses of risk of bias and critical appraisal of systematic reviews (ROBIS and AMSTAR 2): a comparison of the performance of 4 large language models.",
+  "year": 2025,
+  "journal": "Journal of the American Medical Informatics Association : JAMIA",
+  "doi": "10.1093/jamia/ocaf117",
+  "authors": [
+   "Forero DA",
+   "Abreu SE",
+   "Tovar BE",
+   "Oermann MH"
+  ],
+  "first_author": "Forero DA"
+ },
+ {
+  "key": "ref036",
+  "theme": "foundations",
+  "id": "8a8900934ce8",
+  "title": "Can artificial intelligence accurately assess systematic review quality? Benchmarking large language models for AMSTAR 2 appraisal in dental evidence synthesis.",
+  "year": 2026,
+  "journal": "Evidence-based dentistry",
+  "doi": "10.1038/s41432-026-01238-8",
+  "authors": [
+   "Kurian N",
+   "Cherian JM",
+   "Reji RM",
+   "Varghese KG"
+  ],
+  "first_author": "Kurian N"
+ },
+ {
+  "key": "ref037",
+  "theme": "screening",
+  "id": "fc5e70ea2bb1",
+  "title": "The SAFE procedure: a practical stopping heuristic for active learning-based screening in systematic reviews and meta-analyses",
+  "year": 2024,
+  "journal": "Systematic Reviews",
+  "doi": "10.1186/s13643-024-02502-7",
+  "authors": [
+   "Josien Boetje",
+   "Rens van de Schoot"
+  ],
+  "first_author": "Josien Boetje"
+ },
+ {
+  "key": "ref038",
+  "theme": "screening",
+  "id": "4ced7dd13f33",
+  "title": "Fast-Track Your Abstract Screening: Mastering ASReview for Accelerating Abstract Screening and Evaluating Decisions From Automatic-Screening Methods",
+  "year": 2026,
+  "journal": "Advances in Methods and Practices in Psychological Science",
+  "doi": "10.1177/25152459261442150",
+  "authors": [
+   "Tim Fütterer",
+   "Lars König",
+   "Diego Campos",
+   "Ronny Scherer",
+   "Steffen Zitzmann",
+   "Martin Hecht"
+  ],
+  "first_author": "Tim Fütterer"
+ },
+ {
+  "key": "ref039",
+  "theme": "screening",
+  "id": "0306794d4b73",
+  "title": "Machine-learning assisted screening for evidence synthesis: Methodological case study of the ASReview tool",
+  "year": 2025,
+  "journal": "Journal of Clinical and Translational Science",
+  "doi": "10.1017/cts.2025.10173",
+  "authors": [
+   "Kim Boesen",
+   "Pascal Düblin",
+   "Lars G. Hemkens",
+   "Perrine Janiaud",
+   "Julian Hirt"
+  ],
+  "first_author": "Kim Boesen"
+ },
+ {
+  "key": "ref040",
+  "theme": "screening",
+  "id": "04b16ff3d7b9",
+  "title": "Optimising screening efficiency in evidence synthesis on health Technology: A simulation study using ASReview",
+  "year": 2026,
+  "journal": "International Journal of Medical Informatics",
+  "doi": "10.1016/j.ijmedinf.2026.106516",
+  "authors": [
+   "Júlia Meller Dias de Oliveira",
+   "Arthur Thives Mello",
+   "Daniel Henrique Scandolara",
+   "Ianka Cristina Celuppi",
+   "Vanessa Pereira Corrêa Rampinelli",
+   "Raul Sidnei Wazlawick",
+   "Eduardo Monguilhott Dalmarco"
+  ],
+  "first_author": "Júlia Meller Dias de Oliveira"
+ },
+ {
+  "key": "ref041",
+  "theme": "screening",
+  "id": "72f2080fbcd6",
+  "title": "Comparing the performance of narrow vs. broad search strategies when using machine learning-based software for title/abstract screening",
+  "year": 2026,
+  "journal": "Journal of the Medical Library Association JMLA",
+  "doi": "10.5195/jmla.2026.2286",
+  "authors": [
+   "Michelle Swab"
+  ],
+  "first_author": "Michelle Swab"
+ },
+ {
+  "key": "ref042",
+  "theme": "screening",
+  "id": "46af2e2dea79",
+  "title": "To include or not to include? A prescription from the pharmacy on how to use active learning-assisted screening in systematic reviews",
+  "year": 2026,
+  "journal": "Systematic Reviews",
+  "doi": "10.1186/s13643-026-03185-y",
+  "authors": [
+   "Rinus Gerardus Verdonschot",
+   "Tinne Dilles",
+   "Caitríona Cahir",
+   "Marjan De Graef",
+   "Renata Vesela Holis",
+   "Juliane Frydenlund",
+   "Petra Denig",
+   "Tamasine Grimes",
+   "Fatma Karapinar-Çarkit",
+   "Marieke Schor"
+  ],
+  "first_author": "Rinus Gerardus Verdonschot"
+ },
+ {
+  "key": "ref043",
+  "theme": "screening",
+  "id": "1a2e3cd5f9b9",
+  "title": "A biomedical BERT ensemble (TITAN-SR) outperformed active-learning and large language model chatbots for systematic review title and abstract screening: development and external validation",
+  "year": 2026,
+  "journal": "Journal of Clinical Epidemiology",
+  "doi": "10.1016/j.jclinepi.2026.112514",
+  "authors": [
+   "Tyler Pitre",
+   "Dena Zeraatkar",
+   "John Thomas Granton",
+   "Jason Walter Busse",
+   "Bram N. Rochwerg",
+   "Gordon Guyatt"
+  ],
+  "first_author": "Tyler Pitre"
+ },
+ {
+  "key": "ref044",
+  "theme": "screening",
+  "id": "091861b0585f",
+  "title": "Automated medical literature screening using artificial intelligence: a systematic review and meta-analysis",
+  "year": 2022,
+  "journal": "Journal of the American Medical Informatics Association",
+  "doi": "10.1093/jamia/ocac066",
+  "authors": [
+   "Yunying Feng",
+   "Siyu Liang",
+   "Yuelun Zhang",
+   "Shi Chen",
+   "Qing Wang",
+   "Tianze Huang",
+   "Feng Sun",
+   "Xiaoqing Liu",
+   "Huijuan Zhu",
+   "Hui Pan"
+  ],
+  "first_author": "Yunying Feng"
+ },
+ {
+  "key": "ref045",
+  "theme": "screening",
+  "id": "ba03649eaa24",
+  "title": "Using full agreement across multiple large language models for title-and-abstract screening in systematic reviews: a proof-of-concept.",
+  "year": 2026,
+  "journal": "Systematic reviews",
+  "doi": "10.1186/s13643-026-03228-4",
+  "authors": [
+   "Hilkenmeier F",
+   "Stoltenberg M",
+   "Stierle C"
+  ],
+  "first_author": "Hilkenmeier F"
+ },
+ {
+  "key": "ref046",
+  "theme": "screening",
+  "id": "a1898627d12d",
+  "title": "Evaluating large language models for title/abstract screening: a systematic review and meta-analysis & development of new tool",
+  "year": 2025,
+  "journal": "Journal of Medical Artificial Intelligence",
+  "doi": "10.21037/jmai-24-408",
+  "authors": [
+   "Jin Kyu Kim",
+   "Mandy Rickard",
+   "Pankaj Dangle",
+   "Nikhil V. Batra",
+   "Michael Erlano Chua",
+   "Adree Khondker",
+   "Korand M. Szymanski",
+   "Rosalia Misseri",
+   "Armando José Lorenzo"
+  ],
+  "first_author": "Jin Kyu Kim"
+ },
+ {
+  "key": "ref047",
+  "theme": "screening",
+  "id": "e78f308f90c9",
+  "title": "MechaScreener: Large language model-based automated screening for systematic reviews and research.",
+  "year": 2026,
+  "journal": "Research synthesis methods",
+  "doi": "10.1017/rsm.2026.10124",
+  "authors": [
+   "Forbes C",
+   "Carter M",
+   "Hudson C",
+   "Glasziou P",
+   "Clark J"
+  ],
+  "first_author": "Forbes C"
+ },
+ {
+  "key": "ref048",
+  "theme": "screening",
+  "id": "6ed796128c1b",
+  "title": "The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review.",
+  "year": 2025,
+  "journal": "Journal of the American Medical Informatics Association : JAMIA",
+  "doi": "10.1093/jamia/ocaf063",
+  "authors": [
+   "Scherbakov D",
+   "Hubig N",
+   "Jansari V",
+   "Bakumenko A",
+   "Lenert LA"
+  ],
+  "first_author": "Scherbakov D"
+ },
+ {
+  "key": "ref049",
+  "theme": "screening",
+  "id": "e47924caf6e0",
+  "title": "Potential Roles of Large Language Models in the Production of Systematic Reviews and Meta-Analyses",
+  "year": 2024,
+  "journal": "Journal of Medical Internet Research",
+  "doi": "10.2196/56780",
+  "authors": [
+   "Xufei Luo",
+   "Fengxian Chen",
+   "Di Zhu",
+   "Ling Wang",
+   "Zijun Wang",
+   "Hui Liu",
+   "Meng Lyu",
+   "Ye Wang",
+   "Qi Wang",
+   "Yaolong Chen"
+  ],
+  "first_author": "Xufei Luo"
+ },
+ {
+  "key": "ref050",
+  "theme": "screening",
+  "id": "f432179f48b1",
+  "title": "Artificial intelligence in systematic reviews: promising when appropriately used",
+  "year": 2023,
+  "journal": "BMJ Open",
+  "doi": "10.1136/bmjopen-2023-072254",
+  "authors": [
+   "Sanne H B van Dijk",
+   "Marjolein G J Brusse-Keizer",
+   "Charlotte Cecile Bucsán",
+   "Job A.M. van der Palen",
+   "Carine J.M. Doggen",
+   "Anke Lenferink"
+  ],
+  "first_author": "Sanne H B van Dijk"
+ },
+ {
+  "key": "ref051",
+  "theme": "screening",
+  "id": "44d80db04c0d",
+  "title": "Artificial intelligence for systematic reviews and meta-analyses: Recommendations for responsible and acceptable use.",
+  "year": 2026,
+  "journal": "Therapie",
+  "doi": "10.1016/j.therap.2026.10.009",
+  "authors": [
+   "Khouri C",
+   "Abbé A",
+   "Branchoux S",
+   "Cottin J",
+   "Dechartres A",
+   "Jacquet N",
+   "Labbé C",
+   "Gatulle N",
+   "Montero V",
+   "Ramage F",
+   "Picot C",
+   "Chassany O",
+   "Molimard M",
+   "Naudet F",
+   "Caron A"
+  ],
+  "first_author": "Khouri C"
+ },
+ {
+  "key": "ref052",
+  "theme": "screening",
+  "id": "d44cc07e4924",
+  "title": "Large language model enhanced framework for systematic reviews and meta-analyses",
+  "year": 2025,
+  "journal": "BMJ Digital Health & AI",
+  "doi": "10.1136/bmjdhai-2025-000017",
+  "authors": [
+   "Jiashu Shen",
+   "Zhiyao Luo",
+   "Danping Jia",
+   "Siran Wang",
+   "Feng Sun",
+   "Jinge Wu"
+  ],
+  "first_author": "Jiashu Shen"
+ },
+ {
+  "key": "ref053",
+  "theme": "screening",
+  "id": "a64b05474ded",
+  "title": "A question-answering framework for automated abstract screening using large language models.",
+  "year": 2024,
+  "journal": "Journal of the American Medical Informatics Association : JAMIA",
+  "doi": "10.1093/jamia/ocae166",
+  "authors": [
+   "Akinseloyin O",
+   "Jiang X",
+   "Palade V"
+  ],
+  "first_author": "Akinseloyin O"
+ },
+ {
+  "key": "ref054",
+  "theme": "screening",
+  "id": "6da3fff1e5b7",
+  "title": "Large language model-based multiagent collaboration for abstract screening toward automated systematic reviews.",
+  "year": 2026,
+  "journal": "Biology methods & protocols",
+  "doi": "10.1093/biomethods/bpag006",
+  "authors": [
+   "Akinseloyin O",
+   "Jiang X",
+   "Palade V"
+  ],
+  "first_author": "Akinseloyin O"
+ },
+ {
+  "key": "ref055",
+  "theme": "screening",
+  "id": "f922418320db",
+  "title": "Validation of automated paper screening for esophagectomy systematic review using large language models.",
+  "year": 2025,
+  "journal": "PeerJ. Computer science",
+  "doi": "10.7717/peerj-cs.2822",
+  "authors": [
+   "Ramchandani R",
+   "Guo E",
+   "Rakab E",
+   "Rathod J",
+   "Strain J",
+   "Klement W",
+   "Shorr R",
+   "Williams E",
+   "Jones D",
+   "Gilbert S"
+  ],
+  "first_author": "Ramchandani R"
+ },
+ {
+  "key": "ref056",
+  "theme": "screening",
+  "id": "d42d7a07241d",
+  "title": "Evaluating Large Language Models for Radiology Systematic Review Title and Abstract Screening.",
+  "year": 2025,
+  "journal": "Academic radiology",
+  "doi": "10.1016/j.acra.2025.08.014",
+  "authors": [
+   "Dogra S",
+   "Arabshahi S",
+   "Wei J",
+   "Hu E",
+   "Saidenberg L",
+   "Sharma S",
+   "Gu Z",
+   "Siriruchatanon M",
+   "Kang SK"
+  ],
+  "first_author": "Dogra S"
+ },
+ {
+  "key": "ref057",
+  "theme": "screening",
+  "id": "6004e01377f5",
+  "title": "Large language models accelerate dataset screening for meta-analysis in biomedical data repositories",
+  "year": 2026,
+  "journal": "Scientific Data",
+  "doi": "10.1038/s41597-026-08323-8",
+  "authors": [
+   "Owen Sun",
+   "Michelle Cheuk",
+   "Jessica Chon",
+   "Gyumin Kim",
+   "Jaehee Park",
+   "Joonho Son",
+   "Hojin Moon"
+  ],
+  "first_author": "Owen Sun"
+ },
+ {
+  "key": "ref058",
+  "theme": "screening",
+  "id": "2ee767fe68be",
+  "title": "Lightweight open-source reasoning large language model for evidence synthesis screening.",
+  "year": 2026,
+  "journal": "JAMIA open",
+  "doi": "10.1093/jamiaopen/ooag210",
+  "authors": [
+   "Dávila-García DM",
+   "Gilbert A",
+   "Wilcox AB"
+  ],
+  "first_author": "Dávila-García DM"
+ },
+ {
+  "key": "ref059",
+  "theme": "screening",
+  "id": "c94cfff76b39",
+  "title": "Transforming Systematic Reviews: Evaluating a Fine-Tuned Large Language Model for Abstract Screening in Uveitis and Retinal Vasculitis: Fine-Tuned LLM for Review Screening.",
+  "year": 2026,
+  "journal": "Ophthalmology science",
+  "doi": "10.1016/j.xops.2026.101296",
+  "authors": [
+   "Cifuentes-González C",
+   "Singer MB",
+   "Rojas-Carabali W",
+   "Mejía-Salgado G",
+   "Cicinelli MV",
+   "Biswas J",
+   "Gangaputra S",
+   "de-la-Torre A",
+   "Gupta V",
+   "Pulido JS",
+   "Agrawal R"
+  ],
+  "first_author": "Cifuentes-González C"
+ },
+ {
+  "key": "ref060",
+  "theme": "screening",
+  "id": "03023e2260c1",
+  "title": "Novel Abstract Screening Algorithm Using Delphi-Inspired Large Language Model Consensus for Systematic Reviews in Psychiatry: Nouvel algorithme de sélection des résumés utilisant un consensus issu d'un grand modèle de langage inspiré de la méthode Delphi pour les revues systématiques en psychiatrie.",
+  "year": 2026,
+  "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
+  "doi": "10.1177/07067437261445767",
+  "authors": [
+   "Tolend M",
+   "Halabi R",
+   "Ghaouari K",
+   "Lau YCY",
+   "Alda M",
+   "Hintze A",
+   "Mulsant BH",
+   "Ortiz A"
+  ],
+  "first_author": "Tolend M"
+ },
+ {
+  "key": "ref061",
+  "theme": "screening",
+  "id": "8c06f3210f22",
+  "title": "Enhancing Evidence Synthesis Efficiency: Leveraging Large Language Models and Agentic Workflows for Optimized Literature Screening.",
+  "year": 2025,
+  "journal": "Cochrane evidence synthesis and methods",
+  "doi": "10.1002/cesm.70042",
+  "authors": [
+   "Hu B",
+   "Tomini E",
+   "Corrin T",
+   "Pussegoda K",
+   "Sandner E",
+   "Henriques A",
+   "Simniceanu A",
+   "Fontana L",
+   "Wagner A",
+   "Brazeau S",
+   "Waddell L"
+  ],
+  "first_author": "Hu B"
+ },
+ {
+  "key": "ref062",
+  "theme": "screening",
+  "id": "2339d046ea6a",
+  "title": "Accuracy of Large Language Models for Literature Screening in Thoracic Surgery: Diagnostic Study",
+  "year": 2025,
+  "journal": "Journal of Medical Internet Research",
+  "doi": "10.2196/67488",
+  "authors": [
+   "Zhang-Yi Dai",
+   "Fuqiang Wang",
+   "Cheng Shen",
+   "Yan-Li Ji",
+   "Zhi-Yang Li",
+   "Yun Wang",
+   "Qiang Pu"
+  ],
+  "first_author": "Zhang-Yi Dai"
+ },
+ {
+  "key": "ref063",
+  "theme": "screening",
+  "id": "13bcaa9fd6cb",
+  "title": "Performance of Two AI Approaches in ASReview Compared With Manual Screening for Dementia Care Literature Screening: Comparative Analysis",
+  "year": 2026,
+  "journal": "JMIR Formative Research",
+  "doi": "10.2196/84989",
+  "authors": [
+   "D.J.M. Steijger",
+   "Stella Thissen",
+   "Sil Aarts",
+   "Hilde Verbeek",
+   "Marjolein Elizabeth de Vugt",
+   "Hannah Liane Christie"
+  ],
+  "first_author": "D.J.M. Steijger"
+ },
+ {
+  "key": "ref064",
+  "theme": "screening",
+  "id": "73caff24c1b8",
+  "title": "High-performance automated abstract screening with large language model ensembles.",
+  "year": 2025,
+  "journal": "Journal of the American Medical Informatics Association : JAMIA",
+  "doi": "10.1093/jamia/ocaf050",
+  "authors": [
+   "Sanghera R",
+   "Thirunavukarasu AJ",
+   "El Khoury M",
+   "O'Logbon J",
+   "Chen Y",
+   "Watt A",
+   "Mahmood M",
+   "Butt H",
+   "Nishimura G",
+   "Soltan AAS"
+  ],
+  "first_author": "Sanghera R"
+ },
+ {
+  "key": "ref065",
+  "theme": "screening",
+  "id": "93c55c5dbd18",
+  "title": "AI-assisted literature screening: A hybrid approach using large language models and retrieval-augmented generation.",
+  "year": 2026,
+  "journal": "International journal of medical informatics",
+  "doi": "10.1016/j.ijmedinf.2025.106205",
+  "authors": [
+   "Li Y",
+   "Du X",
+   "Wang Y",
+   "Chen X",
+   "Zhou Z",
+   "Lian J",
+   "Chuang YW",
+   "Hong P",
+   "Hou PC",
+   "Zhou L"
+  ],
+  "first_author": "Li Y"
+ },
+ {
+  "key": "ref066",
+  "theme": "screening",
+  "id": "ef56073b85c7",
+  "title": "Assessing the performance of large language models for automated screening and data extraction in toxicology: The case of bisphenols.",
+  "year": 2026,
+  "journal": "Environmental toxicology and pharmacology",
+  "doi": "10.1016/j.etap.2026.105242",
+  "authors": [
+   "Aslam MA",
+   "Itkonen A",
+   "Zilliacus J",
+   "Beronius A"
+  ],
+  "first_author": "Aslam MA"
+ },
+ {
+  "key": "ref067",
+  "theme": "screening",
+  "id": "71e34edd4f09",
+  "title": "Batch Size Effects on Mid-2025 State-of-the-Art Large Language Model Performance in Automated Title and Abstract Screening.",
+  "year": 2026,
+  "journal": "Cochrane evidence synthesis and methods",
+  "doi": "10.1002/cesm.70082",
+  "authors": [
+   "Fagerberg P",
+   "Sallander O",
+   "Patil KV",
+   "Berg A",
+   "Nyman A",
+   "Borg N",
+   "Lindén T"
+  ],
+  "first_author": "Fagerberg P"
+ },
+ {
+  "key": "ref068",
+  "theme": "screening",
+  "id": "3c2a7a386f62",
+  "title": "Automated Literature Screening for Hepatocellular Carcinoma Treatment Through Integration of 3 Large Language Models: Methodological Study.",
+  "year": 2025,
+  "journal": "JMIR medical informatics",
+  "doi": "10.2196/76252",
+  "authors": [
+   "Pan C",
+   "Lu W",
+   "Chen B",
+   "Zhang G",
+   "Yang Z",
+   "Hao J"
+  ],
+  "first_author": "Pan C"
+ },
+ {
+  "key": "ref069",
+  "theme": "screening",
+  "id": "521b9d1b6b55",
+  "title": "Automated Paper Screening for Clinical Reviews Using Large Language Models: Data Analysis Study.",
+  "year": 2024,
+  "journal": "Journal of medical Internet research",
+  "doi": "10.2196/48996",
+  "authors": [
+   "Guo E",
+   "Gupta M",
+   "Deng J",
+   "Park YJ",
+   "Paget M",
+   "Naugler C"
+  ],
+  "first_author": "Guo E"
+ },
+ {
+  "key": "ref070",
+  "theme": "screening",
+  "id": "d57db5971e6c",
+  "title": "Evaluating the effectiveness of large language models in abstract screening: a comparative analysis",
+  "year": 2024,
+  "journal": "Systematic Reviews",
+  "doi": "10.1186/s13643-024-02609-x",
+  "authors": [
+   "Michael Li",
+   "Jian-Ping Sun",
+   "Xianming M. Tan"
+  ],
+  "first_author": "Michael Li"
+ },
+ {
+  "key": "ref071",
+  "theme": "screening",
+  "id": "01f832790733",
+  "title": "Evaluating a large language model approach with domain expert input for full-text screening in systematic literature reviews.",
+  "year": 2026,
+  "journal": "PloS one",
+  "doi": "10.1371/journal.pone.0364969",
+  "authors": [
+   "Fazeli MS",
+   "Kasireddy E",
+   "Pourrahmat MM",
+   "Chow C"
+  ],
+  "first_author": "Fazeli MS"
+ },
+ {
+  "key": "ref072",
+  "theme": "screening",
+  "id": "0317b5d47634",
+  "title": "REFLECTIVE-TIAB: cost-effective prompt optimization for large language model-based title and abstract screening in literature reviews.",
+  "year": 2026,
+  "journal": "Expert review of pharmacoeconomics & outcomes research",
+  "doi": "10.1080/14737167.2026.2691995",
+  "authors": [
+   "Józwiak Á",
+   "Imre A",
+   "Hagymásy J",
+   "Tittmann J",
+   "Nagy Á",
+   "Kovács S",
+   "Kardas P",
+   "van Boven JF",
+   "Mommers I",
+   "Ágh T"
+  ],
+  "first_author": "Józwiak Á"
+ },
+ {
+  "key": "ref073",
+  "theme": "screening",
+  "id": "b18b0471988b",
+  "title": "Large language models for the screening step in systematic reviews in dentistry.",
+  "year": 2025,
+  "journal": "Journal of dentistry",
+  "doi": "10.1016/j.jdent.2025.105877",
+  "authors": [
+   "Rokhshad R",
+   "Bagherianlemraski M",
+   "Ehsani SS",
+   "Haghighat S",
+   "Schwendicke F"
+  ],
+  "first_author": "Rokhshad R"
+ },
+ {
+  "key": "ref074",
+  "theme": "screening",
+  "id": "ae1217b05e4f",
+  "title": "Utilizing ASReview in screening primary studies for meta-research in SLA: A step-by-step tutorial",
+  "year": 2024,
+  "journal": "Research Methods in Applied Linguistics",
+  "doi": "10.1016/j.rmal.2024.100101",
+  "authors": [
+   "Yazhuo Quan",
+   "Tetiana Tytko",
+   "Bronson Hui"
+  ],
+  "first_author": "Yazhuo Quan"
+ },
+ {
+  "key": "ref075",
+  "theme": "screening",
+  "id": "df080e1d0525",
+  "title": "Artificial intelligence assistance (ASReview Lab) reduces screening workload but its practical impact remains uncertain: a post hoc analysis of a regional anesthesia systematic review",
+  "year": 2026,
+  "journal": "Regional Anesthesia & Pain Medicine",
+  "doi": "10.1136/rapm-2025-107451",
+  "authors": [
+   "Periklis E. Giannakis",
+   "Stavros G. Memtsoudis",
+   "Jiabin Liu",
+   "Ellen M. Soffin",
+   "Juliet Rowe",
+   "Mary J. Hargett",
+   "Jashvant V. Poeran",
+   "Crispiana Cozowicz"
+  ],
+  "first_author": "Periklis E. Giannakis"
+ },
+ {
+  "key": "ref076",
+  "theme": "screening",
+  "id": "a35ae086b901",
+  "title": "Evaluating prompting strategies and large language models in systematic literature review screening: Relevance and task-stage classification.",
+  "year": 2026,
+  "journal": "Research synthesis methods",
+  "doi": "10.1017/rsm.2026.10110",
+  "authors": [
+   "Han B",
+   "Mathrani A",
+   "Wanniarachchi VU",
+   "Susnjak T"
+  ],
+  "first_author": "Han B"
+ },
+ {
+  "key": "ref077",
+  "theme": "screening",
+  "id": "53e42077c24a",
+  "title": "A prompt-based tutorial for large language model-assisted screening in systematic reviews and meta-analyses.",
+  "year": 2026,
+  "journal": "International journal of technology assessment in health care",
+  "doi": "10.1017/s0266462326104073",
+  "authors": [
+   "Qiu T",
+   "Jiang H",
+   "Chen MS",
+   "Lin T"
+  ],
+  "first_author": "Qiu T"
+ },
+ {
+  "key": "ref078",
+  "theme": "screening",
+  "id": "5698d8efa8d2",
+  "title": "A Hybrid Delphi-Inspired Expert-LLM Workflow for Efficient Evidence Screening in Systematic Reviews.",
+  "year": 2026,
+  "journal": "Studies in health technology and informatics",
+  "doi": "10.3233/shti260255",
+  "authors": [
+   "Pournik O",
+   "Watts E",
+   "Richards E",
+   "Boelaert K",
+   "Sharma N",
+   "Abbasi SF",
+   "Ding X",
+   "Ghalichi L",
+   "Arvanitis TN"
+  ],
+  "first_author": "Pournik O"
+ },
+ {
+  "key": "ref079",
+  "theme": "screening",
+  "id": "8ea3c9384e1e",
+  "title": "Exploratory Evaluation of Large Language Models for Reducing Language Bias in Systematic Review Screening.",
+  "year": 2026,
+  "journal": "Studies in health technology and informatics",
+  "doi": "10.3233/shti260813",
+  "authors": [
+   "Ikeguchi J",
+   "Ueshima H",
+   "Tamura H"
+  ],
+  "first_author": "Ikeguchi J"
+ },
+ {
+  "key": "ref080",
+  "theme": "screening",
+  "id": "eddc57c5bcfb",
+  "title": "Qualitative Analysis of Discrepancy Patterns Between Large Language Models and Human Reviewers in Abstract Screening for Systematic Reviews.",
+  "year": 2026,
+  "journal": "Journal of epidemiology",
+  "doi": "10.2188/jea.je20260233",
+  "authors": [
+   "Lee KH",
+   "Kim H",
+   "Yang DS",
+   "Yoon WS",
+   "Rim CH"
+  ],
+  "first_author": "Lee KH"
+ },
+ {
+  "key": "ref081",
+  "theme": "screening",
+  "id": "b659cd4813d6",
+  "title": "Prompt engineering of large language models for paper screening in medical meta-analyses and systematic reviews: A prospective comparative study.",
+  "year": 2026,
+  "journal": "Research synthesis methods",
+  "doi": "10.1017/rsm.2026.10093",
+  "authors": [
+   "Adam TJ",
+   "Abosabie SAS",
+   "Dittmer M",
+   "Wolf E",
+   "Abosabie SA",
+   "Behnke C",
+   "Baier F",
+   "Weickmann A",
+   "Köser L",
+   "Correll CU",
+   "Rutsch N"
+  ],
+  "first_author": "Adam TJ"
+ },
+ {
+  "key": "ref082",
+  "theme": "screening",
+  "id": "4399ba5b36c8",
+  "title": "Leveraging LLMs for Title and Abstract Screening for Systematic Review: A Cost-effective Dynamic Few-shot Learning Approach.",
+  "year": 2026,
+  "journal": "Journal of healthcare informatics research",
+  "doi": "10.1007/s41666-026-00246-8",
+  "authors": [
+   "Liu YC",
+   "Yang R",
+   "Liew JCK",
+   "Yin Z",
+   "Foote HP",
+   "Lindsell CJ",
+   "Hong C"
+  ],
+  "first_author": "Liu YC"
+ },
+ {
+  "key": "ref083",
+  "theme": "screening",
+  "id": "f8cd8638b099",
+  "title": "Using a large language model as a third reviewer to augment dual human full-text screening in orthopaedic systematic reviews.",
+  "year": 2026,
+  "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+  "doi": "10.1002/ksa.70462",
+  "authors": [
+   "Vivekanantha P",
+   "Son H",
+   "Bernardini L",
+   "Bouchard MD",
+   "Ayeni OR",
+   "Kay J"
+  ],
+  "first_author": "Vivekanantha P"
+ },
+ {
+  "key": "ref084",
+  "theme": "screening",
+  "id": "9ae03f6b942b",
+  "title": "Validation of Synthesa AI, a Large Language Model-Based Screening Tool for Systematic Reviews: Results From 9 Pharmacologic Studies.",
+  "year": 2026,
+  "journal": "Journal of cardiovascular pharmacology",
+  "doi": "10.1097/fjc.0000000000001768",
+  "authors": [
+   "Teperikidis L",
+   "Trampoukis C",
+   "Polymenakos K"
+  ],
+  "first_author": "Teperikidis L"
+ },
+ {
+  "key": "ref085",
+  "theme": "screening",
+  "id": "b2e59994262b",
+  "title": "An auditable pipeline for fuzzy full-text screening in systematic reviews: integrating contrastive semantic highlighting and LLM judgment.",
+  "year": 2026,
+  "journal": "Artificial intelligence review",
+  "doi": "10.1007/s10462-026-11599-2",
+  "authors": [
+   "Rahgozar A",
+   "Mortezaagha P"
+  ],
+  "first_author": "Rahgozar A"
+ },
+ {
+  "key": "ref086",
+  "theme": "screening",
+  "id": "bf3f6fb51e0b",
+  "title": "Human-Comparable Sensitivity of Large Language Models in Identifying Eligible Studies Through Title and Abstract Screening: 3-Layer Strategy Using GPT-3.5 and GPT-4 for Systematic Reviews.",
+  "year": 2024,
+  "journal": "Journal of medical Internet research",
+  "doi": "10.2196/52758",
+  "authors": [
+   "Matsui K",
+   "Utsumi T",
+   "Aoki Y",
+   "Maruki T",
+   "Takeshima M",
+   "Takaesu Y"
+  ],
+  "first_author": "Matsui K"
+ },
+ {
+  "key": "ref087",
+  "theme": "screening",
+  "id": "5697a4a18e08",
+  "title": "Accuracy and efficiency of a hybrid AI-human data extraction workflow in meta-analysis: A large-scale validation within the ASPIRE study.",
+  "year": 2026,
+  "journal": "Research Synthesis Methods",
+  "doi": "10.1017/rsm.2026.10133",
+  "authors": [
+   "Wessa C",
+   "Foley ÉM",
+   "Delli Colli C",
+   "Simon MS",
+   "Litvinenko E",
+   "Vai B",
+   "Lamers F",
+   "Lombardo G",
+   "Morrens M",
+   "Gold SM",
+   "Sforzini L",
+   "Benedetti F",
+   "Felger JC",
+   "Baune BT",
+   "Penninx BWJH",
+   "Cattaneo A",
+   "Leboyer M",
+   "Miller AH",
+   "Mondelli V",
+   "Hoffman N",
+   "Van der Eycken E",
+   "Mäntylä FL",
+   "Worrell C",
+   "Woods A",
+   "Pariante CM",
+   "De Picker L"
+  ],
+  "first_author": "Wessa C"
+ },
+ {
+  "key": "ref088",
+  "theme": "screening",
+  "id": "ab450a7dc640",
+  "title": "What Level of Automation is \"Good Enough\"? A Benchmark of Large Language Models for Meta-Analysis Data Extraction",
+  "year": 2025,
+  "journal": "Research Synthesis Methods (2026)",
+  "doi": "10.1017/rsm.2025.10066",
+  "authors": [
+   "Lingbo Li",
+   "Anuradha Mathrani",
+   "Teo Susnjak"
+  ],
+  "first_author": "Lingbo Li"
+ },
+ {
+  "key": "ref089",
+  "theme": "screening",
+  "id": "08d7322314d5",
+  "title": "Performance of large language models in data extraction for evidence synthesis: A systematic review.",
+  "year": 2026,
+  "journal": "Journal of biomedical informatics",
+  "doi": "10.1016/j.jbi.2026.105086",
+  "authors": [
+   "Shankar R",
+   "Lim A",
+   "Qian X"
+  ],
+  "first_author": "Shankar R"
+ },
+ {
+  "key": "ref090",
+  "theme": "screening",
+  "id": "bfd1a4c50930",
+  "title": "Collaborative large language models for automated data extraction in living systematic reviews.",
+  "year": 2025,
+  "journal": "Journal of the American Medical Informatics Association : JAMIA",
+  "doi": "10.1093/jamia/ocae325",
+  "authors": [
+   "Khan MA",
+   "Ayub U",
+   "Naqvi SAA",
+   "Khakwani KZR",
+   "Sipra ZBR",
+   "Raina A",
+   "Zhou S",
+   "He H",
+   "Saeidi A",
+   "Hasan B",
+   "Rumble RB",
+   "Bitterman DS",
+   "Warner JL",
+   "Zou J",
+   "Tevaarwerk AJ",
+   "Leventakos K",
+   "Kehl KL",
+   "Palmer JM",
+   "Murad MH",
+   "Baral C",
+   "Riaz IB"
+  ],
+  "first_author": "Khan MA"
+ },
+ {
+  "key": "ref091",
+  "theme": "screening",
+  "id": "d246bcb74a58",
+  "title": "Enabling inclusive systematic reviews: incorporating preprint articles with large language model-driven evaluations.",
+  "year": 2025,
+  "journal": "Journal of the American Medical Informatics Association : JAMIA",
+  "doi": "10.1093/jamia/ocaf137",
+  "authors": [
+   "Yang R",
+   "Tong J",
+   "Wang H",
+   "Huang H",
+   "Hu Z",
+   "Li P",
+   "Liu N",
+   "Lindsell CJ",
+   "Pencina MJ",
+   "Chen Y",
+   "Hong C"
+  ],
+  "first_author": "Yang R"
+ },
+ {
+  "key": "ref092",
+  "theme": "screening",
+  "id": "8c522f2b9b2b",
+  "title": "Empowering Meta-Analysis: Leveraging Large Language Models for Scientific Synthesis",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.1109/bigdata62323.2024.10825310",
+  "authors": [
+   "Jawad Ibn Ahad",
+   "Rafeed Mohammad Sultan",
+   "Abraham Kaikobad",
+   "Fuad Rahman",
+   "Mohammad Ruhul Amin",
+   "Nabeel Mohammed",
+   "Shafin Rahman"
+  ],
+  "first_author": "Jawad Ibn Ahad"
+ },
+ {
+  "key": "ref093",
+  "theme": "screening",
+  "id": "8230314bc2a7",
+  "title": "Toward Automated Meta-Analysis: Leveraging Large Language Model-Driven Outcome Alignment and Data Extraction",
+  "year": 2024,
+  "journal": "IEEE Eurasia Conference on Biomedical Engineering, Healthcare and Sustainability (ECBIOS)",
+  "doi": "10.1109/ecbios61468.2024.10885505",
+  "authors": [
+   "Fatemeh Shah-Mohammadi",
+   "Joseph Finkelstein"
+  ],
+  "first_author": "Fatemeh Shah-Mohammadi"
+ },
+ {
+  "key": "ref094",
+  "theme": "screening",
+  "id": "7ddb42616401",
+  "title": "SciDaSynth: Interactive Structured Data Extraction From Scientific Literature With Large Language Model",
+  "year": 2025,
+  "journal": "Campbell Systematic Reviews",
+  "doi": "10.1002/cl2.70073",
+  "authors": [
+   "Xingbo Wang",
+   "Samantha Lee Huey",
+   "Rui Sheng",
+   "Saurabh Mehta",
+   "Fei Wang"
+  ],
+  "first_author": "Xingbo Wang"
+ },
+ {
+  "key": "ref095",
+  "theme": "screening",
+  "id": "5d31a31bf86e",
+  "title": "Automated data extraction for systematic reviews using GPT-5.2 and Google Gemini Pro 3: A dual-large language model approach in orthopaedic research.",
+  "year": 2026,
+  "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+  "doi": "10.1002/ksa.70412",
+  "authors": [
+   "Vivekanantha P",
+   "Kahlon H",
+   "Balogun OT",
+   "Bouchard MD",
+   "de Sa D",
+   "Ayeni OR",
+   "Kay J"
+  ],
+  "first_author": "Vivekanantha P"
+ },
+ {
+  "key": "ref096",
+  "theme": "screening",
+  "id": "5db09e00a4e3",
+  "title": "AI-supported screening for systematic literature reviews informing EULAR recommendations and points to consider",
+  "year": 2026,
+  "journal": "Annals of the Rheumatic Diseases",
+  "doi": "10.1016/j.ard.2026.09.021",
+  "authors": [
+   "Lea Bischof",
+   "Jelle Jasper Teijema",
+   "Emily Westerbeek",
+   "G. Fragoulis",
+   "Uta Kiltz",
+   "Lewin Könemann",
+   "Rens van de Schoot",
+   "Josef S Smolen",
+   "Philipp Bösch",
+   "Agata N. Burska",
+   "Alisa Bosworth",
+   "Alessia Alunno",
+   "Alexandre Rocha Sepriano",
+   "Alice Bartoletti",
+   "Andréa Ascenção Marques",
+   "Andrea Regel",
+   "Andreas Kerschbaumer",
+   "Angela Zink",
+   "Anja Strangfeld",
+   "Annamaria Iagnocco",
+   "Annelies E. R. C. H. Boonen",
+   "Annette Ladefoged de Thurah",
+   "Arianna De Matteis",
+   "Astrid M van Tubergen",
+   "Augusta Ortolan",
+   "Aurélie Najm",
+   "Axel Finckh",
+   "Bayram Farisoğulları",
+   "Bernhard T Hellmich",
+   "Bianca Bech",
+   "Bruno Fautrel",
+   "Burak Erer",
+   "Carina Boström",
+   "Carlo Alberto Scirè",
+   "Carol A. Langford",
+   "Casper Webers",
+   "Catalina Sánchez-Álvarez",
+   "Catherine Haines",
+   "Charlotte Girard",
+   "Chetan B. Mukhtyar",
+   "Christian Dejaco",
+   "Christina Duftner",
+   "Christopher John Edwards",
+   "Delphine S Courvoisier",
+   "Durga Prasanna Misra",
+   "Edward M J Vital",
+   "Eduardo José Ferreira Santos",
+   "Elena Nikiphorou",
+   "Emma Dures",
+   "Erdal Sağ",
+   "Erkan Demirkaya",
+   "Fabrizio De Benedetti",
+   "Faidra Laskou",
+   "Féline P B Kroon",
+   "Francesco Carubbi",
+   "Francisca Sivera",
+   "Garifallia Sakellariou",
+   "George Bertsias",
+   "Giovanni Zanframundo",
+   "Gülen Hatemi",
+   "Hasan Yazıcı",
+   "Ioannis Parodis",
+   "Javier Rodríguez-Carrio",
+   "Joanna Kedra",
+   "Josef Smolen",
+   "Jürgen Braun",
+   "Kim Lauper",
+   "Krystel Aouad",
+   "Laura Andréoli",
+   "Laure Gossec",
+   "Lorenzo Cavagna",
+   "Loreto Carmona",
+   "Maarten P. T. de Wit",
+   "Maarten H P Butink",
+   "Maria G. Tektonidou",
+   "Marjan A. Versnel",
+   "Marteen Limper",
+   "Medha L. Soowamber",
+   "Michael M. Ward",
+   "Milena Bond",
+   "Mrinalini Dey",
+   "Nina Østerås",
+   "Paul Studenic",
+   "Pedro Machado",
+   "Philip G. Conaghan",
+   "Philipp Bösch",
+   "Robert B M Landewé",
+   "Rohit Aggarwal",
+   "Sara Bindoli",
+   "Sara Faghihi-Kashani",
+   "Seza Özen",
+   "Sinem Nihal Esatoğlu",
+   "Sofía Ramiro",
+   "Stéphane Mitrovic",
+   "Suzanne M. M. Verstappen",
+   "Sytske Anne Bergstra",
+   "Tanja A Stamm",
+   "Teresa Otón",
+   "Theodora P. M. Vliet Vlieland",
+   "Tuva Moseng"
+  ],
+  "first_author": "Lea Bischof"
+ },
+ {
+  "key": "ref097",
+  "theme": "screening",
+  "id": "a6e0fe0bc3c6",
+  "title": "LitOrganizer: Automating the process of data extraction and organization for scientific literature reviews",
+  "year": 2025,
+  "journal": "SoftwareX",
+  "doi": "10.1016/j.softx.2025.102198",
+  "authors": [
+   "Alperen Şahin",
+   "Burak Can Kara",
+   "Taşkın Dirsehan"
+  ],
+  "first_author": "Alperen Şahin"
+ },
+ {
+  "key": "ref098",
+  "theme": "screening",
+  "id": "97e511df2e7c",
+  "title": "Scholar Augment: An End-to-End Multi-LLM Platform for Accelerating Systematic Literature Reviews and Semantic Corpus Analysis",
+  "year": 2026,
+  "journal": "International Conference on Development and Application Systems (DAS)",
+  "doi": "10.1109/das69882.2026.11553334",
+  "authors": [
+   "Mihai-Emanuel Spiță",
+   "Ovidiu-Andrei Schipor"
+  ],
+  "first_author": "Mihai-Emanuel Spiță"
+ },
+ {
+  "key": "ref099",
+  "theme": "screening",
+  "id": "3f7e552437b7",
+  "title": "meta-pipe: An LLM-agent pipeline for end-to-end automated systematic review and meta-analysis",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Hsieh-Ting Lin",
+   "Jiunn-Tyng Yeh"
+  ],
+  "first_author": "Hsieh-Ting Lin"
+ },
+ {
+  "key": "ref100",
+  "theme": "screening",
+  "id": "b596fb481938",
+  "title": "A reproducible optimisation protocol for calibrating prompt-based large language model workflows in evidence synthesis.",
+  "year": 2026,
+  "journal": "MethodsX",
+  "doi": "10.1016/j.mex.2026.104041",
+  "authors": [
+   "Susnjak T"
+  ],
+  "first_author": "Susnjak T"
+ },
+ {
+  "key": "ref101",
+  "theme": "screening",
+  "id": "85142bccf03e",
+  "title": "LUMEN: Cost-Transparent Multi-Agent Pipeline for Automated Systematic Review and Meta-Analysis",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Yen-Hsun Huang",
+   "Yu-Shiou Lin"
+  ],
+  "first_author": "Yen-Hsun Huang"
+ },
+ {
+  "key": "ref102",
+  "theme": "screening",
+  "id": "e9576dcffcec",
+  "title": "Diagnosing Structural Failures in LLM-Based Evidence Extraction for Meta-Analysis",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Zhiyin Tan",
+   "Jennifer D'Souza"
+  ],
+  "first_author": "Zhiyin Tan"
+ },
+ {
+  "key": "ref103",
+  "theme": "screening",
+  "id": "cc71b2348fc8",
+  "title": "OmniExtract: an automatic data extraction tool based on large language model and prompt engineering.",
+  "year": 2026,
+  "journal": "",
+  "doi": "10.1093/bib/bbag502",
+  "authors": [
+   "Wang Y",
+   "Tang B",
+   "Wu S",
+   "Bei S",
+   "Gao X",
+   "Wu Y",
+   "Liu S",
+   "Hu H",
+   "Meng Y",
+   "Kong D",
+   "Zhao W"
+  ],
+  "first_author": "Wang Y"
+ },
+ {
+  "key": "ref104",
+  "theme": "screening",
+  "id": "2d21a022ce9b",
+  "title": "Large Language Models in Systematic Review Screening: Opportunities, Challenges, and Methodological Considerations",
+  "year": 2025,
+  "journal": "Information",
+  "doi": "10.3390/info16050378",
+  "authors": [
+   "Carlo Galli",
+   "Anna Viktorovna Gavrilova",
+   "Elena Calciolari"
+  ],
+  "first_author": "Carlo Galli"
+ },
+ {
+  "key": "ref105",
+  "theme": "screening",
+  "id": "8e67e74a2659",
+  "title": "Evaluation of a large language model (ChatGPT) versus human researchers in assessing risk-of-bias and community engagement levels: a systematic review use-case analysis.",
+  "year": 2025,
+  "journal": "European journal of public health",
+  "doi": "10.1093/eurpub/ckaf072",
+  "authors": [
+   "Di Pumpo M",
+   "Riccardi MT",
+   "De Vita V",
+   "Damiani G"
+  ],
+  "first_author": "Di Pumpo M"
+ },
+ {
+  "key": "ref106",
+  "theme": "rag",
+  "id": "cee5a2d8f739",
+  "title": "Synthesizing scientific literature with retrieval-augmented language models",
+  "year": 2026,
+  "journal": "Nature",
+  "doi": "10.1038/s41586-025-10072-4",
+  "authors": [
+   "Akari Asai",
+   "Jacqueline He",
+   "Rulin Shao",
+   "Weijia Shi",
+   "Amanpreet Singh",
+   "Joseph Chee Chang",
+   "Kyle Lo",
+   "Luca Soldaini",
+   "Sergey Feldman",
+   "Mike D'Arcy",
+   "David Wadden",
+   "Matt Latzke",
+   "Jenna Sparks",
+   "Jena D. Hwang",
+   "Varsha Kishore",
+   "Minyang Tian",
+   "Pan Ji",
+   "Shengyan Liu",
+   "Hao Tong",
+   "Bohao Wu",
+   "Yanyu Xiong",
+   "Luke S. Zettlemoyer",
+   "Graham Neubig",
+   "Daniel S. Weld",
+   "Doug Downey",
+   "Wen-tau Yih",
+   "Pang Wei Koh",
+   "Hannaneh Hajishirzi"
+  ],
+  "first_author": "Akari Asai"
+ },
+ {
+  "key": "ref107",
+  "theme": "rag",
+  "id": "1cee82a287d3",
+  "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+  "year": 2023,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2312.07559",
+  "authors": [
+   "Jakub Lála",
+   "Odhran O'Donoghue",
+   "Aleksandar Shtedritski",
+   "Sam Cox",
+   "Samuel G. Rodriques",
+   "Andrew D. White"
+  ],
+  "first_author": "Jakub Lála"
+ },
+ {
+  "key": "ref108",
+  "theme": "rag",
+  "id": "f11c1e06a85e",
+  "title": "OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Akari Asai",
+   "Jacqueline He",
+   "Rulin Shao",
+   "Weijia Shi",
+   "Amanpreet Singh",
+   "Joseph Chee Chang",
+   "Kyle Lo",
+   "Luca Soldaini",
+   "Sergey Feldman",
+   "Mike D'arcy",
+   "David Wadden",
+   "Matt Latzke",
+   "Minyang Tian",
+   "Pan Ji",
+   "Shengyan Liu",
+   "Hao Tong",
+   "Bohao Wu",
+   "Yanyu Xiong",
+   "Luke Zettlemoyer",
+   "Graham Neubig",
+   "Dan Weld",
+   "Doug Downey",
+   "Wen-tau Yih",
+   "Pang Wei Koh",
+   "Hannaneh Hajishirzi"
+  ],
+  "first_author": "Akari Asai"
+ },
+ {
+  "key": "ref109",
+  "theme": "rag",
+  "id": "59259f0cee69",
+  "title": "Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models",
+  "year": 2024,
+  "journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+  "doi": "10.18653/v1/2024.naacl-long.347",
+  "authors": [
+   "Yijia Shao",
+   "Yucheng Jiang",
+   "Theodore A. Kanell",
+   "Peter Xu",
+   "Omar Khattab",
+   "Monica S. Lam"
+  ],
+  "first_author": "Yijia Shao"
+ },
+ {
+  "key": "ref110",
+  "theme": "rag",
+  "id": "693fe7c9b1a3",
+  "title": "LitSearch: A Retrieval Benchmark for Scientific Literature Search",
+  "year": 2024,
+  "journal": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "10.18653/v1/2024.emnlp-main.840",
+  "authors": [
+   "Anirudh Ajith",
+   "Mengzhou Xia",
+   "Alexis Chevalier",
+   "Tanya Goyal",
+   "Danqi Chen",
+   "Tianyu Gao"
+  ],
+  "first_author": "Anirudh Ajith"
+ },
+ {
+  "key": "ref111",
+  "theme": "rag",
+  "id": "50c3357f68d7",
+  "title": "SciRAG: Adaptive, Citation-Aware, and Outline-Guided Retrieval and Synthesis for Scientific Literature",
+  "year": 2026,
+  "journal": "Conference of the European Chapter of the Association for Computational Linguistics",
+  "doi": "10.18653/v1/2026.eacl-long.303",
+  "authors": [
+   "Association for Computational Linguistics 2026",
+   "Arman Cohan",
+   "Hang Ding",
+   "Tiansheng Hu",
+   "Manasi S. Patwardhan",
+   "Yilun Zhao"
+  ],
+  "first_author": "Association for Computational Linguistics 2026"
+ },
+ {
+  "key": "ref112",
+  "theme": "rag",
+  "id": "df24488416b2",
+  "title": "Ai2 Scholar QA: Organized Literature Synthesis with Attribution",
+  "year": 2025,
+  "journal": "arXiv.org",
+  "doi": "10.48550/arxiv.2504.10861",
+  "authors": [
+   "Amanpreet Singh",
+   "Joseph Chee Chang",
+   "Chloe Anastasiades",
+   "Dany Haddad",
+   "Aakanksha Naik",
+   "Amber Tanaka",
+   "Angele Zamarron",
+   "Cecile Nguyen",
+   "Jena D. Hwang",
+   "Jason Dunkleberger",
+   "Matt Latzke",
+   "Smita Rao",
+   "Jaron Lochner",
+   "Rob Evans",
+   "Rodney Kinney",
+   "Daniel S. Weld",
+   "Doug Downey",
+   "Sergey Feldman"
+  ],
+  "first_author": "Amanpreet Singh"
+ },
+ {
+  "key": "ref113",
+  "theme": "rag",
+  "id": "2bddf87c2a8c",
+  "title": "Qlarify: Recursively Expandable Abstracts for Dynamic Information Retrieval over Scientific Papers",
+  "year": 2023,
+  "journal": "ACM Symposium on User Interface Software and Technology",
+  "doi": "10.1145/3654777.3676397",
+  "authors": [
+   "Raymond Fok",
+   "Joseph Chee Chang",
+   "Tal August",
+   "Amy X. Zhang",
+   "Daniel S. Weld"
+  ],
+  "first_author": "Raymond Fok"
+ },
+ {
+  "key": "ref114",
+  "theme": "rag",
+  "id": "e719d2bf1791",
+  "title": "Beyond Epistemic Collapse: Disagreement-Aware Scientific Retrieval-Augmented Generation",
+  "year": 2026,
+  "journal": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "10.18653/2026.emnlp-main.2421",
+  "authors": [
+   "Animesh Mishra",
+   "Krishang Sharma",
+   "Sonia Khetarpaul"
+  ],
+  "first_author": "Animesh Mishra"
+ },
+ {
+  "key": "ref115",
+  "theme": "rag",
+  "id": "3ff4d5eea212",
+  "title": "Evidence-Aware Retrieval-Augmented Generation for Reliable Scientific Literature Question Answering",
+  "year": 2026,
+  "journal": "Iconic research and engineering journals",
+  "doi": "10.64388/ire1725682",
+  "authors": [
+   "Neha Pramod Konde",
+   "A. Pawar",
+   "Sarjerao Ghatge",
+   "Avani Deshpande"
+  ],
+  "first_author": "Neha Pramod Konde"
+ },
+ {
+  "key": "ref116",
+  "theme": "rag",
+  "id": "a11401b24def",
+  "title": "HALT-RAG: Hallucination-Tolerant Retrieval-Augmented QA for Scientific Literature",
+  "year": 2026,
+  "journal": "International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII)",
+  "doi": "10.1109/peccii70991.2026.11661908",
+  "authors": [
+   "Pronob Saha",
+   "Souhardyo Bhattacharjee",
+   "Anamika Rani Nath"
+  ],
+  "first_author": "Pronob Saha"
+ },
+ {
+  "key": "ref117",
+  "theme": "rag",
+  "id": "5b2495b1aaf0",
+  "title": "Retrieval-Augmented Generation for Trustworthy Science Communication: A Review of Methods, Applications, and Evaluation Frameworks",
+  "year": 2026,
+  "journal": "Journal of Artificial Intelligence and Science Communication",
+  "doi": "10.54963/jaisc.v2i3.118119",
+  "authors": [
+   "Sheng-Xuan Zhi",
+   "Ming-Kai Yang",
+   "Jia-Chen Li",
+   "Jing Ma"
+  ],
+  "first_author": "Sheng-Xuan Zhi"
+ },
+ {
+  "key": "ref118",
+  "theme": "rag",
+  "id": "4e10c1138e0a",
+  "title": "Open-Source Agentic Hybrid RAG Framework for Scientific Literature Review",
+  "year": 2025,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Aditya Nagori",
+   "Ricardo Accorsi Casonatto",
+   "Ayush Gautam",
+   "Abhinav Manikantha Sai Cheruvu",
+   "Rishikesan Kamaleswaran"
+  ],
+  "first_author": "Aditya Nagori"
+ },
+ {
+  "key": "ref119",
+  "theme": "rag",
+  "id": "2a89e4148ad3",
+  "title": "LLMs4Synthesis: Leveraging Large Language Models for Scientific Synthesis",
+  "year": 2024,
+  "journal": "ACM/IEEE Joint Conference on Digital Libraries",
+  "doi": "10.1145/3677389.3702565",
+  "authors": [
+   "Hamed Babaei Giglou",
+   "Jennifer D'Souza",
+   "Sören Auer"
+  ],
+  "first_author": "Hamed Babaei Giglou"
+ },
+ {
+  "key": "ref120",
+  "theme": "rag",
+  "id": "2b4482a5d364",
+  "title": "Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy",
+  "year": 2023,
+  "journal": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+  "doi": "10.18653/v1/2023.findings-emnlp.620",
+  "authors": [
+   "Zhihong Shao",
+   "Yeyun Gong",
+   "Yelong Shen",
+   "Minlie Huang",
+   "Nan Duan",
+   "Weizhu Chen"
+  ],
+  "first_author": "Zhihong Shao"
+ },
+ {
+  "key": "ref121",
+  "theme": "rag",
+  "id": "579104d788d7",
+  "title": "Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity",
+  "year": 2024,
+  "journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+  "doi": "10.18653/v1/2024.naacl-long.389",
+  "authors": [
+   "Soyeong Jeong",
+   "Jinheon Baek",
+   "Sukmin Cho",
+   "Sung Ju Hwang",
+   "Jong Park"
+  ],
+  "first_author": "Soyeong Jeong"
+ },
+ {
+  "key": "ref122",
+  "theme": "rag",
+  "id": "6f9e4e0979d0",
+  "title": "Auto-RAG: Autonomous Retrieval-Augmented Generation for Large Language Models",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2411.19443",
+  "authors": [
+   "Yu Tian",
+   "Shaolei Zhang",
+   "Yang Feng"
+  ],
+  "first_author": "Yu Tian"
+ },
+ {
+  "key": "ref123",
+  "theme": "rag",
+  "id": "5f8e5ee9031b",
+  "title": "Retrieve, Summarize, Plan: Advancing Multi-hop Question Answering with an Iterative Approach",
+  "year": 2025,
+  "journal": "International World Wide Web Conference (WWW)",
+  "doi": "10.1145/3701716.3716889",
+  "authors": [
+   "Zhouyu Jiang",
+   "Mengshu Sun",
+   "Lei Liang",
+   "Zhiqiang Zhang"
+  ],
+  "first_author": "Zhouyu Jiang"
+ },
+ {
+  "key": "ref124",
+  "theme": "rag",
+  "id": "dc1782265ba8",
+  "title": "STRIDE: Strategic Iterative Decision-Making for Retrieval-Augmented Multi-Hop Question Answering",
+  "year": 2026,
+  "journal": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+  "doi": "10.1145/3805712.3809703",
+  "authors": [
+   "Wei Chen",
+   "Lili Zhao",
+   "Zhi Zheng",
+   "HuiJun Hou",
+   "Tong Xu"
+  ],
+  "first_author": "Wei Chen"
+ },
+ {
+  "key": "ref125",
+  "theme": "rag",
+  "id": "6f7e77f365b2",
+  "title": "PAR2-RAG: Planned Active Retrieval and Reasoning for Multi-Hop Question Answering",
+  "year": 2026,
+  "journal": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "doi": "10.18653/v1/2026.acl-industry.118",
+  "authors": [
+   "Association for Computational Linguistics 2026",
+   "Mengqing Guo",
+   "X Q Li",
+   "Chenyang Li",
+   "Sujith Ravi",
+   "Dan Roth",
+   "Tao Sheng",
+   "Rongguang Wang",
+   "Yuying Wang"
+  ],
+  "first_author": "Association for Computational Linguistics 2026"
+ },
+ {
+  "key": "ref126",
+  "theme": "rag",
+  "id": "736ec23c57a7",
+  "title": "S-Path-RAG: Semantic-Aware Shortest-Path Retrieval Augmented Generation for Multi-Hop Knowledge Graph Question Answering",
+  "year": 2026,
+  "journal": "International World Wide Web Conference (WWW)",
+  "doi": "10.1145/3774904.3792459",
+  "authors": [
+   "Rong Fu",
+   "Yemin Wang",
+   "Tianxiang Xu",
+   "Yongtai Liu",
+   "Weizhi Tang",
+   "Wangyu Wu",
+   "Xiaowen Ma",
+   "Simon James Fong"
+  ],
+  "first_author": "Rong Fu"
+ },
+ {
+  "key": "ref127",
+  "theme": "rag",
+  "id": "ae7bd77a0b1a",
+  "title": "Retrieve-Plan-Generation: An Iterative Planning and Answering Framework for Knowledge-Intensive LLM Generation",
+  "year": 2024,
+  "journal": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "10.18653/v1/2024.emnlp-main.270",
+  "authors": [
+   "Yuanjie Lyu",
+   "Zihan Niu",
+   "Zheyong Xie",
+   "Chao Zhang",
+   "Tong Xu",
+   "Yang Wang",
+   "Enhong Chen"
+  ],
+  "first_author": "Yuanjie Lyu"
+ },
+ {
+  "key": "ref128",
+  "theme": "rag",
+  "id": "26a9bfeb124c",
+  "title": "A Survey of Automatic Query Expansion in Information Retrieval",
+  "year": 2012,
+  "journal": "ACM Computing Surveys",
+  "doi": "10.1145/2071389.2071390",
+  "authors": [
+   "Claudio Carpineto",
+   "Giovanni Romano"
+  ],
+  "first_author": "Claudio Carpineto"
+ },
+ {
+  "key": "ref129",
+  "theme": "rag",
+  "id": "7aeb8d7da92e",
+  "title": "FanOutQA: A Multi-Hop, Multi-Document Question Answering Benchmark for Large Language Models",
+  "year": 2024,
+  "journal": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "doi": "10.18653/v1/2024.acl-short.2",
+  "authors": [
+   "Andrew Zhu",
+   "Alyssa Hwang",
+   "Liam D. Dugan",
+   "Chris Callison-Burch"
+  ],
+  "first_author": "Andrew Zhu"
+ },
+ {
+  "key": "ref130",
+  "theme": "rag",
+  "id": "71b17c5eaa5c",
+  "title": "Answering Any-hop Open-domain Questions with Iterative Document Reranking",
+  "year": 2021,
+  "journal": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+  "doi": "10.1145/3404835.3462853",
+  "authors": [
+   "Yuyu Zhang",
+   "Ping Nie",
+   "Arun Ramamurthy",
+   "Le Song"
+  ],
+  "first_author": "Yuyu Zhang"
+ },
+ {
+  "key": "ref131",
+  "theme": "agents",
+  "id": "65e79b18cedf",
+  "title": "MLR-Copilot: Autonomous Machine Learning Research based on Large Language Models Agents",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2408.14033",
+  "authors": [
+   "Ruochen Li",
+   "Teerth Patel",
+   "Qingyun Wang",
+   "Xinya Du"
+  ],
+  "first_author": "Ruochen Li"
+ },
+ {
+  "key": "ref132",
+  "theme": "agents",
+  "id": "63a5b811dc14",
+  "title": "Empowering AI data scientists using a multi-agent LLM framework with self-evolving capabilities for autonomous, tool-aware biomedical data analyses.",
+  "year": 2026,
+  "journal": "Nature biomedical engineering",
+  "doi": "10.1038/s41551-026-01634-6",
+  "authors": [
+   "Bu D",
+   "Sun J",
+   "Li K",
+   "He Z",
+   "Huang W",
+   "Hu J",
+   "Zhang S",
+   "Lei S",
+   "Huo P",
+   "Wang Z",
+   "Wang S",
+   "Wang T",
+   "Gao K",
+   "Wu Y",
+   "Zhao L",
+   "Wang K",
+   "Li G",
+   "Song H",
+   "Jin Y",
+   "Zhang K",
+   "Chen R",
+   "Zhao Y"
+  ],
+  "first_author": "Bu D"
+ },
+ {
+  "key": "ref133",
+  "theme": "agents",
+  "id": "7cefed1f7b7f",
+  "title": "From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery",
+  "year": 2025,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Tianshi Zheng",
+   "Zheye Deng",
+   "Hong Ting Tsang",
+   "Weiqi Wang",
+   "Jiaxin Bai",
+   "Zihao Wang",
+   "Yangqiu Song"
+  ],
+  "first_author": "Tianshi Zheng"
+ },
+ {
+  "key": "ref134",
+  "theme": "agents",
+  "id": "48d445a41d68",
+  "title": "AutoResearch AI: Towards AI-Powered Research Automation for Scientific Discovery",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Guiyao Tie",
+   "Jiawen Shi",
+   "Dingjie Song",
+   "Yixiao Huang",
+   "Ziji Sheng",
+   "Xueyang Zhou",
+   "Daizong Liu",
+   "Pan Zhou",
+   "Yongchao Chen",
+   "Ran Xu",
+   "Lifang He",
+   "Qingsong Wen",
+   "Manling Li",
+   "Cong Lu",
+   "Shuai Li",
+   "Pengtao Xie",
+   "Yixuan Yuan",
+   "Rui Meng",
+   "Lei Xing",
+   "Lichao Sun",
+   "Caiming Xiong",
+   "Philip S. Yu",
+   "Jianfeng Gao"
+  ],
+  "first_author": "Guiyao Tie"
+ },
+ {
+  "key": "ref135",
+  "theme": "agents",
+  "id": "ec1b90d08cfd",
+  "title": "Autonomous LLM-Driven Research - from Data to Human-Verifiable Research Papers.",
+  "year": 2025,
+  "journal": "NEJM AI",
+  "doi": "10.1056/aioa2400555",
+  "authors": [
+   "Ifargan T",
+   "Hafner L",
+   "Kern M",
+   "Alcalay O",
+   "Kishony R"
+  ],
+  "first_author": "Ifargan T"
+ },
+ {
+  "key": "ref136",
+  "theme": "agents",
+  "id": "968e8c428353",
+  "title": "The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems",
+  "year": 2025,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Ziming Luo",
+   "Atoosa Kasirzadeh",
+   "Nihar B. Shah"
+  ],
+  "first_author": "Ziming Luo"
+ },
+ {
+  "key": "ref137",
+  "theme": "agents",
+  "id": "b87d7d338fc4",
+  "title": "Emergent autonomous scientific research capabilities of large language models",
+  "year": 2023,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Daniil A. Boiko",
+   "Robert MacKnight",
+   "Gabe Gomes"
+  ],
+  "first_author": "Daniil A. Boiko"
+ },
+ {
+  "key": "ref138",
+  "theme": "agents",
+  "id": "b3bac6a0e082",
+  "title": "KnowledgeHub: An end-to-end Tool for Assisted Scientific Discovery",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.24963/ijcai.2024/1039",
+  "authors": [
+   "Shinnosuke Tanaka",
+   "James Barry",
+   "Vishnudev Kuruvanthodi",
+   "Movina Moses",
+   "Maxwell J. Giammona",
+   "Nathan Herr",
+   "Mohab Elkaref",
+   "Geeth De Mel"
+  ],
+  "first_author": "Shinnosuke Tanaka"
+ },
+ {
+  "key": "ref139",
+  "theme": "agents",
+  "id": "b3eecc112686",
+  "title": "Human researchers are superior to large language models in writing a medical systematic review in a comparative multitask assessment.",
+  "year": 2025,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-025-28993-5",
+  "authors": [
+   "Sollini M",
+   "Pini C",
+   "Lazar A",
+   "Gelardi F",
+   "Ninatti G",
+   "Bauckneht M",
+   "Chiti A",
+   "Kirienko M"
+  ],
+  "first_author": "Sollini M"
+ },
+ {
+  "key": "ref140",
+  "theme": "agents",
+  "id": "4dd2ece2dcd0",
+  "title": "LitLLMs, LLMs for Literature Review: Are we there yet?",
+  "year": 2024,
+  "journal": "Trans. Mach. Learn. Res.",
+  "doi": null,
+  "authors": [
+   "Shubham Agarwal",
+   "Gaurav Sahu",
+   "Abhay Puri",
+   "I. Laradji",
+   "K. Dvijotham",
+   "Jason Stanley",
+   "L. Charlin",
+   "C. Pal"
+  ],
+  "first_author": "Shubham Agarwal"
+ },
+ {
+  "key": "ref141",
+  "theme": "agents",
+  "id": "8030a06082df",
+  "title": "OmniScientist: Toward a Co-evolving Ecosystem of Human and AI Scientists",
+  "year": 2025,
+  "journal": "arXiv.org",
+  "doi": "10.48550/arxiv.2511.16931",
+  "authors": [
+   "Chen-Yang Shao",
+   "De-Jia Huang",
+   "Yu Li",
+   "Ke-Yu Zhao",
+   "Weiquan Lin",
+   "Yi-Ning Zhang",
+   "Qing-Bin Zeng",
+   "Zhi-Yu Chen",
+   "Tianxing Li",
+   "Yi-Fei Huang",
+   "Tao Wu",
+   "Xinyang Liu",
+   "Ruo-Tong Zhao",
+   "Mengsheng Zhao",
+   "Jiao-Yang Li",
+   "Xuhua Zhang",
+   "Yue Wang",
+   "Yuan-Yi Zhen",
+   "Feng-Li Xu",
+   "Yong Li",
+   "Tie-Yan Liu"
+  ],
+  "first_author": "Chen-Yang Shao"
+ },
+ {
+  "key": "ref142",
+  "theme": "agents",
+  "id": "023cfcf9b63f",
+  "title": "MLReplicate: Benchmarking Autonomous Research Systems for Machine Learning Reproducibility",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2605.16616",
+  "authors": [
+   "Sasi Kiran Gaddipati",
+   "Diyana Muhammed",
+   "Farhana Keya",
+   "Gollam Rabby",
+   "Sören Auer"
+  ],
+  "first_author": "Sasi Kiran Gaddipati"
+ },
+ {
+  "key": "ref143",
+  "theme": "agents",
+  "id": "a4029d2bd83b",
+  "title": "Artificial intelligence for scholarly writing purposes: opportunities, limitations, and perspectives.",
+  "year": 2026,
+  "journal": "Rheumatology international",
+  "doi": "10.1007/s00296-026-06380-1",
+  "authors": [
+   "Zimba O",
+   "Qumar AB",
+   "Mukhamediyarov M",
+   "Khojakulova U",
+   "Kocyigit BF"
+  ],
+  "first_author": "Zimba O"
+ },
+ {
+  "key": "ref144",
+  "theme": "agents",
+  "id": "5248e0d8dcd9",
+  "title": "Impact of Large Language Models on Research Writing and Publication Practices",
+  "year": 2026,
+  "journal": "International Journal of Sciences and Innovation Engineering",
+  "doi": "10.70849/ijsci03022699663",
+  "authors": [
+   "Devinder Kaur",
+   "Devinder Kaur"
+  ],
+  "first_author": "Devinder Kaur"
+ },
+ {
+  "key": "ref145",
+  "theme": "agents",
+  "id": "d1f097c3a0c4",
+  "title": "Artificial intelligence-assisted academic writing: recommendations for ethical use.",
+  "year": 2025,
+  "journal": "Advances in simulation (London, England)",
+  "doi": "10.1186/s41077-025-00350-6",
+  "authors": [
+   "Cheng A",
+   "Calhoun A",
+   "Reedy G"
+  ],
+  "first_author": "Cheng A"
+ },
+ {
+  "key": "ref146",
+  "theme": "agents",
+  "id": "c085648b3047",
+  "title": "Guiding principles and proposed classification system for the responsible adoption of artificial intelligence in scientific writing in medicine.",
+  "year": 2023,
+  "journal": "Frontiers in artificial intelligence",
+  "doi": "10.3389/frai.2023.1283353",
+  "authors": [
+   "Hryciw BN",
+   "Seely AJE",
+   "Kyeremanteng K"
+  ],
+  "first_author": "Hryciw BN"
+ },
+ {
+  "key": "ref147",
+  "theme": "agents",
+  "id": "f3e517b26196",
+  "title": "Comprehensive Consideration of Ethics in AI-assisted Scientific Writing and Peer Review.",
+  "year": 2026,
+  "journal": "Journal of Korean medical science",
+  "doi": "10.3346/jkms.2026.41.e281",
+  "authors": [
+   "Yoo JH"
+  ],
+  "first_author": "Yoo JH"
+ },
+ {
+  "key": "ref148",
+  "theme": "agents",
+  "id": "83b70abdeb66",
+  "title": "Automated literature research and review-generation method based on large language models",
+  "year": 2025,
+  "journal": "National Science Review",
+  "doi": "10.1093/nsr/nwaf169",
+  "authors": [
+   "Shican Wu",
+   "Xiao Ma",
+   "Dehui Luo",
+   "Lulu Li",
+   "Xiangcheng Shi",
+   "Xin Chang",
+   "Xiaoyun Lin",
+   "Ran Luo",
+   "Chunlei Pei",
+   "Changying Du",
+   "Zhi-Jian Zhao",
+   "Jinlong Gong"
+  ],
+  "first_author": "Shican Wu"
+ },
+ {
+  "key": "ref149",
+  "theme": "agents",
+  "id": "378e4bff2ac2",
+  "title": "Valsci: an open-source, self-hostable literature review utility for automated large-batch scientific claim verification using large language models.",
+  "year": 2025,
+  "journal": "BMC bioinformatics",
+  "doi": "10.1186/s12859-025-06159-4",
+  "authors": [
+   "Edelman B",
+   "Skolnick J"
+  ],
+  "first_author": "Edelman B"
+ },
+ {
+  "key": "ref150",
+  "theme": "agents",
+  "id": "ac1d46b6b074",
+  "title": "The Use of Generative AI for Scientific Literature Searches for Systematic Reviews: ChatGPT and Microsoft Bing AI Performance Evaluation.",
+  "year": 2024,
+  "journal": "JMIR medical informatics",
+  "doi": "10.2196/51187",
+  "authors": [
+   "Gwon YN",
+   "Kim JH",
+   "Chung HS",
+   "Jung EJ",
+   "Chun J",
+   "Lee S",
+   "Shim SR"
+  ],
+  "first_author": "Gwon YN"
+ },
+ {
+  "key": "ref151",
+  "theme": "agents",
+  "id": "6481eb0a9bc7",
+  "title": "Are Large Language Models Reliable AI Scientists? Assessing Reverse-Engineering of Black-Box Systems",
+  "year": 2025,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Jiayi Geng",
+   "Howard Chen",
+   "Dilip Arumugam",
+   "Thomas L. Griffiths"
+  ],
+  "first_author": "Jiayi Geng"
+ },
+ {
+  "key": "ref152",
+  "theme": "agents",
+  "id": "113194d3ee87",
+  "title": "What Drives LLM-Generated Hypotheses? Attribution-Informed Context Engineering for Scientific Discovery",
+  "year": 2026,
+  "journal": "Lecture Notes in Computer Science",
+  "doi": "10.1007/978-3-032-41086-3_9",
+  "authors": [
+   "Adnan Mahmud",
+   "Abbi Abdel-Rehim",
+   "Gabriel K. Reder",
+   "Amy L. Wilson",
+   "Ross D. King"
+  ],
+  "first_author": "Adnan Mahmud"
+ },
+ {
+  "key": "ref153",
+  "theme": "agents",
+  "id": "db6df82261cb",
+  "title": "Benchmark Illusion: Disagreement among LLMs and Its Scientific Consequences",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2602.11898",
+  "authors": [
+   "Eddie Yang",
+   "Dashun Wang"
+  ],
+  "first_author": "Eddie Yang"
+ },
+ {
+  "key": "ref154",
+  "theme": "agents",
+  "id": "6a6a8f91402c",
+  "title": "Orchestrating LLM Agents for Scientific Research: A Pilot Study of Multiple Choice Question (MCQ) Generation and Evaluation",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2602.18891",
+  "authors": [
+   "Yuan An"
+  ],
+  "first_author": "Yuan An"
+ },
+ {
+  "key": "ref155",
+  "theme": "agents",
+  "id": "9459cfec6ddf",
+  "title": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Ming Yu",
+   "Zhicheng Zhang",
+   "Mingfu Liang",
+   "Xinyu Gu",
+   "Wenjie Lou",
+   "Yuqiang Li",
+   "Nanqing Dong",
+   "Chi Zhang",
+   "Xiaosong Wang",
+   "Shixiang Tang",
+   "Mengdi Liu",
+   "Zhangyang Gao"
+  ],
+  "first_author": "Ming Yu"
+ },
+ {
+  "key": "ref156",
+  "theme": "agents",
+  "id": "05847c292651",
+  "title": "A survey on large language model based autonomous agents",
+  "year": 2024,
+  "journal": "Frontiers of Computer Science",
+  "doi": "10.1007/s11704-024-40231-1",
+  "authors": [
+   "Lei Wang",
+   "Chen Ma",
+   "Xueyang Feng",
+   "Zeyu Zhang",
+   "Hao Yang",
+   "Jingsen Zhang",
+   "Zhiyuan Chen",
+   "Jiakai Tang",
+   "Xu Chen",
+   "Yankai Lin",
+   "Wayne Xin Zhao",
+   "Zhewei Wei",
+   "Ji-Rong Wen"
+  ],
+  "first_author": "Lei Wang"
+ },
+ {
+  "key": "ref157",
+  "theme": "agents",
+  "id": "63a389e4b75c",
+  "title": "From language to action: a review of large language models as autonomous agents and tool users",
+  "year": 2026,
+  "journal": "Artificial Intelligence Review",
+  "doi": "10.1007/s10462-025-11471-9",
+  "authors": [
+   "Sadia Sultana Chowa",
+   "Riasad Alvi",
+   "Subhey Sadi Rahman",
+   "Md. Abdur Rahman",
+   "Mohaimenul Azam Khan Raiaan",
+   "Md Rafiqul Islam",
+   "Mukhtar Hussain",
+   "Sami Azam"
+  ],
+  "first_author": "Sadia Sultana Chowa"
+ },
+ {
+  "key": "ref158",
+  "theme": "agents",
+  "id": "28d1ab318282",
+  "title": "Practical Considerations and Ethical Implications of Using Artificial Intelligence in Writing Scientific Manuscripts",
+  "year": 2025,
+  "journal": "ACG Case Reports Journal",
+  "doi": "10.14309/crj.0000000000001629",
+  "authors": [
+   "Muhammad Nadeem Yousaf"
+  ],
+  "first_author": "Muhammad Nadeem Yousaf"
+ },
+ {
+  "key": "ref159",
+  "theme": "agents",
+  "id": "1ef58a0948c4",
+  "title": "Responsible Use of Large Language Models in Manuscript Preparation",
+  "year": 2026,
+  "journal": "Current Protocols",
+  "doi": "10.1002/cpz1.70300",
+  "authors": [
+   "Antonija Mijatović",
+   "Marija Franka Žuljević",
+   "Luka Ursić",
+   "Ana Marušić"
+  ],
+  "first_author": "Antonija Mijatović"
+ },
+ {
+  "key": "ref160",
+  "theme": "pdf",
+  "id": "79e7fafb0ca2",
+  "title": "Nougat: Neural Optical Understanding for Academic Documents",
+  "year": 2024,
+  "journal": "International Conference on Learning Representations",
+  "doi": "10.48550/arxiv.2308.13418",
+  "authors": [
+   "Lukas Blecher",
+   "Guillem Cucurull",
+   "Thomas Scialom",
+   "Robert Stojnic"
+  ],
+  "first_author": "Lukas Blecher"
+ },
+ {
+  "key": "ref161",
+  "theme": "pdf",
+  "id": "48e43a1f1120",
+  "title": "MinerU: An Open-Source Solution for Precise Document Content Extraction",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2409.18839",
+  "authors": [
+   "Bin Wang",
+   "Chao Xu",
+   "Xiaomeng Zhao",
+   "Linke Ouyang",
+   "Fan Wu",
+   "Zhiyuan Zhao",
+   "Rui Xu",
+   "Kaiwen Liu",
+   "Yuan Qu",
+   "Fukai Shang",
+   "Bo Zhang",
+   "Liqun Wei",
+   "Zhihao Sui",
+   "Li, Wei",
+   "Botian Shi",
+   "Yu Qiao",
+   "Dahua Lin",
+   "Conghui He"
+  ],
+  "first_author": "Bin Wang"
+ },
+ {
+  "key": "ref162",
+  "theme": "pdf",
+  "id": "9217e676e882",
+  "title": "Docling Technical Report",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2408.09869",
+  "authors": [
+   "Christoph Auer",
+   "Maksym Lysak",
+   "Ahmed Samy Nassar",
+   "Michele Dolfi",
+   "Nikolaos Livathinos",
+   "Panos Vagenas",
+   "Cèsar Berrospi",
+   "Matteo Omenetti",
+   "Fabian Lindlbauer",
+   "Kasper Dinkla",
+   "Lokesh Mishra",
+   "Yusik Kim",
+   "Shubham Gupta",
+   "R. Teixeira De Lima",
+   "Valéry Weber",
+   "Lucas Morin",
+   "Gerhard Ingmar Meijer",
+   "Viktor Kuropiatnyk",
+   "Peter W. J. Staar"
+  ],
+  "first_author": "Christoph Auer"
+ },
+ {
+  "key": "ref163",
+  "theme": "pdf",
+  "id": "2febbdd4a024",
+  "title": "GROBID - Information Extraction from Scientific Publications",
+  "year": 2015,
+  "journal": "HAL",
+  "doi": null,
+  "authors": [
+   "Laurent Romary",
+   "Patrice Lopez"
+  ],
+  "first_author": "Laurent Romary"
+ },
+ {
+  "key": "ref164",
+  "theme": "pdf",
+  "id": "aefaaf39a119",
+  "title": "SciDocBench: A Workflow-Centered Benchmark and Data Pipeline for Scientific Document Understanding",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2609.05141",
+  "authors": [
+   "Shenxi Wu",
+   "Yuhong Liu",
+   "Haosong Zhang",
+   "Tongjin Zou",
+   "Yanxun Zhang",
+   "Gaochang Chen",
+   "Dun Liang",
+   "Jiaqi Wang",
+   "Zhecan James Wang",
+   "Yuhang Zang",
+   "Dahua Lin"
+  ],
+  "first_author": "Shenxi Wu"
+ },
+ {
+  "key": "ref165",
+  "theme": "pdf",
+  "id": "4d1a31b341d8",
+  "title": "ICDAR 2021 Competition on Scientific Literature Parsing",
+  "year": 2021,
+  "journal": "Lecture Notes in Computer Science",
+  "doi": "10.1007/978-3-030-86337-1_40",
+  "authors": [
+   "Antonio Jimeno Yepes",
+   "Zhong Xu",
+   "Douglas Burdick"
+  ],
+  "first_author": "Antonio Jimeno Yepes"
+ },
+ {
+  "key": "ref166",
+  "theme": "pdf",
+  "id": "58ff1374759d",
+  "title": "From Surface to Semantics: Semantic Structure Parsing for Table-Centric Document Analysis",
+  "year": 2025,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Xuan Li",
+   "Jialiang Dong",
+   "Raymond Wong"
+  ],
+  "first_author": "Xuan Li"
+ },
+ {
+  "key": "ref167",
+  "theme": "pdf",
+  "id": "488bdf490878",
+  "title": "Unified Multimodal Machine-Learning Framework for Intelligent PDF Understanding and Knowledge Extraction",
+  "year": 2025,
+  "journal": "2025 5th International Conference on Evolutionary Computing and Mobile Sustainable Networks (ICECMSN)",
+  "doi": "10.1109/icecmsn68058.2025.11383057",
+  "authors": [
+   "Pericherla Manoj",
+   "Paila Nikhil",
+   "Vatapalli Gnanasekhar",
+   "Thota Sujay Babu",
+   "Kolati Stephen Soudh",
+   "Jonnapalli Tulasi Rajesh"
+  ],
+  "first_author": "Pericherla Manoj"
+ },
+ {
+  "key": "ref168",
+  "theme": "pdf",
+  "id": "ed31c593fdb9",
+  "title": "From chaos to clarity: schema-constrained AI for auditable biomedical evidence extraction from full-text PDFs.",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.1186/s12874-026-02847-8",
+  "authors": [
+   "Mortezaagha P",
+   "Shaw J",
+   "Sun B",
+   "Rahgozar A"
+  ],
+  "first_author": "Mortezaagha P"
+ },
+ {
+  "key": "ref169",
+  "theme": "pdf",
+  "id": "ad18f192ae32",
+  "title": "Evaluating olmOCR and Qwen Vision Language Models for Scientific Document Extraction and Parsing",
+  "year": 2026,
+  "journal": "IEEE Symposium on Industrial Electronics & Applications (ISIEA)",
+  "doi": "10.1109/isiea70139.2026.11772663",
+  "authors": [
+   "Valentino Liaw",
+   "Ervin Gubin Moung",
+   "Afif Muizzuddin Bin Zolkifle",
+   "Mohd Shahazureen Ikwan",
+   "Erickson James",
+   "Mohammad Iqbal Mahamad Amir"
+  ],
+  "first_author": "Valentino Liaw"
+ },
+ {
+  "key": "ref170",
+  "theme": "pdf",
+  "id": "c34428424fba",
+  "title": "Structure Extractor: Multilingual Extraction of Sections from Scientific Document",
+  "year": 2025,
+  "journal": "Conference of Open Innovations Association (FRUCT)",
+  "doi": "10.23919/fruct65909.2025.11008070",
+  "authors": [
+   "Ilia Kopanichuk",
+   "Artem Chashchin",
+   "Inga Ochneva",
+   "Andrey Grabovoy",
+   "Aleksandr Ogaltsov",
+   "Aleksandr Kildyakov",
+   "Yu. V. Chekhovich"
+  ],
+  "first_author": "Ilia Kopanichuk"
+ },
+ {
+  "key": "ref171",
+  "theme": "pdf",
+  "id": "c7e994b62ca2",
+  "title": "Graph Neural Networks and Representation Embedding for Table Extraction in PDF Documents",
+  "year": 2022,
+  "journal": "Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition",
+  "doi": "10.1109/icpr56361.2022.9956590",
+  "authors": [
+   "Andrea Gemelli",
+   "Emanuele Vivoli",
+   "Simone Marinai"
+  ],
+  "first_author": "Andrea Gemelli"
+ },
+ {
+  "key": "ref172",
+  "theme": "pdf",
+  "id": "c30e615bbd89",
+  "title": "TAO: System for Table Detection and Extraction from PDF Documents",
+  "year": 2016,
+  "journal": "",
+  "doi": null,
+  "authors": [
+   "Martha O. Perez-Arriaga",
+   "Trilce Estrada",
+   "Soraya Abad-Mota"
+  ],
+  "first_author": "Martha O. Perez-Arriaga"
+ },
+ {
+  "key": "ref173",
+  "theme": "pdf",
+  "id": "3982c3e0d69e",
+  "title": "Algorithmic extraction of data in tables in PDF documents",
+  "year": 2013,
+  "journal": "Tampere University Institutional Repository (Tampere University)",
+  "doi": null,
+  "authors": [
+   "Anssi Nurminen"
+  ],
+  "first_author": "Anssi Nurminen"
+ },
+ {
+  "key": "ref174",
+  "theme": "pdf",
+  "id": "18b4e2e8a49a",
+  "title": "Benchmarking Document Parsers on Mathematical Formula Extraction from PDFs",
+  "year": 2026,
+  "journal": "Lecture Notes in Computer Science",
+  "doi": "10.1007/978-3-032-31583-0_7",
+  "authors": [
+   "Pius Horn",
+   "Janis Keuper"
+  ],
+  "first_author": "Pius Horn"
+ },
+ {
+  "key": "ref175",
+  "theme": "pdf",
+  "id": "c10efd5f9d49",
+  "title": "Figure and caption extraction from biomedical documents",
+  "year": 2019,
+  "journal": "Bioinformatics",
+  "doi": "10.1093/bioinformatics/btz228",
+  "authors": [
+   "Pengyuan Li",
+   "Xiangying Jiang",
+   "Hagit Shatkay"
+  ],
+  "first_author": "Pengyuan Li"
+ },
+ {
+  "key": "ref176",
+  "theme": "pdf",
+  "id": "316a564d994a",
+  "title": "FLAG-PDFe: Features Oriented Metadata Extraction Framework for Scientific Publications",
+  "year": 2020,
+  "journal": "IEEE Access",
+  "doi": "10.1109/access.2020.2997907",
+  "authors": [
+   "Muhammad Waqas Ahmed",
+   "Muhammad Tanvir Afzal"
+  ],
+  "first_author": "Muhammad Waqas Ahmed"
+ },
+ {
+  "key": "ref177",
+  "theme": "pdf",
+  "id": "b4988171878b",
+  "title": "Benchmarking Table Extraction from Heterogeneous Scientific PDF Documents",
+  "year": 2026,
+  "journal": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+  "doi": "10.1145/3770855.3817462",
+  "authors": [
+   "Marijan Soric",
+   "Cécile Gracianne",
+   "Ioana Manolescu",
+   "Pierre P. Senellart"
+  ],
+  "first_author": "Marijan Soric"
+ },
+ {
+  "key": "ref178",
+  "theme": "pdf",
+  "id": "5f082486adc2",
+  "title": "Vision and natural language for metadata extraction from scientific PDF documents: a multimodal approach",
+  "year": 2022,
+  "journal": "ACM/IEEE Joint Conference on Digital Libraries",
+  "doi": "10.1145/3529372.3533295",
+  "authors": [
+   "Zeyd Boukhers",
+   "Azeddine Bouabdallah"
+  ],
+  "first_author": "Zeyd Boukhers"
+ },
+ {
+  "key": "ref179",
+  "theme": "pdf",
+  "id": "16ea5c8a38a9",
+  "title": "SCITEUQ: Toward Uncertainty-Aware Complex Scientific Table Data Extraction and Understanding",
+  "year": 2025,
+  "journal": "ODU Digital Commons (Old Dominion University)",
+  "doi": "10.25777/wc7x-s023",
+  "authors": [
+   "Kehinde Ajayi"
+  ],
+  "first_author": "Kehinde Ajayi"
+ },
+ {
+  "key": "ref180",
+  "theme": "pdf",
+  "id": "c89babb2187b",
+  "title": "When Parsing Success Is a Failure: Evidence Attribution and Targeted Ablations in Scholarly PDFs",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2612.01569",
+  "authors": [
+   "Dmitrijs Kravčenko",
+   "Elina Dermaka"
+  ],
+  "first_author": "Dmitrijs Kravčenko"
+ },
+ {
+  "key": "ref181",
+  "theme": "pdf",
+  "id": "f155397517f9",
+  "title": "A Comparative Study of PDF Parsing Tools Across Diverse Document Categories",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2410.09871",
+  "authors": [
+   "Narayan S. Adhikari",
+   "Shradha Agarwal"
+  ],
+  "first_author": "Narayan S. Adhikari"
+ },
+ {
+  "key": "ref182",
+  "theme": "pdf",
+  "id": "a6951849eac2",
+  "title": "Layout-aware text extraction from full-text PDF of scientific articles",
+  "year": 2012,
+  "journal": "Source Code for Biology and Medicine",
+  "doi": "10.1186/1751-0473-7-7",
+  "authors": [
+   "Cartic Ramakrishnan",
+   "Abhishek Patnia",
+   "Eduard H. Hovy",
+   "Gully A. P. C. Burns"
+  ],
+  "first_author": "Cartic Ramakrishnan"
+ },
+ {
+  "key": "ref183",
+  "theme": "pdf",
+  "id": "9de3280562c2",
+  "title": "Extraction,layout analysis and classification of diagrams in PDF documents",
+  "year": 2003,
+  "journal": "IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+  "doi": "10.1109/icdar.2003.1227811",
+  "authors": [
+   "Robert P. Futrelle",
+   "Mingyan Shao",
+   "C. Cieslik",
+   "A.E. Grimes"
+  ],
+  "first_author": "Robert P. Futrelle"
+ },
+ {
+  "key": "ref184",
+  "theme": "pdf",
+  "id": "6248ddcb8708",
+  "title": "Tables to LaTeX: structure and content extraction from scientific tables",
+  "year": 2022,
+  "journal": "International Journal on Document Analysis and Recognition (IJDAR)",
+  "doi": "10.1007/s10032-022-00420-9",
+  "authors": [
+   "Pratik Kayal",
+   "Mrinal Anand",
+   "Harsh Desai",
+   "Mayank Pratap Singh"
+  ],
+  "first_author": "Pratik Kayal"
+ },
+ {
+  "key": "ref185",
+  "theme": "pdf",
+  "id": "6947375ecd2c",
+  "title": "Extraction of References Using Layout and Formatting Information from Scientific Articles",
+  "year": 2013,
+  "journal": "D-Lib Magazine",
+  "doi": "10.1045/september2013-kern",
+  "authors": [
+   "Roman Kern",
+   "Stefan Klampfl"
+  ],
+  "first_author": "Roman Kern"
+ },
+ {
+  "key": "ref186",
+  "theme": "pdf",
+  "id": "85563ad37378",
+  "title": "PDFDataExtractor: A Tool for Reading Scientific Text and Interpreting Metadata from the Typeset Literature in the Portable Document Format",
+  "year": 2022,
+  "journal": "Journal of Chemical Information and Modeling",
+  "doi": "10.1021/acs.jcim.1c01198",
+  "authors": [
+   "Miao Zhu",
+   "Jacqueline M. Cole"
+  ],
+  "first_author": "Miao Zhu"
+ },
+ {
+  "key": "ref187",
+  "theme": "pdf",
+  "id": "6f0793a8edb7",
+  "title": "OCR++: A Robust Framework For Information Extraction from Scholarly Articles",
+  "year": 2016,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Mayank Singh",
+   "Barnopriyo Barua",
+   "Priyank Palod",
+   "Manvi Garg",
+   "Sidhartha Satapathy",
+   "Samuel Bushi",
+   "Kumar Ayush",
+   "Krishna Sai Rohith",
+   "Tulasi Gamidi",
+   "Pawan Goyal",
+   "Animesh Mukherjee"
+  ],
+  "first_author": "Mayank Singh"
+ },
+ {
+  "key": "ref188",
+  "theme": "pdf",
+  "id": "22706b7d58a5",
+  "title": "A Benchmark and Evaluation for Text Extraction from PDF",
+  "year": 2017,
+  "journal": "ACM/IEEE Joint Conference on Digital Libraries",
+  "doi": "10.1109/jcdl.2017.7991564",
+  "authors": [
+   "Hannah Bast",
+   "Claudius Korzen"
+  ],
+  "first_author": "Hannah Bast"
+ },
+ {
+  "key": "ref189",
+  "theme": "pdf",
+  "id": "7da1565e818a",
+  "title": "A Study on Text Extraction Methods for Scientific Literature Integrating MonkeyOCR and BERT",
+  "year": 2026,
+  "journal": "International Conference on Artificial Intelligence and Digital Ethics (ICAIDE)",
+  "doi": "10.1109/icaide69370.2026.11604550",
+  "authors": [
+   "Hua Chen",
+   "Jianwen Liu",
+   "Zeqin Li",
+   "Yongjun Tan"
+  ],
+  "first_author": "Hua Chen"
+ },
+ {
+  "key": "ref190",
+  "theme": "retrieval",
+  "id": "9fa9fd0345e7",
+  "title": "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+  "year": 2021,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Nandan Thakur",
+   "Nils Reimers",
+   "Andreas Rücklé",
+   "Abhishek Srivastava",
+   "Iryna Gurevych"
+  ],
+  "first_author": "Nandan Thakur"
+ },
+ {
+  "key": "ref191",
+  "theme": "retrieval",
+  "id": "000f9188bf06",
+  "title": "A Language Modeling Approach to Information Retrieval",
+  "year": 2017,
+  "journal": "ACM SIGIR Forum",
+  "doi": "10.1145/3130348.3130368",
+  "authors": [
+   "Jay M. Ponte",
+   "W. Bruce Croft"
+  ],
+  "first_author": "Jay M. Ponte"
+ },
+ {
+  "key": "ref192",
+  "theme": "retrieval",
+  "id": "00593314673b",
+  "title": "Introduction to Information Retrieval",
+  "year": 2008,
+  "journal": "Cambridge University Press eBooks",
+  "doi": "10.1017/cbo9780511809071",
+  "authors": [
+   "Christopher D. Manning",
+   "Prabhakar Raghavan",
+   "Hinrich Schütze"
+  ],
+  "first_author": "Christopher D. Manning"
+ },
+ {
+  "key": "ref193",
+  "theme": "retrieval",
+  "id": "403d085fbe08",
+  "title": "Modern Information Retrieval",
+  "year": 1999,
+  "journal": "",
+  "doi": null,
+  "authors": [
+   "Ricardo A. Baeza-Yates",
+   "Berthier A. Ribeiro-Neto"
+  ],
+  "first_author": "Ricardo A. Baeza-Yates"
+ },
+ {
+  "key": "ref194",
+  "theme": "retrieval",
+  "id": "f635d20d197a",
+  "title": "Unsupervised Dense Information Retrieval with Contrastive Learning",
+  "year": 2022,
+  "journal": "Transactions on machine learning research",
+  "doi": "10.48550/arxiv.2112.09118",
+  "authors": [
+   "Gautier Izacard",
+   "Caron, Mathilde",
+   "Lucas Hosseini",
+   "Sebastian Riedel",
+   "Piotr Bojanowski",
+   "Armand Joulin",
+   "Édouard Grave"
+  ],
+  "first_author": "Gautier Izacard"
+ },
+ {
+  "key": "ref195",
+  "theme": "retrieval",
+  "id": "d43b14b325b8",
+  "title": "Large Language Models for Information Retrieval: A Survey",
+  "year": 2025,
+  "journal": "ACM Transactions on Information Systems",
+  "doi": "10.1145/3748304",
+  "authors": [
+   "Yutao Zhu",
+   "Huaying Yuan",
+   "Shuting Wang",
+   "Jiongnan Liu",
+   "Wenhan Liu",
+   "Chenlong Deng",
+   "Haonan Chen",
+   "Zheng Liu",
+   "Zhicheng Dou",
+   "Ji-Rong Wen"
+  ],
+  "first_author": "Yutao Zhu"
+ },
+ {
+  "key": "ref196",
+  "theme": "retrieval",
+  "id": "eefc8eb25a12",
+  "title": "Towards a unified search: Improving PubMed retrieval with full text.",
+  "year": 2022,
+  "journal": "Journal of biomedical informatics",
+  "doi": "10.1016/j.jbi.2022.104211",
+  "authors": [
+   "Kim W",
+   "Yeganova L",
+   "Comeau DC",
+   "Wilbur WJ",
+   "Lu Z"
+  ],
+  "first_author": "Kim W"
+ },
+ {
+  "key": "ref197",
+  "theme": "retrieval",
+  "id": "1a3f23c2748f",
+  "title": "Information Retrieval in Digital Libraries: Bringing Search to the Net",
+  "year": 1997,
+  "journal": "Science",
+  "doi": "10.1126/science.275.5298.327",
+  "authors": [
+   "Bruce R. Schatz"
+  ],
+  "first_author": "Bruce R. Schatz"
+ },
+ {
+  "key": "ref198",
+  "theme": "retrieval",
+  "id": "2fcb1aeb389e",
+  "title": "Budgeted Multi-Hop Retrieval Agent for Compositional Question Answering: A Retrieval-Policy Evaluation on the Official MultiHop-RAG Benchmark",
+  "year": 2025,
+  "journal": "Journal of Technology Informatics and Engineering",
+  "doi": "10.51903/jtie.v4i3.543",
+  "authors": [
+   "Wenhao Su",
+   "Siyu Chen",
+   "Chloe Zhao"
+  ],
+  "first_author": "Wenhao Su"
+ },
+ {
+  "key": "ref199",
+  "theme": "retrieval",
+  "id": "abc2e1e9c70f",
+  "title": "Retrieval-Generation Synergy Augmented Large Language Models",
+  "year": 2024,
+  "journal": "IEEE International Conference on Acoustics Speech and Signal Processing",
+  "doi": "10.1109/icassp48485.2024.10448015",
+  "authors": [
+   "Zhangyin Feng",
+   "Xiaocheng Feng",
+   "Dezhi Zhao",
+   "Maojin Yang",
+   "Bing Qin"
+  ],
+  "first_author": "Zhangyin Feng"
+ },
+ {
+  "key": "ref200",
+  "theme": "retrieval",
+  "id": "c8468ad01ba2",
+  "title": "UniGen: A Unified Generative Framework for Retrieval and Question Answering with Large Language Models",
+  "year": 2024,
+  "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "doi": "10.1609/aaai.v38i8.28714",
+  "authors": [
+   "Xiaoxi Li",
+   "Yujia Zhou",
+   "Zhicheng Dou"
+  ],
+  "first_author": "Xiaoxi Li"
+ },
+ {
+  "key": "ref201",
+  "theme": "integrity",
+  "id": "36424bc555a9",
+  "title": "Dreaming Up Authors: Factual Prevalence and LLM Hallucinations in Academic Authorship Attribution",
+  "year": 2026,
+  "journal": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "10.18653/2026.emnlp-main.2372",
+  "authors": [
+   "Sijia Zhong",
+   "Tamir Yirga",
+   "Yijia Ma",
+   "Thai Le",
+   "Yifan Hu"
+  ],
+  "first_author": "Sijia Zhong"
+ },
+ {
+  "key": "ref202",
+  "theme": "integrity",
+  "id": "ea71e3251c36",
+  "title": "Abstention vs. Hallucination: Benchmarking LLM Source Attribution for Scientific Citations",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2405.02228",
+  "authors": [
+   "Deepa Tilwani",
+   "Yash Saxena",
+   "Seyedali Mohammadi",
+   "Ankur Padia",
+   "Edward Raff",
+   "Amit Sheth",
+   "Srinivasan Parthasarathy",
+   "Manas Gaur"
+  ],
+  "first_author": "Deepa Tilwani"
+ },
+ {
+  "key": "ref203",
+  "theme": "integrity",
+  "id": "190be6558058",
+  "title": "AI hallucinations in academic writing: implications for research integrity.",
+  "year": 2026,
+  "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+  "doi": "10.1007/s00210-026-05494-4",
+  "authors": [
+   "Giray L",
+   "Islam ME",
+   "Glo JA"
+  ],
+  "first_author": "Giray L"
+ },
+ {
+  "key": "ref204",
+  "theme": "integrity",
+  "id": "c58921ce3231",
+  "title": "GhostCite: A Large-Scale Analysis of Citation Validity in the Age of Large Language Models",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2602.06718",
+  "authors": [
+   "Zuyao Xu",
+   "Yuqi Qiu",
+   "Lu Sun",
+   "Fasheng Miao",
+   "Fubin Wu",
+   "Xiang Li",
+   "Xinyi Wang",
+   "Haozhe Lu",
+   "ZhengZe Zhang",
+   "Yuxin Hu",
+   "Jialu Li",
+   "Jin Luo",
+   "Feng Zhang",
+   "Rui Luo",
+   "Xinran Liu",
+   "Yingxian Li",
+   "Jiaji Liu"
+  ],
+  "first_author": "Zuyao Xu"
+ },
+ {
+  "key": "ref205",
+  "theme": "integrity",
+  "id": "d6b1cbe4fd9b",
+  "title": "Automating Reference Integrity: An Empirical Evaluation of Detecting Hallucinated Citations in Scholarly Manuscripts with Citcheck",
+  "year": 2026,
+  "journal": "Medical Technologies Journal",
+  "doi": "10.26415/2572-004x-vol6iss1p624-632",
+  "authors": [
+   "Abdeldjalil Khelassi"
+  ],
+  "first_author": "Abdeldjalil Khelassi"
+ },
+ {
+  "key": "ref206",
+  "theme": "integrity",
+  "id": "bdc0b0b82edf",
+  "title": "Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2607.00738",
+  "authors": [
+   "Mark Russinovich",
+   "Ram Shankar Siva Kumar",
+   "Ahmed Salem"
+  ],
+  "first_author": "Mark Russinovich"
+ },
+ {
+  "key": "ref207",
+  "theme": "integrity",
+  "id": "67d29e6ad3d6",
+  "title": "Structural Hallucination in Large Language Models: A Network-Based Evaluation of Knowledge Organization and Citation Integrity",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2603.01341",
+  "authors": [
+   "Moses A. Boudourides"
+  ],
+  "first_author": "Moses A. Boudourides"
+ },
+ {
+  "key": "ref208",
+  "theme": "integrity",
+  "id": "6ad636b54631",
+  "title": "Detecting Reference Errors in Scientific Literature with Large Language Models",
+  "year": 2024,
+  "journal": "PubMed Central",
+  "doi": "10.48550/arxiv.2411.06101",
+  "authors": [
+   "Tianmai M. Zhang",
+   "Neil F. Abernethy"
+  ],
+  "first_author": "Tianmai M. Zhang"
+ },
+ {
+  "key": "ref209",
+  "theme": "integrity",
+  "id": "b79fbe418776",
+  "title": "Assessing citation integrity in biomedical publications: corpus annotation and NLP models",
+  "year": 2024,
+  "journal": "Bioinformatics",
+  "doi": "10.1093/bioinformatics/btae420",
+  "authors": [
+   "Maria Janina Sarol",
+   "Shufan Ming",
+   "Shruthan Radhakrishna",
+   "Jodi Schneider",
+   "Halil Kilicoglu"
+  ],
+  "first_author": "Maria Janina Sarol"
+ },
+ {
+  "key": "ref210",
+  "theme": "integrity",
+  "id": "9967dbd077be",
+  "title": "A large language model pipeline for automated citation quality scoring across engineering journal quartiles with expert validation.",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-026-60947-3",
+  "authors": [
+   "Isik M",
+   "Guleryuzlu S"
+  ],
+  "first_author": "Isik M"
+ },
+ {
+  "key": "ref211",
+  "theme": "integrity",
+  "id": "882416174cca",
+  "title": "Benchmarking Large Language Models on Reference Extraction and Parsing in the Social Sciences and Humanities",
+  "year": 2026,
+  "journal": "CEUR Workshop Proceedings",
+  "doi": "10.48550/arxiv.2603.13651",
+  "authors": [
+   "Yurui Zhu",
+   "Giovanni Colavizza",
+   "Matteo Romanello"
+  ],
+  "first_author": "Yurui Zhu"
+ },
+ {
+  "key": "ref212",
+  "theme": "integrity",
+  "id": "9ac2e372e01d",
+  "title": "From assistance to accountability: a systematic scoping review of LLMs in responsible scholarly review, research integrity, and scientometrics.",
+  "year": 2026,
+  "journal": "Research integrity and peer review",
+  "doi": "10.1186/s41073-026-00239-6",
+  "authors": [
+   "Mohammadkhani F",
+   "Danesh F"
+  ],
+  "first_author": "Mohammadkhani F"
+ },
+ {
+  "key": "ref213",
+  "theme": "integrity",
+  "id": "708c769442dc",
+  "title": "Academic Integrity considerations of AI Large Language Models in the post-pandemic era: ChatGPT and beyond",
+  "year": 2023,
+  "journal": "Journal of University Teaching and Learning Practice",
+  "doi": "10.53761/1.20.02.07",
+  "authors": [
+   "Mike Perkins"
+  ],
+  "first_author": "Mike Perkins"
+ },
+ {
+  "key": "ref214",
+  "theme": "integrity",
+  "id": "382b755c7867",
+  "title": "Influence of Topic Familiarity and Prompt Specificity on Citation Fabrication in Mental Health Research Using Large Language Models: Experimental Study.",
+  "year": 2025,
+  "journal": "JMIR mental health",
+  "doi": "10.2196/80371",
+  "authors": [
+   "Linardon J",
+   "Jarman HK",
+   "McClure Z",
+   "Anderson C",
+   "Liu C",
+   "Messer M"
+  ],
+  "first_author": "Linardon J"
+ },
+ {
+  "key": "ref215",
+  "theme": "integrity",
+  "id": "4a9d6a84a079",
+  "title": "ChatGPT and Bard exhibit spontaneous citation fabrication during psychiatry literature search.",
+  "year": 2023,
+  "journal": "Psychiatry research",
+  "doi": "10.1016/j.psychres.2023.115334",
+  "authors": [
+   "McGowan A",
+   "Gui Y",
+   "Dobbs M",
+   "Shuster S",
+   "Cotter M",
+   "Selloni A",
+   "Goodman M",
+   "Srivastava A",
+   "Cecchi GA",
+   "Corcoran CM"
+  ],
+  "first_author": "McGowan A"
+ },
+ {
+  "key": "ref216",
+  "theme": "integrity",
+  "id": "11ac83053f74",
+  "title": "Evaluating the potential risks of employing large language models in peer review",
+  "year": 2025,
+  "journal": "Clinical and Translational Discovery",
+  "doi": "10.1002/ctd2.70067",
+  "authors": [
+   "Lingxuan Zhu",
+   "Yancheng Lai",
+   "Jiarui Xie",
+   "Weiming Mou",
+   "Lihaoyun Huang",
+   "Chang Qi",
+   "Tao Yang",
+   "Aimin Jiang",
+   "Wenyi Gan",
+   "Dongqiang Zeng",
+   "Bufu Tang",
+   "Mingjia Xiao",
+   "Guangdi Chu",
+   "Zaoqu Liu",
+   "Quan Cheng",
+   "Anqi Lin",
+   "Peng Luo"
+  ],
+  "first_author": "Lingxuan Zhu"
+ },
+ {
+  "key": "ref217",
+  "theme": "integrity",
+  "id": "f689bf292468",
+  "title": "Writing by proxy: Authentic authorship in the era of AI-powered communication of scientific knowledge.",
+  "year": 2026,
+  "journal": "Journal of cell communication and signaling",
+  "doi": "10.1002/ccs3.70120",
+  "authors": [
+   "Chaqour B"
+  ],
+  "first_author": "Chaqour B"
+ },
+ {
+  "key": "ref218",
+  "theme": "integrity",
+  "id": "9da211bb5ff2",
+  "title": "Survey on AI-Generated Plagiarism Detection: The Impact of Large Language Models on Academic Integrity",
+  "year": 2024,
+  "journal": "Journal of Academic Ethics",
+  "doi": "10.1007/s10805-024-09576-x",
+  "authors": [
+   "Shushanta Pudasaini",
+   "Luis Miralles-Pechuán",
+   "David Lillis",
+   "Marisa Llorens Salvador"
+  ],
+  "first_author": "Shushanta Pudasaini"
+ },
+ {
+  "key": "ref219",
+  "theme": "integrity",
+  "id": "7cd639c66d99",
+  "title": "Navigating academic integrity in biomedical research: the impact of large language models on current practices and future directions",
+  "year": 2025,
+  "journal": "International Journal of Surgery",
+  "doi": "10.1097/js9.0000000000003839",
+  "authors": [
+   "Anqi Lin",
+   "Zuwei Chen",
+   "Aimin Jiang",
+   "Bufu Tang",
+   "Chang Qi",
+   "Lingxuan Zhu",
+   "Weiming Mou",
+   "Wenyi Gan",
+   "Dongqiang Zeng",
+   "Mingjia Xiao",
+   "Guangdi Chu",
+   "Shengkun Peng",
+   "Hank Z. H. Wong",
+   "Lin Zhang",
+   "Hengguo Zhang",
+   "Xinpei Deng",
+   "Quan Cheng",
+   "Jian Zhang",
+   "Peng Luo"
+  ],
+  "first_author": "Anqi Lin"
+ },
+ {
+  "key": "ref220",
+  "theme": "integrity",
+  "id": "57725a6223b1",
+  "title": "Indexed, Ranked, Accused: Why Bibliometric Status Is Not a Certificate of Integrity in the Age of AI-Hallucinated Citations",
+  "year": 2026,
+  "journal": "Biointerface Research in Applied Chemistry",
+  "doi": "10.33263/briac164.101",
+  "authors": [
+   "Alexandru Mihai Grumezescu"
+  ],
+  "first_author": "Alexandru Mihai Grumezescu"
+ },
+ {
+  "key": "ref221",
+  "theme": "integrity",
+  "id": "02550b212144",
+  "title": "Trust, truth and transparency: analysing the references underpinning AI-generated surgical information.",
+  "year": 2026,
+  "journal": "Annals of the Royal College of Surgeons of England",
+  "doi": "10.1308/rcsann.2026.0021",
+  "authors": [
+   "Sidhu RS",
+   "Selvamogan A",
+   "Boddy A"
+  ],
+  "first_author": "Sidhu RS"
+ },
+ {
+  "key": "ref222",
+  "theme": "integrity",
+  "id": "1144b7b52266",
+  "title": "Retrieve-Then-Verify for Evaluating Evidence Support and Hallucination in Large Language Model-Generated Medical Information: Empirical Study.",
+  "year": 2026,
+  "journal": "JMIR AI",
+  "doi": "10.2196/93761",
+  "authors": [
+   "Liang Z",
+   "Sheffield C",
+   "Butera G",
+   "Antani S"
+  ],
+  "first_author": "Liang Z"
+ },
+ {
+  "key": "ref223",
+  "theme": "integrity",
+  "id": "a07b700ade53",
+  "title": "Semantic similarity-based credit attribution on citation paths: a method for allocating residual citation to and investigating depth of influence of scientific communications",
+  "year": 2022,
+  "journal": "Scientometrics",
+  "doi": "10.1007/s11192-022-04522-3",
+  "authors": [
+   "Toluwase Victor Asubiaro",
+   "Isola Ajiferuke"
+  ],
+  "first_author": "Toluwase Victor Asubiaro"
+ },
+ {
+  "key": "ref224",
+  "theme": "integrity",
+  "id": "cc029e99200d",
+  "title": "One in Eight OpenAlex Abstracts Has Integrity Issues",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Seorin Kim",
+   "Vincent Holst",
+   "Vincent Ginis"
+  ],
+  "first_author": "Seorin Kim"
+ },
+ {
+  "key": "ref225",
+  "theme": "integrity",
+  "id": "7d947940ee6f",
+  "title": "A Large Language Model Supported Synthesis of Contemporary Academic Integrity Research Trends",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2401.03481",
+  "authors": [
+   "Thomas Lancaster"
+  ],
+  "first_author": "Thomas Lancaster"
+ },
+ {
+  "key": "ref226",
+  "theme": "integrity",
+  "id": "0fb6c06f572a",
+  "title": "Generative large language models and academic integrity: ethical risks, detection challenges, and Governance in the age of AI",
+  "year": 2025,
+  "journal": "Ethics & Behavior",
+  "doi": "10.1080/10508422.2025.2608754",
+  "authors": [
+   "Yongzhi Liang",
+   "J. Zhang",
+   "Jiayu Chen",
+   "Jiayu Wu",
+   "Hui Shen",
+   "Wenrui Liang"
+  ],
+  "first_author": "Yongzhi Liang"
+ },
+ {
+  "key": "ref227",
+  "theme": "integrity",
+  "id": "32acee3956d3",
+  "title": "Survey on Plagiarism Detection in Large Language Models: The Impact of ChatGPT and Gemini on Academic Integrity",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2407.13105",
+  "authors": [
+   "Shushanta Pudasaini",
+   "Luis Miralles-Pechuán",
+   "David Lillis",
+   "Marisa Llorens Salvador"
+  ],
+  "first_author": "Shushanta Pudasaini"
+ },
+ {
+  "key": "ref228",
+  "theme": "integrity",
+  "id": "102b1d51d3ac",
+  "title": "How Large Language Models are Transforming Machine-Paraphrase Plagiarism",
+  "year": 2022,
+  "journal": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "10.18653/v1/2022.emnlp-main.62",
+  "authors": [
+   "Jan Philip Wahle",
+   "Terry Ruas",
+   "Frederic Kirstein",
+   "Béla Gipp"
+  ],
+  "first_author": "Jan Philip Wahle"
+ },
+ {
+  "key": "ref229",
+  "theme": "repro",
+  "id": "869c54508a9c",
+  "title": "On The Reproducibility Limitations of RAG Systems",
+  "year": 2025,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2509.18869",
+  "authors": [
+   "Baiqiang Wang",
+   "Dongfang Zhao",
+   "Nathan R. Tallent",
+   "Luanzheng Guo"
+  ],
+  "first_author": "Baiqiang Wang"
+ },
+ {
+  "key": "ref230",
+  "theme": "repro",
+  "id": "9fd92f114c1c",
+  "title": "Reproducibility in Research: Systems, Infrastructure, Culture",
+  "year": 2017,
+  "journal": "Journal of Open Research Software",
+  "doi": "10.5334/jors.73",
+  "authors": [
+   "Tom Crick",
+   "Benjamin A. Hall",
+   "Samin S. Ishtiaq"
+  ],
+  "first_author": "Tom Crick"
+ },
+ {
+  "key": "ref231",
+  "theme": "repro",
+  "id": "db7f1801925f",
+  "title": "A Fresh Look at FAIR for Research Software",
+  "year": 2021,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Daniel S. Katz",
+   "Morane Gruenpeter",
+   "Tom Honeyman",
+   "Lorraine Hwang",
+   "Mark D. Wilkinson",
+   "Vanessa Sochat",
+   "Hartwig Anzt",
+   "Carole Goble",
+   "for FAIR4RS Subgroup 1"
+  ],
+  "first_author": "Daniel S. Katz"
+ },
+ {
+  "key": "ref232",
+  "theme": "repro",
+  "id": "4ea3a1c836d4",
+  "title": "Unlocking the Potential of Containers in Scientific Computing to Achieve Bitwise Reproducibility, Portability and Performance",
+  "year": 2025,
+  "journal": "Communications in Computer and Information Science",
+  "doi": "10.1007/978-3-031-86240-3_4",
+  "authors": [
+   "Jean Iaquinta",
+   "Anne Fouilloux"
+  ],
+  "first_author": "Jean Iaquinta"
+ },
+ {
+  "key": "ref233",
+  "theme": "repro",
+  "id": "ee3c09856217",
+  "title": "Large Language Model-Based Agents for Automated Research Reproducibility: An Exploratory Study in Alzheimer's Disease",
+  "year": 2025,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Nic Dobbins",
+   "Christelle Xiong",
+   "Kristine Lan",
+   "Meliha Yetisgen"
+  ],
+  "first_author": "Nic Dobbins"
+ },
+ {
+  "key": "ref234",
+  "theme": "repro",
+  "id": "c60365eed116",
+  "title": "A Dataset For Computational Reproducibility",
+  "year": 2025,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Lázaro Costa",
+   "Susana Barbosa",
+   "Jácome Cunha"
+  ],
+  "first_author": "Lázaro Costa"
+ },
+ {
+  "key": "ref235",
+  "theme": "repro",
+  "id": "68fa52e9f6b3",
+  "title": "ARA: Agentic Reproducibility Assessment For Scalable Support Of Scientific Peer-Review",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Kevin Riehl",
+   "Andres L. Marin",
+   "Nikofors Zacharof",
+   "Fan Wu",
+   "Patrick Langer",
+   "Robert Jakob",
+   "Anastasios Kouvelas",
+   "Georgios Fontaras",
+   "Michail A. Makridis"
+  ],
+  "first_author": "Kevin Riehl"
+ },
+ {
+  "key": "ref236",
+  "theme": "repro",
+  "id": "0417e6079c94",
+  "title": "dtoolAI: Reproducibility for Deep Learning.",
+  "year": 2020,
+  "journal": "Patterns (New York, N.Y.)",
+  "doi": "10.1016/j.patter.2020.100073",
+  "authors": [
+   "Hartley M",
+   "Olsson TSG"
+  ],
+  "first_author": "Hartley M"
+ },
+ {
+  "key": "ref237",
+  "theme": "repro",
+  "id": "cc8f94b1be74",
+  "title": "Semantic workflows for benchmark challenges: Enhancing comparability, reusability and reproducibility",
+  "year": 2018,
+  "journal": "Pacific Symposium on Biocomputing (PSB)",
+  "doi": "10.1142/9789813279827_0019",
+  "authors": [
+   "Arunima Srivastava",
+   "Ravali Adusumilli",
+   "Hunter Boyce",
+   "Daniel Garijo",
+   "Varun Ratnakar",
+   "Rajiv Mayani",
+   "Thomas Von Yu",
+   "Raghu Machiraju",
+   "Yolanda Gil",
+   "Parag Mallick"
+  ],
+  "first_author": "Arunima Srivastava"
+ },
+ {
+  "key": "ref238",
+  "theme": "repro",
+  "id": "4823717bfd20",
+  "title": "ProvenAI: Provenance-Native Traces of Evidence in Generated Answers",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Mohammad Faizan",
+   "Dalal Alharthi"
+  ],
+  "first_author": "Mohammad Faizan"
+ },
+ {
+  "key": "ref239",
+  "theme": "repro",
+  "id": "41fe5b4a5b69",
+  "title": "GPT-4 performance on querying scientific publications: reproducibility, accuracy, and impact of an instruction sheet.",
+  "year": 2024,
+  "journal": "BMC medical research methodology",
+  "doi": "10.1186/s12874-024-02253-y",
+  "authors": [
+   "Tao K",
+   "Osman ZA",
+   "Tzou PL",
+   "Rhee SY",
+   "Ahluwalia V",
+   "Shafer RW"
+  ],
+  "first_author": "Tao K"
+ },
+ {
+  "key": "ref240",
+  "theme": "repro",
+  "id": "5a5225299c46",
+  "title": "exaCB: Reproducible Continuous Benchmark Collections at Scale Leveraging an Incremental Approach",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2603.22251",
+  "authors": [
+   "Jayesh Badwaik",
+   "Mathis Bode",
+   "Michal Rajski",
+   "Andreas Herten"
+  ],
+  "first_author": "Jayesh Badwaik"
+ },
+ {
+  "key": "ref241",
+  "theme": "repro",
+  "id": "ed4d29a39446",
+  "title": "Standardising HPC Workflows for Sustainable Reproducibility: The JUBE Configuration Artefact Approach",
+  "year": 2026,
+  "journal": "Open Conference Insights",
+  "doi": "10.65590/conferences.v1i1.4",
+  "authors": [
+   "Jan-Oliver Mirus",
+   "Filipe S. M. Guimarães",
+   "Aravind Sankaran",
+   "M. G. Barrios Sazo",
+   "Carina Himmels",
+   "Thomas Georg Karl Breuer"
+  ],
+  "first_author": "Jan-Oliver Mirus"
+ },
+ {
+  "key": "ref242",
+  "theme": "repro",
+  "id": "5da8a3ac282e",
+  "title": "MLOps for Scientific Applications: Building Reliable, Reproducible, and Transparent AI Workflows",
+  "year": 2026,
+  "journal": "International Symposium on Grids and Clouds (ISGC)",
+  "doi": "10.22323/1.523.0025",
+  "authors": [
+   "Luca Clissa",
+   "Leonardo Plini",
+   "Daniele Bonacorsi"
+  ],
+  "first_author": "Luca Clissa"
+ },
+ {
+  "key": "ref243",
+  "theme": "repro",
+  "id": "faa6112faf3d",
+  "title": "VisProve: Learning Typed Visual Provenance for Scientific Document Question Answering",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2611.10642",
+  "authors": [
+   "Jing-Xuan Wei",
+   "Zhen-Yang Wang",
+   "Zheng Guo",
+   "Xiao-Ming Wu",
+   "Fu-Qiang Wang",
+   "Xin-Chong Wang",
+   "Bi-Hui Yu",
+   "Yi-Ning Wang",
+   "Jun-Nan Zhu"
+  ],
+  "first_author": "Jing-Xuan Wei"
+ },
+ {
+  "key": "ref244",
+  "theme": "repro",
+  "id": "b185ace4490f",
+  "title": "AI-Driven Reproducibility and Analytical Robustness in Scientific Discovery",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2610.23845",
+  "authors": [
+   "Shicheng Liu",
+   "Krista Opsahl-Ong",
+   "Andrew Drozdov",
+   "Julian Killingback",
+   "Arnav Singhvi",
+   "Ronak Pradeep",
+   "Michael Bendersky",
+   "James Charles Dickerson",
+   "Monica S. Lam"
+  ],
+  "first_author": "Shicheng Liu"
+ },
+ {
+  "key": "ref245",
+  "theme": "repro",
+  "id": "60b958c18542",
+  "title": "Modeling community standards for metadata as templates makes data FAIR",
+  "year": 2022,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Mark A. Musen",
+   "Martin J. O'Connor",
+   "Erik Schultes",
+   "Marcos Martinez-Romero",
+   "Josef Hardi",
+   "John Graybeal"
+  ],
+  "first_author": "Mark A. Musen"
+ },
+ {
+  "key": "ref246",
+  "theme": "repro",
+  "id": "952aa994a84c",
+  "title": "From FAIR to AI-FAIR Metadata-First Infrastructure for AI-Enabled Science",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Elizabeth G. Campolongo",
+   "Eric R. Sokol",
+   "Marty Downs",
+   "Gina Glenne",
+   "Gregory E. Maurer",
+   "Sydne Record",
+   "Dustin R. Rubenstein",
+   "Matthew J. Thompson",
+   "Christine Laney",
+   "Hilmar Lapp",
+   "Max Tarjan",
+   "Tanya Berger-Wolf"
+  ],
+  "first_author": "Elizabeth G. Campolongo"
+ },
+ {
+  "key": "ref247",
+  "theme": "repro",
+  "id": "2ce7c86c27d3",
+  "title": "Good practice versus reality: A landscape analysis of Research Software metadata adoption in European Open Science Clusters",
+  "year": 2025,
+  "journal": "International Conference on Mining Software Repositories (MSR)",
+  "doi": "10.1109/msr66628.2025.00028",
+  "authors": [
+   "Anas El Hounsri",
+   "Daniel Garijo"
+  ],
+  "first_author": "Anas El Hounsri"
+ },
+ {
+  "key": "ref248",
+  "theme": "search_infra",
+  "id": "eeec3b0db13f",
+  "title": "Which academic search systems are suitable for systematic reviews or meta-analyses? Evaluating retrieval qualities of Google Scholar, PubMed, and 26 other resources.",
+  "year": 2020,
+  "journal": "Research synthesis methods",
+  "doi": "10.1002/jrsm.1378",
+  "authors": [
+   "Gusenbauer M",
+   "Haddaway NR"
+  ],
+  "first_author": "Gusenbauer M"
+ },
+ {
+  "key": "ref249",
+  "theme": "search_infra",
+  "id": "7b36a841df66",
+  "title": "Optimizing scholarly literature search: a comparative study of relevance and evidence quality across AI-powered, semantic, and traditional search engines",
+  "year": 2026,
+  "journal": "Information Discovery and Delivery",
+  "doi": "10.1108/idd-02-2026-0049",
+  "authors": [
+   "Vahideh Zarea Gavgani",
+   "Mina Mahami Oskouei",
+   "Sara Bazdar",
+   "Mina Oghbatalab"
+  ],
+  "first_author": "Vahideh Zarea Gavgani"
+ },
+ {
+  "key": "ref250",
+  "theme": "search_infra",
+  "id": "7cfd04382a60",
+  "title": "Literature search sandbox : a large language model that generates search queries for systematic reviews.",
+  "year": 2024,
+  "journal": "JAMIA open",
+  "doi": "10.1093/jamiaopen/ooae098",
+  "authors": [
+   "Adam GP",
+   "DeYoung J",
+   "Paul A",
+   "Saldanha IJ",
+   "Balk EM",
+   "Trikalinos TA",
+   "Wallace BC"
+  ],
+  "first_author": "Adam GP"
+ },
+ {
+  "key": "ref251",
+  "theme": "search_infra",
+  "id": "5d3490fd3077",
+  "title": "Beyond openness: inclusiveness and usability of Chinese scholarly data in OpenAlex",
+  "year": 2026,
+  "journal": "Scientometrics",
+  "doi": "10.1007/s11192-026-05664-4",
+  "authors": [
+   "Lin Zhang",
+   "Zhe Cao",
+   "Jianhua Liu",
+   "Nees Jan van Eck"
+  ],
+  "first_author": "Lin Zhang"
+ },
+ {
+  "key": "ref252",
+  "theme": "search_infra",
+  "id": "7c902772bcea",
+  "title": "Evaluation of a new method for librarian-mediated literature searches for systematic reviews.",
+  "year": 2018,
+  "journal": "Research synthesis methods",
+  "doi": "10.1002/jrsm.1279",
+  "authors": [
+   "Bramer WM",
+   "Rethlefsen ML",
+   "Mast F",
+   "Kleijnen J"
+  ],
+  "first_author": "Bramer WM"
+ },
+ {
+  "key": "ref253",
+  "theme": "search_infra",
+  "id": "07e43a2d529e",
+  "title": "Development and validation of high-sensitivity and high-specificity pubmed search filters for systematic and non-systematic reviews.",
+  "year": 2025,
+  "journal": "BMC medical research methodology",
+  "doi": "10.1186/s12874-025-02666-3",
+  "authors": [
+   "Fontanive VN",
+   "Müller LP",
+   "Riva F",
+   "Seoane M",
+   "Celeste RK"
+  ],
+  "first_author": "Fontanive VN"
+ },
+ {
+  "key": "ref254",
+  "theme": "search_infra",
+  "id": "d8778224a5e7",
+  "title": "Scientometrics and information retrieval: weak-links revitalized",
+  "year": 2014,
+  "journal": "Scientometrics",
+  "doi": "10.1007/s11192-014-1484-3",
+  "authors": [
+   "Philipp Mayr",
+   "Andrea Scharnhorst"
+  ],
+  "first_author": "Philipp Mayr"
+ },
+ {
+  "key": "ref255",
+  "theme": "search_infra",
+  "id": "04f96e7fab82",
+  "title": "Bibliometrics-aided retrieval: where information retrieval meets scientometrics",
+  "year": 2014,
+  "journal": "Scientometrics",
+  "doi": "10.1007/s11192-014-1480-7",
+  "authors": [
+   "Wolfgang Glänzel"
+  ],
+  "first_author": "Wolfgang Glänzel"
+ },
+ {
+  "key": "ref256",
+  "theme": "search_infra",
+  "id": "cc4a39ab3a75",
+  "title": "Software review: The JATSdecoder package—extract metadata, abstract and sectioned text from NISO-JATS coded XML documents; Insights to PubMed central’s open access database",
+  "year": 2021,
+  "journal": "Scientometrics",
+  "doi": "10.1007/s11192-021-04162-z",
+  "authors": [
+   "Ingmar Böschen"
+  ],
+  "first_author": "Ingmar Böschen"
+ },
+ {
+  "key": "ref257",
+  "theme": "search_infra",
+  "id": "f0f0abf6dd47",
+  "title": "CERMINE: automatic extraction of structured metadata from scientific literature",
+  "year": 2015,
+  "journal": "International Journal on Document Analysis and Recognition (IJDAR)",
+  "doi": "10.1007/s10032-015-0249-8",
+  "authors": [
+   "Dominika Tkaczyk",
+   "Paweł Szostek",
+   "Mateusz Fedoryszak",
+   "Piotr Jan Dendek",
+   "Łukasz Bolikowski"
+  ],
+  "first_author": "Dominika Tkaczyk"
+ },
+ {
+  "key": "ref258",
+  "theme": "search_infra",
+  "id": "aa8719ab315d",
+  "title": "Evaluation of header metadata extraction approaches and tools for scientific PDF documents",
+  "year": 2013,
+  "journal": "ACM/IEEE Joint Conference on Digital Libraries",
+  "doi": "10.1145/2467696.2467753",
+  "authors": [
+   "Mario Lipinski",
+   "Kevin Yao",
+   "Corinna Breitinger",
+   "Joeran Beel",
+   "Béla Gipp"
+  ],
+  "first_author": "Mario Lipinski"
+ },
+ {
+  "key": "ref259",
+  "theme": "search_infra",
+  "id": "002c6f337008",
+  "title": "MOLE: Metadata Extraction and Validation in Scientific Papers Using LLMs",
+  "year": 2025,
+  "journal": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+  "doi": "10.18653/v1/2025.findings-emnlp.655",
+  "authors": [
+   "Association for Computational Linguistics 2025",
+   "Zaid Alyafeai",
+   "Bernard Ghanem",
+   "Saeed, Maged"
+  ],
+  "first_author": "Association for Computational Linguistics 2025"
+ },
+ {
+  "key": "ref260",
+  "theme": "search_infra",
+  "id": "7b4e9e587a07",
+  "title": "Comparison of Feature Learning Methods for Metadata Extraction from PDF Scholarly Documents",
+  "year": 2025,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Zeyd Boukhers",
+   "Cong Yang"
+  ],
+  "first_author": "Zeyd Boukhers"
+ },
+ {
+  "key": "ref261",
+  "theme": "search_infra",
+  "id": "c8dc0236d101",
+  "title": "Utilizing Large Language Models for Scholarly Metadata Extraction: Comparative Evaluation and Pipeline Recommendations in Research Information Systems",
+  "year": 2026,
+  "journal": "Engineering, Technology & Applied Science Research",
+  "doi": "10.48084/etasr.21487",
+  "authors": [
+   "Onanong Nonting",
+   "Wanida Kanarkard",
+   "Wiroj Taweepworadej"
+  ],
+  "first_author": "Onanong Nonting"
+ },
+ {
+  "key": "ref262",
+  "theme": "search_infra",
+  "id": "e87fd69fae1b",
+  "title": "Joint Workshop on Bibliometric-enhanced Information Retrieval and Natural Language Processing for Digital Libraries (BIRNDL 2017)",
+  "year": 2017,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Muthu Kumar Chandrasekaran",
+   "Kokil Jaidka",
+   "Philipp Mayr"
+  ],
+  "first_author": "Muthu Kumar Chandrasekaran"
+ },
+ {
+  "key": "ref263",
+  "theme": "search_infra",
+  "id": "9b6a1dd0102d",
+  "title": "Efficient Metadata Extraction from Scientific Texts via Lexical and Semantic Modeling",
+  "year": 2026,
+  "journal": "International conference Computer Networks and Inventive Communication Technologies",
+  "doi": "10.1109/iccnct68477.2026.11590259",
+  "authors": [
+   "Saxi Soni",
+   "Patel Ketankumar",
+   "Zeel Nakum"
+  ],
+  "first_author": "Saxi Soni"
+ },
+ {
+  "key": "ref264",
+  "theme": "search_infra",
+  "id": "68afc81d1fe7",
+  "title": "Analysis of PubMed User Sessions Using a Full-Day PubMed Query Log: A Comparison of Experienced and Nonexperienced PubMed Users.",
+  "year": 2015,
+  "journal": "JMIR medical informatics",
+  "doi": "10.2196/medinform.3740",
+  "authors": [
+   "Yoo I",
+   "Mosa AS"
+  ],
+  "first_author": "Yoo I"
+ },
+ {
+  "key": "ref265",
+  "theme": "search_infra",
+  "id": "61f435bfee4b",
+  "title": "Research discovery through linked open data",
+  "year": 2012,
+  "journal": "ACM/IEEE Joint Conference on Digital Libraries",
+  "doi": "10.1145/2232817.2232926",
+  "authors": [
+   "Paul J. Albert",
+   "Kristi Holmes",
+   "Katy Börner",
+   "MIke Conlon"
+  ],
+  "first_author": "Paul J. Albert"
+ },
+ {
+  "key": "ref266",
+  "theme": "search_infra",
+  "id": "2d76b20eceba",
+  "title": "CoRank: LLM-Based Compact Reranking with Document Features for Scientific Retrieval",
+  "year": 2026,
+  "journal": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+  "doi": "10.1145/3770855.3818844",
+  "authors": [
+   "Runchu Tian",
+   "Xueqiang Xu",
+   "Bowen Jin",
+   "SeongKu Kang",
+   "Jiawei Han"
+  ],
+  "first_author": "Runchu Tian"
+ },
+ {
+  "key": "ref267",
+  "theme": "search_infra",
+  "id": "3a410a1e54fe",
+  "title": "Operationalizing Model Context Protocol for Multi-Platform Academic Search: A Comparative Study of LLM Grounding",
+  "year": 2026,
+  "journal": "NUANSA INFORMATIKA",
+  "doi": "10.25134/ilkom.v20i1.513",
+  "authors": [
+   "Rizqullah Aryaputra Piliang",
+   "Anindito",
+   "Eryan Ahmad Firdaus"
+  ],
+  "first_author": "Rizqullah Aryaputra Piliang"
+ },
+ {
+  "key": "ref268",
+  "theme": "reserve",
+  "id": "ab98788216b2",
+  "title": "Language agents achieve superhuman synthesis of scientific knowledge",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2409.13740",
+  "authors": [
+   "Michael Skarlinski",
+   "Sam Cox",
+   "Jon M. Laurent",
+   "James D. Braza",
+   "Michaela M. Hinks",
+   "Michael J. Hammerling",
+   "Manvitha Ponnapati",
+   "Samuel G. Rodriques",
+   "Andrew D. White"
+  ],
+  "first_author": "Michael Skarlinski"
+ },
+ {
+  "key": "ref269",
+  "theme": "reserve",
+  "id": "1aedd95519d4",
+  "title": "Evaluating the Performance of Large Language Models in Academic Writing Tasks",
+  "year": 2026,
+  "journal": "Dandao Xuebao/Journal of Ballistics",
+  "doi": "10.52783/dxjb.v38.348",
+  "authors": [
+   "Sharad Kadam"
+  ],
+  "first_author": "Sharad Kadam"
+ },
+ {
+  "key": "ref270",
+  "theme": "reserve",
+  "id": "8675fadfe61c",
+  "title": "Generative artificial intelligence and academic writing: friend or foe?",
+  "year": 2025,
+  "journal": "Journal of clinical epidemiology",
+  "doi": "10.1016/j.jclinepi.2024.111646",
+  "authors": [
+   "Cohen JF",
+   "Moher D"
+  ],
+  "first_author": "Cohen JF"
+ },
+ {
+  "key": "ref271",
+  "theme": "reserve",
+  "id": "f448c5ea15dc",
+  "title": "Scientific Writing in the Era of Large Language Models: A Computational Analysis of AI- Versus Human-Created Content.",
+  "year": 2025,
+  "journal": "Stroke",
+  "doi": "10.1161/strokeaha.125.051913",
+  "authors": [
+   "Khera R",
+   "Pedroso AF",
+   "Keloth VK",
+   "Xu H",
+   "Silva GS",
+   "Schwamm LH"
+  ],
+  "first_author": "Khera R"
+ },
+ {
+  "key": "ref272",
+  "theme": "reserve",
+  "id": "c664ea8f3a1e",
+  "title": "Variability, algorithm conformance, and accuracy of large language model–based tools for risk-of-bias (RoB 2.0) assessment of randomized trials: a pilot study",
+  "year": 2026,
+  "journal": "Journal of Evidence-Based Practice",
+  "doi": "10.63528/jebp.2026.00011",
+  "authors": [
+   "Jiae Choi",
+   "Heather Swan",
+   "Min Jung Kim",
+   "Hyun Jung Kim"
+  ],
+  "first_author": "Jiae Choi"
+ },
+ {
+  "key": "ref273",
+  "theme": "reserve",
+  "id": "797f9917cdcf",
+  "title": "Large Language Model–Assisted Risk-of-Bias Assessment in Randomized Controlled Trials Using the Revised Risk-of-Bias Tool: Evaluation Study.",
+  "year": 2025,
+  "journal": "Journal of medical Internet research",
+  "doi": "10.2196/70450",
+  "authors": [
+   "Huang J",
+   "Lai H",
+   "Zhao W",
+   "Xia D",
+   "Bai C",
+   "Sun M",
+   "Liu J",
+   "Liu J",
+   "Pan B",
+   "Tian J",
+   "Ge L"
+  ],
+  "first_author": "Huang J"
+ },
+ {
+  "key": "ref274",
+  "theme": "reserve",
+  "id": "5f4d4da88cbb",
+  "title": "Ensuring scientific reproducibility in bio-macromolecular modeling via extensive, automated benchmarks",
+  "year": 2021,
+  "journal": "Nature Communications",
+  "doi": "10.1038/s41467-021-27222-7",
+  "authors": [
+   "Julia Koehler Leman",
+   "Sergey Lyskov",
+   "Steven M. Lewis",
+   "Jared Adolf-Bryfogle",
+   "Rebecca F. Alford",
+   "Kyle A. Barlow",
+   "Ziv Ben-Aharon",
+   "Daniel P. Farrell",
+   "Jason S. Fell",
+   "William A. Hansen",
+   "Ameya Harmalkar",
+   "Jeliazko R. Jeliazkov",
+   "Georg Kuenze",
+   "Justyna Dorota Kryś",
+   "Ajasja Ljubetič",
+   "Amanda L. Loshbaugh",
+   "Jack B. Maguire",
+   "Rocco Moretti",
+   "Vikram Khipple Mulligan",
+   "Morgan L. Nance",
+   "Phuong Tran Nguyen",
+   "Shane Ó Conchúir",
+   "Shourya S. Roy Burman",
+   "Rituparna Samanta",
+   "Shannon T. Smith",
+   "Frank D. Teets",
+   "Johanna K. S. Tiemann",
+   "Andrew M. Watkins",
+   "Hope Woods",
+   "Brahm J. Yachnin",
+   "Christopher D. Bahl",
+   "Chris Bailey-Kellogg",
+   "David A. Baker",
+   "Rhiju Das",
+   "Frank P. DiMaio",
+   "Sagar D. Khare",
+   "Tanja Kortemme",
+   "Jason W. Labonte",
+   "Kresten Lindorff-Larsen",
+   "Jens Meiler",
+   "William R. Schief",
+   "Ora Schueler-Furman",
+   "Justin B. Siegel",
+   "Amelie Stein",
+   "Vladimir M. Yarov-Yarovoy",
+   "Brian A. Kuhlman",
+   "Andrew Leaver-Fay",
+   "Dominik Gront",
+   "Jeffrey J. Gray",
+   "Richard A. Bonneau"
+  ],
+  "first_author": "Julia Koehler Leman"
+ },
+ {
+  "key": "ref275",
+  "theme": "reserve",
+  "id": "1a8084bab642",
+  "title": "Croissant Tasks: A Metadata Format for Reproducible Machine Learning Evaluations",
+  "year": 2026,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2605.29786",
+  "authors": [
+   "Omar Benjelloun",
+   "Leonardo Martins Bianco",
+   "Isabelle Guyon",
+   "Thanh Gia Hieu Khuong",
+   "Jonathan Lebensold",
+   "Sebastian Lobentanzer",
+   "Luis Oala",
+   "Benedictus Kent Rachmat",
+   "Ihsan Ullah",
+   "Peyman Vahidi",
+   "Joaquin Vanschoren"
+  ],
+  "first_author": "Omar Benjelloun"
+ },
+ {
+  "key": "ref276",
+  "theme": "reserve",
+  "id": "f1a1dd4bdf3c",
+  "title": "An End-to-End Pipeline for Bibliography Extraction from Scientific Articles",
+  "year": 2023,
+  "journal": "Workshop on Information Extraction from Scientific Publications (WIESP)",
+  "doi": "10.18653/v1/2023.wiesp-1.12",
+  "authors": [
+   "Bikash Joshi",
+   "Anthi Symeonidou",
+   "Syed Mazin Danish",
+   "Floris Hermsen"
+  ],
+  "first_author": "Bikash Joshi"
+ },
+ {
+  "key": "ref277",
+  "theme": "reserve",
+  "id": "44c3d5fff8d7",
+  "title": "From PDF to Knowledge Node: A Dual-Prompting LLM Framework for Bibliographic Metadata Extraction in Thyroid Research Documents",
+  "year": 2026,
+  "journal": "IEEE International Conference on Big Data Analytics (ICBDA)",
+  "doi": "10.1109/icbda69616.2026.11762813",
+  "authors": [
+   "Kidus Mikael Birhanu",
+   "Amir Yavariabdi",
+   "Sahra Nur Pakel",
+   "Begum Karabatak Yavariabdi",
+   "Ersin Aksoy"
+  ],
+  "first_author": "Kidus Mikael Birhanu"
+ },
+ {
+  "key": "ref278",
+  "theme": "reserve",
+  "id": "881f8c6986ed",
+  "title": "Tabulus: AI-Assisted Tabular Knowledge Extraction and Semantic Integration Framework for Scientific Literature",
+  "year": 2026,
+  "journal": "Leibniz Universität Hannover",
+  "doi": "10.15488/21618",
+  "authors": [
+   "Vladimir Rumleanschi"
+  ],
+  "first_author": "Vladimir Rumleanschi"
+ },
+ {
+  "key": "ref279",
+  "theme": "reserve",
+  "id": "8d649b25b4fd",
+  "title": "Mining Software Entities in Scientific Literature: Document-level NER for an Extremely Imbalance and Large-scale Task",
+  "year": 2021,
+  "journal": "ACM International Conference on Information and Knowledge Management (CIKM)",
+  "doi": "10.1145/3459637.3481936",
+  "authors": [
+   "Patrice Lopez",
+   "Caifan Du",
+   "Johanna Cohoon",
+   "Karthik Ram",
+   "James Howison"
+  ],
+  "first_author": "Patrice Lopez"
+ },
+ {
+  "key": "ref280",
+  "theme": "reserve",
+  "id": "0132780cb7a3",
+  "title": "Multimodal Knowledge Extraction Toolchain for Scientific Literature towards AI4S",
+  "year": 2026,
+  "journal": "Journal of Library and Information Sciences in Agriculture",
+  "doi": "10.13998/j.cnki.issn1002-1248.26-0178",
+  "authors": [
+   "GE Lan",
+   "HUANG Yongwen",
+   "KONG Lingbo",
+   "SUN Tan",
+   "Ruixue Zhao",
+   "Tingting Luo",
+   "XIAN Guojian"
+  ],
+  "first_author": "GE Lan"
+ },
+ {
+  "key": "ref281",
+  "theme": "reserve",
+  "id": "b1b7f52bdd53",
+  "title": "AutoIE: An Automated Framework for Information Extraction from Scientific Literature",
+  "year": 2024,
+  "journal": "Lecture Notes in Computer Science",
+  "doi": "10.1007/978-981-97-5495-3_32",
+  "authors": [
+   "Yangyang Liu",
+   "Shoubin Li",
+   "Kai Huang",
+   "Qing Wang"
+  ],
+  "first_author": "Yangyang Liu"
+ },
+ {
+  "key": "ref282",
+  "theme": "reserve",
+  "id": "62f943b8b485",
+  "title": "Exploring LLMs for Scientific Information Extraction Using The SciEx Framework",
+  "year": 2025,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2512.10004",
+  "authors": [
+   "Sha Li",
+   "Ayush Sadekar",
+   "Nathan Self",
+   "Yiqi Su",
+   "Lars Andersland",
+   "Mira Chaplin",
+   "Annabel Zhang",
+   "Hyoju Yang",
+   "James Henderson",
+   "Krista Rule Wigginton",
+   "Linsey C. Marr",
+   "T. M. Murali",
+   "Naren Ramakrishnan"
+  ],
+  "first_author": "Sha Li"
+ },
+ {
+  "key": "ref283",
+  "theme": "reserve",
+  "id": "a343684281c8",
+  "title": "Scientific Table Generation: Structured Information Extraction from Scientific Literature",
+  "year": 2026,
+  "journal": "",
+  "doi": "10.18653/2026.wasp-1.25",
+  "authors": [
+   "Necva Bölücü",
+   "Huichen Yang",
+   "Roelien C. Timmer",
+   "Stephen Wan",
+   "Brian Jin",
+   "Changhyun Lee",
+   "Andreas Duenser",
+   "Jessica L. Irons"
+  ],
+  "first_author": "Necva Bölücü"
+ },
+ {
+  "key": "ref284",
+  "theme": "reserve",
+  "id": "2d27a3d526ad",
+  "title": "Bibliometric-enhanced Information Retrieval: 2nd International BIR Workshop",
+  "year": 2015,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Philipp Mayr",
+   "Ingo Frommholz",
+   "Andrea Scharnhorst",
+   "Peter Mutschke"
+  ],
+  "first_author": "Philipp Mayr"
+ },
+ {
+  "key": "ref285",
+  "theme": "reserve",
+  "id": "9a6def738b02",
+  "title": "Bibliometric-enhanced Information Retrieval",
+  "year": 2013,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Philipp Mayr",
+   "Andrea Scharnhorst",
+   "Birger Larsen",
+   "Philipp Schaer",
+   "Peter Mutschke"
+  ],
+  "first_author": "Philipp Mayr"
+ },
+ {
+  "key": "ref286",
+  "theme": "reserve",
+  "id": "f84d5877cfa6",
+  "title": "Bibliometric-Enhanced Information Retrieval: 5th International BIR Workshop",
+  "year": 2017,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Philipp Mayr",
+   "Ingo Frommholz",
+   "Guillaume Cabanac"
+  ],
+  "first_author": "Philipp Mayr"
+ },
+ {
+  "key": "ref287",
+  "theme": "reserve",
+  "id": "16763f2e7b49",
+  "title": "Software publications with rich metadata: state of the art, automated workflows and HERMES concept",
+  "year": 2022,
+  "journal": "elib (German Aerospace Center)",
+  "doi": "10.48550/arxiv.2201.09015",
+  "authors": [
+   "Stephan Druskat",
+   "Oliver Bertuch",
+   "Guido Juckeland",
+   "Oliver Knodel",
+   "Tobias Schlauch"
+  ],
+  "first_author": "Stephan Druskat"
+ },
+ {
+  "key": "ref288",
+  "theme": "reserve",
+  "id": "8e8114348dd2",
+  "title": "VectorSage: enhancing PubMed article retrieval with advanced semantic search.",
+  "year": 2026,
+  "journal": "",
+  "doi": "10.1093/bioadv/vbag116",
+  "authors": [
+   "Wijesekara Y",
+   "Brahma R",
+   "Lotfi M",
+   "Vollmer M",
+   "Kaderali L"
+  ],
+  "first_author": "Wijesekara Y"
+ },
+ {
+  "key": "ref289",
+  "theme": "reserve",
+  "id": "d51aebd02788",
+  "title": "Learning to rank query expansion terms for COVID-19 scholarly search.",
+  "year": 2023,
+  "journal": "Journal of biomedical informatics",
+  "doi": "10.1016/j.jbi.2023.104386",
+  "authors": [
+   "Khader A",
+   "Ensan F"
+  ],
+  "first_author": "Khader A"
+ },
+ {
+  "key": "ref290",
+  "theme": "reserve",
+  "id": "5599e761d416",
+  "title": "Reference Metadata Extraction from Scientific Papers",
+  "year": 2011,
+  "journal": "International Conference on Parallel and Distributed Computing, Applications and Technologies (PDCAT)",
+  "doi": "10.1109/pdcat.2011.72",
+  "authors": [
+   "Zhi-Xin Guo",
+   "Hai Jin"
+  ],
+  "first_author": "Zhi-Xin Guo"
+ },
+ {
+  "key": "ref291",
+  "theme": "reserve",
+  "id": "6ed0e0b3bba3",
+  "title": "Rule Based Metadata Extraction Framework from Academic Articles",
+  "year": 2018,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.1807.09009",
+  "authors": [
+   "Jahongir Azimjonov",
+   "Jumabek Alikhanov"
+  ],
+  "first_author": "Jahongir Azimjonov"
+ },
+ {
+  "key": "ref292",
+  "theme": "reserve",
+  "id": "ad4729be3605",
+  "title": "New Methods for Metadata Extraction from Scientific Literature",
+  "year": 2017,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.1710.10201",
+  "authors": [
+   "Dominika Tkaczyk"
+  ],
+  "first_author": "Dominika Tkaczyk"
+ },
+ {
+  "key": "ref293",
+  "theme": "reserve",
+  "id": "b83647c40056",
+  "title": "Automatic metadata information extraction from scientific literature using deep neural networks",
+  "year": 2022,
+  "journal": "International Conference on Machine Vision",
+  "doi": "10.1117/12.2623554",
+  "authors": [
+   "Huichen Yang",
+   "William W.Y. Hsu"
+  ],
+  "first_author": "Huichen Yang"
+ },
+ {
+  "key": "ref294",
+  "theme": "reserve",
+  "id": "6572db2e1b70",
+  "title": "A multilingual annotated dataset for metadata extraction from Persian, Arabic and English scientific articles: header and reference section annotations",
+  "year": 2026,
+  "journal": "Data in Brief",
+  "doi": "10.1016/j.dib.2026.113275",
+  "authors": [
+   "Arash Yousefi Jordehi",
+   "Reza Fallah",
+   "Ebrahim Nikmard",
+   "Mahsa Hosseini Khasheh Heyran",
+   "Seyed Abolghasem Mirroshandel"
+  ],
+  "first_author": "Arash Yousefi Jordehi"
+ },
+ {
+  "key": "ref295",
+  "theme": "reserve",
+  "id": "8bef97290ecc",
+  "title": "A Comprehensive Review of Methods, Frameworks, and Domains for Metadata Extraction from Scientific Texts",
+  "year": 2026,
+  "journal": "International Journal of Scientific Research in Computer Science, Engineering and Information Technology",
+  "doi": "10.32628/cseit261218",
+  "authors": [
+   "Saxi Soni",
+   "Patel Ketankumar",
+   "Zeel Nakum"
+  ],
+  "first_author": "Saxi Soni"
+ },
+ {
+  "key": "ref296",
+  "theme": "reserve",
+  "id": "531874311079",
+  "title": "A Modular Framework for Automated Hypothesis Validation and Refinement in Scientific Research",
+  "year": 2026,
+  "journal": "Inf.",
+  "doi": "10.3390/info17030244",
+  "authors": [
+   "Chenhao Chen",
+   "Taiga Masuda",
+   "Tsubasa Hirakawa",
+   "Takayoshi Yamashita",
+   "H. Fujiyoshi"
+  ],
+  "first_author": "Chenhao Chen"
+ },
+ {
+  "key": "ref297",
+  "theme": "reserve",
+  "id": "a84dffce5943",
+  "title": "Vendi-RAG: Adaptively Trading-Off Diversity And Quality Significantly Improves Retrieval Augmented Generation With LLMs",
+  "year": 2026,
+  "journal": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+  "doi": "10.18653/2026.findings-emnlp.1499",
+  "authors": [
+   "Mohammad Reza Rezaei",
+   "Adji Bousso Dieng"
+  ],
+  "first_author": "Mohammad Reza Rezaei"
+ },
+ {
+  "key": "ref298",
+  "theme": "reserve",
+  "id": "b548027b2037",
+  "title": "Automatic extraction of table metadata from digital documents",
+  "year": 2006,
+  "journal": "ACM/IEEE Joint Conference on Digital Libraries",
+  "doi": "10.1145/1141753.1141835",
+  "authors": [
+   "Ying Liu",
+   "Prasenjit Mitra",
+   "Clyde Lee Giles",
+   "Kun Bai"
+  ],
+  "first_author": "Ying Liu"
+ },
+ {
+  "key": "ref299",
+  "theme": "reserve",
+  "id": "c1f1361ebcc8",
+  "title": "Exploring Large Language Model based Intelligent Agents: Definitions, Methods, and Prospects",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": null,
+  "authors": [
+   "Yuheng Cheng",
+   "Ceyao Zhang",
+   "Zhengwen Zhang",
+   "Xiangrui Meng",
+   "Sirui Hong",
+   "Wenhao Li",
+   "Zihao Wang",
+   "Zekai Wang",
+   "Feng Yin",
+   "Junhua Zhao",
+   "Xiuqiang He"
+  ],
+  "first_author": "Yuheng Cheng"
+ },
+ {
+  "key": "ref300",
+  "theme": "reserve",
+  "id": "b65554b75d05",
+  "title": "Exploring Autonomous Agents through the Lens of Large Language Models: A Review",
+  "year": 2024,
+  "journal": "arXiv",
+  "doi": "10.48550/arxiv.2404.04442",
+  "authors": [
+   "Saikat Barua"
+  ],
+  "first_author": "Saikat Barua"
+ }
+]

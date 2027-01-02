@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: OpenAlex fully-open index scholarly works
+  Plan: scholarly(2 terms) AND openalex(3 terms) AND fully(2 terms) | facets: open, index
+  - openalex         ok           fetched=200   hits=3349 (7.3s) 
+  - arxiv            ok           fetched=6     hits=None (23.9s) 
+  - pubmed           ok           fetched=1     hits=1 (2.5s) 
+  => unique=198 | core-relevant=27 | target=8 | TARGET MET | 23.9s
+  => outputs: results/key_openalex
+  Top 5:
+    [1] (22.3) OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concep (2022)
+    [2] (17.777) Beyond openness: inclusiveness and usability of Chinese scholarly data in OpenAlex (2026)
+    [3] (15.0) OpenAlex Snapshot (2024)
+    [4] (13.039) Creating a Visual Topic Map for Battery Researchers Using a Large Global Open Dataset (2023)
+    [5] (12.777) Ukrainian Databases as a Competitive Alternative to International Databases (2024)

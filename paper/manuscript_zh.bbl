@@ -1,0 +1,2689 @@
+\begin{thebibliography}{300}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[A et~al.(2025)A, A, and G]{ref145}
+Cheng A, Calhoun A, and Reedy G.
+\newblock {Artificial intelligence-assisted academic writing: recommendations
+  for ethical use.}
+\newblock \emph{Advances in simulation (London, England)}, 2025.
+\newblock \doi{10.1186/s41077-025-00350-6}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40251634/}.
+
+\bibitem[A and F(2023)]{ref289}
+Khader A and Ensan F.
+\newblock {Learning to rank query expansion terms for COVID-19 scholarly
+  search.}
+\newblock \emph{Journal of biomedical informatics}, 2023.
+\newblock \doi{10.1016/j.jbi.2023.104386}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/37178780/}.
+
+\bibitem[A et~al.(2023)A, Y, M, S, M, A, M, A, GA, and CM]{ref215}
+McGowan A, Gui Y, Dobbs M, Shuster S, Cotter M, Selloni A, Goodman M,
+  Srivastava A, Cecchi GA, and Corcoran CM.
+\newblock {ChatGPT and Bard exhibit spontaneous citation fabrication during
+  psychiatry literature search.}
+\newblock \emph{Psychiatry research}, 2023.
+\newblock \doi{10.1016/j.psychres.2023.115334}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/37499282/}.
+
+\bibitem[A and P(2026)]{ref085}
+Rahgozar A and Mortezaagha P.
+\newblock {An auditable pipeline for fuzzy full-text screening in systematic
+  reviews: integrating contrastive semantic highlighting and LLM judgment.}
+\newblock \emph{Artificial intelligence review}, 2026.
+\newblock \doi{10.1007/s10462-026-11599-2}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42687945/}.
+
+\bibitem[Adhikari and Agarwal(2024)]{ref181}
+Narayan~S. Adhikari and Shradha Agarwal.
+\newblock {A Comparative Study of PDF Parsing Tools Across Diverse Document
+  Categories}.
+\newblock \emph{arXiv}, 2024.
+\newblock \doi{10.48550/arxiv.2410.09871}.
+\newblock URL \url{http://arxiv.org/abs/2410.09871}.
+
+\bibitem[Agarwal et~al.(2024)Agarwal, Sahu, Puri, Laradji, Dvijotham, Stanley,
+  Charlin, and Pal]{ref140}
+Shubham Agarwal, Gaurav Sahu, Abhay Puri, I.~Laradji, K.~Dvijotham, Jason
+  Stanley, L.~Charlin, and C.~Pal.
+\newblock {LitLLMs, LLMs for Literature Review: Are we there yet?}
+\newblock \emph{Trans. Mach. Learn. Res.}, 2024.
+\newblock URL
+  \url{https://www.semanticscholar.org/paper/3bf29a0420b1042f5e0a319c27cb32d46d9cde3e}.
+
+\bibitem[Ahad et~al.(2024)Ahad, Sultan, Kaikobad, Rahman, Amin, Mohammed, and
+  Rahman]{ref092}
+Jawad~Ibn Ahad, Rafeed~Mohammad Sultan, Abraham Kaikobad, Fuad Rahman,
+  Mohammad~Ruhul Amin, Nabeel Mohammed, and Shafin Rahman.
+\newblock {Empowering Meta-Analysis: Leveraging Large Language Models for
+  Scientific Synthesis}.
+\newblock \emph{arXiv}, 2024.
+\newblock \doi{10.1109/bigdata62323.2024.10825310}.
+\newblock URL \url{http://arxiv.org/abs/2411.10878v1}.
+
+\bibitem[Ahmed and Afzal(2020)]{ref176}
+Muhammad~Waqas Ahmed and Muhammad~Tanvir Afzal.
+\newblock {FLAG-PDFe: Features Oriented Metadata Extraction Framework for
+  Scientific Publications}.
+\newblock \emph{IEEE Access}, 2020.
+\newblock \doi{10.1109/access.2020.2997907}.
+\newblock URL \url{https://doi.org/10.1109/access.2020.2997907}.
+
+\bibitem[Ajayi(2025)]{ref179}
+Kehinde Ajayi.
+\newblock {SCITEUQ: Toward Uncertainty-Aware Complex Scientific Table Data
+  Extraction and Understanding}.
+\newblock \emph{ODU Digital Commons (Old Dominion University)}, 2025.
+\newblock \doi{10.25777/wc7x-s023}.
+\newblock URL \url{https://digitalcommons.odu.edu/computerscience_etds/196}.
+
+\bibitem[Ajith et~al.(2024)Ajith, Xia, Chevalier, Goyal, Chen, and Gao]{ref110}
+Anirudh Ajith, Mengzhou Xia, Alexis Chevalier, Tanya Goyal, Danqi Chen, and
+  Tianyu Gao.
+\newblock {LitSearch: A Retrieval Benchmark for Scientific Literature Search}.
+\newblock \emph{Conference on Empirical Methods in Natural Language Processing
+  (EMNLP)}, 2024.
+\newblock \doi{10.18653/v1/2024.emnlp-main.840}.
+\newblock URL \url{https://doi.org/10.18653/v1/2024.emnlp-main.840}.
+
+\bibitem[Albert et~al.(2012)Albert, Holmes, Börner, and Conlon]{ref265}
+Paul~J. Albert, Kristi Holmes, Katy Börner, and MIke Conlon.
+\newblock {Research discovery through linked open data}.
+\newblock \emph{ACM/IEEE Joint Conference on Digital Libraries}, 2012.
+\newblock \doi{10.1145/2232817.2232926}.
+\newblock URL \url{https://doi.org/10.1145/2232817.2232926}.
+
+\bibitem[An(2026)]{ref154}
+Yuan An.
+\newblock {Orchestrating LLM Agents for Scientific Research: A Pilot Study of
+  Multiple Choice Question (MCQ) Generation and Evaluation}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2602.18891}.
+\newblock URL \url{http://arxiv.org/abs/2602.18891v2}.
+
+\bibitem[Asai et~al.(2024)Asai, He, Shao, Shi, Singh, Chang, Lo, Soldaini,
+  Feldman, D'arcy, et~al.]{ref108}
+Akari Asai, Jacqueline He, Rulin Shao, Weijia Shi, Amanpreet Singh, Joseph~Chee
+  Chang, Kyle Lo, Luca Soldaini, Sergey Feldman, Mike D'arcy, et~al.
+\newblock {OpenScholar: Synthesizing Scientific Literature with
+  Retrieval-augmented LMs}.
+\newblock \emph{arXiv}, 2024.
+\newblock URL \url{http://arxiv.org/abs/2411.14199v1}.
+
+\bibitem[Asai et~al.(2026)Asai, He, Shao, Shi, Singh, Chang, Lo, Soldaini,
+  Feldman, D'Arcy, et~al.]{ref106}
+Akari Asai, Jacqueline He, Rulin Shao, Weijia Shi, Amanpreet Singh, Joseph~Chee
+  Chang, Kyle Lo, Luca Soldaini, Sergey Feldman, Mike D'Arcy, et~al.
+\newblock {Synthesizing scientific literature with retrieval-augmented language
+  models}.
+\newblock \emph{Nature}, 2026.
+\newblock \doi{10.1038/s41586-025-10072-4}.
+\newblock URL \url{https://doi.org/10.1038/s41586-025-10072-4}.
+
+\bibitem[Asubiaro and Ajiferuke(2022)]{ref223}
+Toluwase~Victor Asubiaro and Isola Ajiferuke.
+\newblock {Semantic similarity-based credit attribution on citation paths: a
+  method for allocating residual citation to and investigating depth of
+  influence of scientific communications}.
+\newblock \emph{Scientometrics}, 2022.
+\newblock \doi{10.1007/s11192-022-04522-3}.
+\newblock URL \url{https://doi.org/10.1007/s11192-022-04522-3}.
+
+\bibitem[Auer et~al.(2024)Auer, Lysak, Nassar, Dolfi, Livathinos, Vagenas,
+  Berrospi, Omenetti, Lindlbauer, Dinkla, et~al.]{ref162}
+Christoph Auer, Maksym Lysak, Ahmed~Samy Nassar, Michele Dolfi, Nikolaos
+  Livathinos, Panos Vagenas, Cèsar Berrospi, Matteo Omenetti, Fabian
+  Lindlbauer, Kasper Dinkla, et~al.
+\newblock {Docling Technical Report}.
+\newblock \emph{arXiv}, 2024.
+\newblock \doi{10.48550/arxiv.2408.09869}.
+\newblock URL \url{http://arxiv.org/abs/2408.09869}.
+
+\bibitem[Azimjonov and Alikhanov(2018)]{ref291}
+Jahongir Azimjonov and Jumabek Alikhanov.
+\newblock {Rule Based Metadata Extraction Framework from Academic Articles}.
+\newblock \emph{arXiv}, 2018.
+\newblock \doi{10.48550/arxiv.1807.09009}.
+\newblock URL \url{http://arxiv.org/abs/1807.09009}.
+
+\bibitem[B(2026)]{ref217}
+Chaqour B.
+\newblock {Writing by proxy: Authentic authorship in the era of AI-powered
+  communication of scientific knowledge.}
+\newblock \emph{Journal of cell communication and signaling}, 2026.
+\newblock \doi{10.1002/ccs3.70120}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42891054/}.
+
+\bibitem[B and J(2025)]{ref149}
+Edelman B and Skolnick J.
+\newblock {Valsci: an open-source, self-hostable literature review utility for
+  automated large-batch scientific claim verification using large language
+  models.}
+\newblock \emph{BMC bioinformatics}, 2025.
+\newblock \doi{10.1186/s12859-025-06159-4}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40437377/}.
+
+\bibitem[B et~al.(2026)B, A, VU, and T]{ref076}
+Han B, Mathrani A, Wanniarachchi VU, and Susnjak T.
+\newblock {Evaluating prompting strategies and large language models in
+  systematic literature review screening: Relevance and task-stage
+  classification.}
+\newblock \emph{Research synthesis methods}, 2026.
+\newblock \doi{10.1017/rsm.2026.10110}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42895556/}.
+
+\bibitem[B et~al.(2025)B, E, T, K, E, A, A, L, A, S, et~al.]{ref061}
+Hu~B, Tomini E, Corrin T, Pussegoda K, Sandner E, Henriques A, Simniceanu A,
+  Fontana L, Wagner A, Brazeau S, et~al.
+\newblock {Enhancing Evidence Synthesis Efficiency: Leveraging Large Language
+  Models and Agentic Workflows for Optimized Literature Screening.}
+\newblock \emph{Cochrane evidence synthesis and methods}, 2025.
+\newblock \doi{10.1002/cesm.70042}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41127326/}.
+
+\bibitem[Badwaik et~al.(2026)Badwaik, Bode, Rajski, and Herten]{ref240}
+Jayesh Badwaik, Mathis Bode, Michal Rajski, and Andreas Herten.
+\newblock {exaCB: Reproducible Continuous Benchmark Collections at Scale
+  Leveraging an Incremental Approach}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2603.22251}.
+\newblock URL \url{http://arxiv.org/abs/2603.22251}.
+
+\bibitem[Baeza-Yates and Ribeiro-Neto(1999)]{ref193}
+Ricardo~A. Baeza-Yates and Berthier~A. Ribeiro-Neto.
+\newblock {Modern Information Retrieval}.
+\newblock \emph{Online}, 1999.
+\newblock URL
+  \url{https://bvbr.bib-bvb.de:443/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=013357044&sequence=000002&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA}.
+
+\bibitem[Barua(2024)]{ref300}
+Saikat Barua.
+\newblock {Exploring Autonomous Agents through the Lens of Large Language
+  Models: A Review}.
+\newblock \emph{arXiv}, 2024.
+\newblock \doi{10.48550/arxiv.2404.04442}.
+\newblock URL \url{http://arxiv.org/abs/2404.04442}.
+
+\bibitem[Bast and Korzen(2017)]{ref188}
+Hannah Bast and Claudius Korzen.
+\newblock {A Benchmark and Evaluation for Text Extraction from PDF}.
+\newblock \emph{ACM/IEEE Joint Conference on Digital Libraries}, 2017.
+\newblock \doi{10.1109/jcdl.2017.7991564}.
+\newblock URL \url{https://doi.org/10.1109/jcdl.2017.7991564}.
+
+\bibitem[Benjelloun et~al.(2026)Benjelloun, Bianco, Guyon, Khuong, Lebensold,
+  Lobentanzer, Oala, Rachmat, Ullah, Vahidi, et~al.]{ref275}
+Omar Benjelloun, Leonardo~Martins Bianco, Isabelle Guyon, Thanh Gia~Hieu
+  Khuong, Jonathan Lebensold, Sebastian Lobentanzer, Luis Oala, Benedictus~Kent
+  Rachmat, Ihsan Ullah, Peyman Vahidi, et~al.
+\newblock {Croissant Tasks: A Metadata Format for Reproducible Machine Learning
+  Evaluations}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2605.29786}.
+\newblock URL \url{https://arxiv.org/abs/2605.29786}.
+
+\bibitem[Birhanu et~al.(2026)Birhanu, Yavariabdi, Pakel, Yavariabdi, and
+  Aksoy]{ref277}
+Kidus~Mikael Birhanu, Amir Yavariabdi, Sahra~Nur Pakel, Begum~Karabatak
+  Yavariabdi, and Ersin Aksoy.
+\newblock {From PDF to Knowledge Node: A Dual-Prompting LLM Framework for
+  Bibliographic Metadata Extraction in Thyroid Research Documents}.
+\newblock \emph{IEEE International Conference on Big Data Analytics (ICBDA)},
+  2026.
+\newblock \doi{10.1109/icbda69616.2026.11762813}.
+\newblock URL \url{https://doi.org/10.1109/icbda69616.2026.11762813}.
+
+\bibitem[Bischof et~al.(2026)Bischof, Teijema, Westerbeek, Fragoulis, Kiltz,
+  Könemann, van~de Schoot, Smolen, Bösch, Burska, et~al.]{ref096}
+Lea Bischof, Jelle~Jasper Teijema, Emily Westerbeek, G.~Fragoulis, Uta Kiltz,
+  Lewin Könemann, Rens van~de Schoot, Josef~S Smolen, Philipp Bösch, Agata~N.
+  Burska, et~al.
+\newblock {AI-supported screening for systematic literature reviews informing
+  EULAR recommendations and points to consider}.
+\newblock \emph{Annals of the Rheumatic Diseases}, 2026.
+\newblock \doi{10.1016/j.ard.2026.09.021}.
+\newblock URL \url{https://doi.org/10.1016/j.ard.2026.09.021}.
+
+\bibitem[Blecher et~al.(2024)Blecher, Cucurull, Scialom, and Stojnic]{ref160}
+Lukas Blecher, Guillem Cucurull, Thomas Scialom, and Robert Stojnic.
+\newblock {Nougat: Neural Optical Understanding for Academic Documents}.
+\newblock \emph{International Conference on Learning Representations}, 2024.
+\newblock \doi{10.48550/arxiv.2308.13418}.
+\newblock URL
+  \url{https://proceedings.iclr.cc/paper_files/paper/2024/hash/a39a9aceda771cded859ae7560530e09-Abstract-Conference.html}.
+
+\bibitem[BN et~al.(2023)BN, AJE, and K]{ref146}
+Hryciw BN, Seely AJE, and Kyeremanteng K.
+\newblock {Guiding principles and proposed classification system for the
+  responsible adoption of artificial intelligence in scientific writing in
+  medicine.}
+\newblock \emph{Frontiers in artificial intelligence}, 2023.
+\newblock \doi{10.3389/frai.2023.1283353}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/38035200/}.
+
+\bibitem[Boesen et~al.(2025)Boesen, Düblin, Hemkens, Janiaud, and
+  Hirt]{ref039}
+Kim Boesen, Pascal Düblin, Lars~G. Hemkens, Perrine Janiaud, and Julian Hirt.
+\newblock {Machine-learning assisted screening for evidence synthesis:
+  Methodological case study of the ASReview tool}.
+\newblock \emph{Journal of Clinical and Translational Science}, 2025.
+\newblock \doi{10.1017/cts.2025.10173}.
+\newblock URL \url{https://doi.org/10.1017/cts.2025.10173}.
+
+\bibitem[Boetje and van~de Schoot(2024)]{ref037}
+Josien Boetje and Rens van~de Schoot.
+\newblock {The SAFE procedure: a practical stopping heuristic for active
+  learning-based screening in systematic reviews and meta-analyses}.
+\newblock \emph{Systematic Reviews}, 2024.
+\newblock \doi{10.1186/s13643-024-02502-7}.
+\newblock URL \url{https://doi.org/10.1186/s13643-024-02502-7}.
+
+\bibitem[Boiko et~al.(2023)Boiko, MacKnight, and Gomes]{ref137}
+Daniil~A. Boiko, Robert MacKnight, and Gabe Gomes.
+\newblock {Emergent autonomous scientific research capabilities of large
+  language models}.
+\newblock \emph{arXiv}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2304.05332v1}.
+
+\bibitem[Boudourides(2026)]{ref207}
+Moses~A. Boudourides.
+\newblock {Structural Hallucination in Large Language Models: A Network-Based
+  Evaluation of Knowledge Organization and Citation Integrity}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2603.01341}.
+\newblock URL \url{https://arxiv.org/abs/2603.01341}.
+
+\bibitem[Boukhers and Bouabdallah(2022)]{ref178}
+Zeyd Boukhers and Azeddine Bouabdallah.
+\newblock {Vision and natural language for metadata extraction from scientific
+  PDF documents: a multimodal approach}.
+\newblock \emph{ACM/IEEE Joint Conference on Digital Libraries}, 2022.
+\newblock \doi{10.1145/3529372.3533295}.
+\newblock URL \url{https://doi.org/10.1145/3529372.3533295}.
+
+\bibitem[Boukhers and Yang(2025)]{ref260}
+Zeyd Boukhers and Cong Yang.
+\newblock {Comparison of Feature Learning Methods for Metadata Extraction from
+  PDF Scholarly Documents}.
+\newblock \emph{arXiv}, 2025.
+\newblock URL \url{http://arxiv.org/abs/2501.05082v1}.
+
+\bibitem[Bölücü et~al.(2026)Bölücü, Yang, Timmer, Wan, Jin, Lee, Duenser,
+  and Irons]{ref283}
+Necva Bölücü, Huichen Yang, Roelien~C. Timmer, Stephen Wan, Brian Jin,
+  Changhyun Lee, Andreas Duenser, and Jessica~L. Irons.
+\newblock {Scientific Table Generation: Structured Information Extraction from
+  Scientific Literature}.
+\newblock \emph{Online}, 2026.
+\newblock \doi{10.18653/2026.wasp-1.25}.
+\newblock URL \url{https://doi.org/10.18653/2026.wasp-1.25}.
+
+\bibitem[Böschen(2021)]{ref256}
+Ingmar Böschen.
+\newblock {Software review: The JATSdecoder package-extract metadata, abstract
+  and sectioned text from NISO-JATS coded XML documents; Insights to PubMed
+  central's open access database}.
+\newblock \emph{Scientometrics}, 2021.
+\newblock \doi{10.1007/s11192-021-04162-z}.
+\newblock URL
+  \url{https://www.semanticscholar.org/paper/0e84667af0855b6c8ab6a8347a088dae1462b90f}.
+
+\bibitem[C et~al.(2026{\natexlab{a}})C, MB, W, G, MV, J, S, de-la Torre~A, V,
+  JS, et~al.]{ref059}
+Cifuentes-González C, Singer MB, Rojas-Carabali W, Mejía-Salgado G, Cicinelli
+  MV, Biswas J, Gangaputra S, de-la Torre~A, Gupta V, Pulido JS, et~al.
+\newblock {Transforming Systematic Reviews: Evaluating a Fine-Tuned Large
+  Language Model for Abstract Screening in Uveitis and Retinal Vasculitis:
+  Fine-Tuned LLM for Review Screening.}
+\newblock \emph{Ophthalmology science}, 2026{\natexlab{a}}.
+\newblock \doi{10.1016/j.xops.2026.101296}.
+\newblock URL \url{https://doi.org/10.1016/j.xops.2026.101296}.
+
+\bibitem[C et~al.(2026{\natexlab{b}})C, M, C, P, and J]{ref047}
+Forbes C, Carter M, Hudson C, Glasziou P, and Clark J.
+\newblock {MechaScreener: Large language model-based automated screening for
+  systematic reviews and research.}
+\newblock \emph{Research synthesis methods}, 2026{\natexlab{b}}.
+\newblock \doi{10.1017/rsm.2026.10124}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42876407/}.
+
+\bibitem[C et~al.(2026{\natexlab{c}})C, A, S, J, A, N, C, N, V, F,
+  et~al.]{ref051}
+Khouri C, Abbé A, Branchoux S, Cottin J, Dechartres A, Jacquet N, Labbé C,
+  Gatulle N, Montero V, Ramage F, et~al.
+\newblock {Artificial intelligence for systematic reviews and meta-analyses:
+  Recommendations for responsible and acceptable use.}
+\newblock \emph{Therapie}, 2026{\natexlab{c}}.
+\newblock \doi{10.1016/j.therap.2026.10.009}.
+\newblock URL \url{https://doi.org/10.1016/j.therap.2026.10.009}.
+
+\bibitem[C et~al.(2025)C, W, B, G, Z, and J]{ref068}
+Pan C, Lu~W, Chen B, Zhang G, Yang Z, and Hao J.
+\newblock {Automated Literature Screening for Hepatocellular Carcinoma
+  Treatment Through Integration of 3 Large Language Models: Methodological
+  Study.}
+\newblock \emph{JMIR medical informatics}, 2025.
+\newblock \doi{10.2196/76252}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40921065/}.
+
+\bibitem[C et~al.(2026{\natexlab{d}})C, ÉM, C, MS, E, B, F, G, M, SM,
+  et~al.]{ref087}
+Wessa C, Foley ÉM, Delli~Colli C, Simon MS, Litvinenko E, Vai B, Lamers F,
+  Lombardo G, Morrens M, Gold SM, et~al.
+\newblock {Accuracy and efficiency of a hybrid AI-human data extraction
+  workflow in meta-analysis: A large-scale validation within the ASPIRE study.}
+\newblock \emph{Research Synthesis Methods}, 2026{\natexlab{d}}.
+\newblock \doi{10.1017/rsm.2026.10133}.
+\newblock URL \url{https://doi.org/10.1017/rsm.2026.10133}.
+
+\bibitem[Campolongo et~al.(2026)Campolongo, Sokol, Downs, Glenne, Maurer,
+  Record, Rubenstein, Thompson, Laney, Lapp, et~al.]{ref246}
+Elizabeth~G. Campolongo, Eric~R. Sokol, Marty Downs, Gina Glenne, Gregory~E.
+  Maurer, Sydne Record, Dustin~R. Rubenstein, Matthew~J. Thompson, Christine
+  Laney, Hilmar Lapp, et~al.
+\newblock {From FAIR to AI-FAIR Metadata-First Infrastructure for AI-Enabled
+  Science}.
+\newblock \emph{arXiv}, 2026.
+\newblock URL \url{http://arxiv.org/abs/2611.03327v1}.
+
+\bibitem[Carpineto and Romano(2012)]{ref128}
+Claudio Carpineto and Giovanni Romano.
+\newblock {A Survey of Automatic Query Expansion in Information Retrieval}.
+\newblock \emph{ACM Computing Surveys}, 2012.
+\newblock \doi{10.1145/2071389.2071390}.
+\newblock URL \url{https://doi.org/10.1145/2071389.2071390}.
+
+\bibitem[Chandrasekaran et~al.(2017)Chandrasekaran, Jaidka, and Mayr]{ref262}
+Muthu~Kumar Chandrasekaran, Kokil Jaidka, and Philipp Mayr.
+\newblock {Joint Workshop on Bibliometric-enhanced Information Retrieval and
+  Natural Language Processing for Digital Libraries (BIRNDL 2017)}.
+\newblock \emph{arXiv}, 2017.
+\newblock URL \url{http://arxiv.org/abs/1706.02509v1}.
+
+\bibitem[Chen et~al.(2026{\natexlab{a}})Chen, Masuda, Hirakawa, Yamashita, and
+  Fujiyoshi]{ref296}
+Chenhao Chen, Taiga Masuda, Tsubasa Hirakawa, Takayoshi Yamashita, and
+  H.~Fujiyoshi.
+\newblock {A Modular Framework for Automated Hypothesis Validation and
+  Refinement in Scientific Research}.
+\newblock \emph{Inf.}, 2026{\natexlab{a}}.
+\newblock \doi{10.3390/info17030244}.
+\newblock URL
+  \url{https://www.semanticscholar.org/paper/3bfcf16679897eadf5daff26606f9eb25c5a05aa}.
+
+\bibitem[Chen et~al.(2026{\natexlab{b}})Chen, Liu, Li, and Tan]{ref189}
+Hua Chen, Jianwen Liu, Zeqin Li, and Yongjun Tan.
+\newblock {A Study on Text Extraction Methods for Scientific Literature
+  Integrating MonkeyOCR and BERT}.
+\newblock \emph{International Conference on Artificial Intelligence and Digital
+  Ethics (ICAIDE)}, 2026{\natexlab{b}}.
+\newblock \doi{10.1109/icaide69370.2026.11604550}.
+\newblock URL \url{https://doi.org/10.1109/icaide69370.2026.11604550}.
+
+\bibitem[Chen et~al.(2026{\natexlab{c}})Chen, Zhao, Zheng, Hou, and Xu]{ref124}
+Wei Chen, Lili Zhao, Zhi Zheng, HuiJun Hou, and Tong Xu.
+\newblock {STRIDE: Strategic Iterative Decision-Making for Retrieval-Augmented
+  Multi-Hop Question Answering}.
+\newblock \emph{International ACM SIGIR Conference on Research and Development
+  in Information Retrieval (SIGIR)}, 2026{\natexlab{c}}.
+\newblock \doi{10.1145/3805712.3809703}.
+\newblock URL \url{https://doi.org/10.1145/3805712.3809703}.
+
+\bibitem[Cheng et~al.(2024)Cheng, Zhang, Zhang, Meng, Hong, Li, Wang, Wang,
+  Yin, Zhao, et~al.]{ref299}
+Yuheng Cheng, Ceyao Zhang, Zhengwen Zhang, Xiangrui Meng, Sirui Hong, Wenhao
+  Li, Zihao Wang, Zekai Wang, Feng Yin, Junhua Zhao, et~al.
+\newblock {Exploring Large Language Model based Intelligent Agents:
+  Definitions, Methods, and Prospects}.
+\newblock \emph{arXiv}, 2024.
+\newblock URL \url{http://arxiv.org/abs/2401.03428v1}.
+
+\bibitem[Choi et~al.(2026)Choi, Swan, Kim, and Kim]{ref272}
+Jiae Choi, Heather Swan, Min~Jung Kim, and Hyun~Jung Kim.
+\newblock {Variability, algorithm conformance, and accuracy of large language
+  model-based tools for risk-of-bias (RoB 2.0) assessment of randomized trials:
+  a pilot study}.
+\newblock \emph{Journal of Evidence-Based Practice}, 2026.
+\newblock \doi{10.63528/jebp.2026.00011}.
+\newblock URL \url{https://doi.org/10.63528/jebp.2026.00011}.
+
+\bibitem[Chowa et~al.(2026)Chowa, Alvi, Rahman, Rahman, Raiaan, Islam, Hussain,
+  and Azam]{ref157}
+Sadia~Sultana Chowa, Riasad Alvi, Subhey~Sadi Rahman, Md.~Abdur Rahman,
+  Mohaimenul Azam~Khan Raiaan, Md~Rafiqul Islam, Mukhtar Hussain, and Sami
+  Azam.
+\newblock {From language to action: a review of large language models as
+  autonomous agents and tool users}.
+\newblock \emph{Artificial Intelligence Review}, 2026.
+\newblock \doi{10.1007/s10462-025-11471-9}.
+\newblock URL \url{https://doi.org/10.1007/s10462-025-11471-9}.
+
+\bibitem[Clissa et~al.(2026)Clissa, Plini, and Bonacorsi]{ref242}
+Luca Clissa, Leonardo Plini, and Daniele Bonacorsi.
+\newblock {MLOps for Scientific Applications: Building Reliable, Reproducible,
+  and Transparent AI Workflows}.
+\newblock \emph{International Symposium on Grids and Clouds (ISGC)}, 2026.
+\newblock \doi{10.22323/1.523.0025}.
+\newblock URL \url{https://doi.org/10.22323/1.523.0025}.
+
+\bibitem[Costa et~al.(2025)Costa, Barbosa, and Cunha]{ref234}
+Lázaro Costa, Susana Barbosa, and Jácome Cunha.
+\newblock {A Dataset For Computational Reproducibility}.
+\newblock \emph{arXiv}, 2025.
+\newblock URL \url{http://arxiv.org/abs/2504.08684v1}.
+
+\bibitem[Crick et~al.(2017)Crick, Hall, and Ishtiaq]{ref230}
+Tom Crick, Benjamin~A. Hall, and Samin~S. Ishtiaq.
+\newblock {Reproducibility in Research: Systems, Infrastructure, Culture}.
+\newblock \emph{Journal of Open Research Software}, 2017.
+\newblock \doi{10.5334/jors.73}.
+\newblock URL \url{https://doi.org/10.5334/jors.73}.
+
+\bibitem[D et~al.(2026)D, J, K, Z, W, J, S, S, P, Z, et~al.]{ref132}
+Bu~D, Sun J, Li~K, He~Z, Huang W, Hu~J, Zhang S, Lei S, Huo P, Wang Z, et~al.
+\newblock {Empowering AI data scientists using a multi-agent LLM framework with
+  self-evolving capabilities for autonomous, tool-aware biomedical data
+  analyses.}
+\newblock \emph{Nature biomedical engineering}, 2026.
+\newblock \doi{10.1038/s41551-026-01634-6}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41912700/}.
+
+\bibitem[D et~al.(2025{\natexlab{a}})D, K, J, O, and T]{ref007}
+Holst D, Moenck K, Koch J, Schmedemann O, and Schüppstuhl T.
+\newblock {Transparent Reporting of AI in Systematic Literature Reviews:
+  Development of the PRISMA-trAIce Checklist.}
+\newblock \emph{JMIR AI}, 2025{\natexlab{a}}.
+\newblock \doi{10.2196/80247}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41370833/}.
+
+\bibitem[D et~al.(2025{\natexlab{b}})D, N, V, A, and LA]{ref048}
+Scherbakov D, Hubig N, Jansari V, Bakumenko A, and Lenert LA.
+\newblock {The emergence of large language models as tools in literature
+  reviews: a large language model-assisted systematic review.}
+\newblock \emph{Journal of the American Medical Informatics Association :
+  JAMIA}, 2025{\natexlab{b}}.
+\newblock \doi{10.1093/jamia/ocaf063}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40332983/}.
+
+\bibitem[DA et~al.(2025)DA, SE, BE, and MH]{ref035}
+Forero DA, Abreu SE, Tovar BE, and Oermann MH.
+\newblock {Automated analyses of risk of bias and critical appraisal of
+  systematic reviews (ROBIS and AMSTAR 2): a comparison of the performance of 4
+  large language models.}
+\newblock \emph{Journal of the American Medical Informatics Association :
+  JAMIA}, 2025.
+\newblock \doi{10.1093/jamia/ocaf117}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40680299/}.
+
+\bibitem[Dai et~al.(2025)Dai, Wang, Shen, Ji, Li, Wang, and Pu]{ref062}
+Zhang-Yi Dai, Fuqiang Wang, Cheng Shen, Yan-Li Ji, Zhi-Yang Li, Yun Wang, and
+  Qiang Pu.
+\newblock {Accuracy of Large Language Models for Literature Screening in
+  Thoracic Surgery: Diagnostic Study}.
+\newblock \emph{Journal of Medical Internet Research}, 2025.
+\newblock \doi{10.2196/67488}.
+\newblock URL \url{https://doi.org/10.2196/67488}.
+
+\bibitem[de~Oliveira et~al.(2026)de~Oliveira, Mello, Scandolara, Celuppi,
+  Rampinelli, Wazlawick, and Dalmarco]{ref040}
+Júlia Meller~Dias de~Oliveira, Arthur~Thives Mello, Daniel~Henrique
+  Scandolara, Ianka~Cristina Celuppi, Vanessa Pereira~Corrêa Rampinelli,
+  Raul~Sidnei Wazlawick, and Eduardo~Monguilhott Dalmarco.
+\newblock {Optimising screening efficiency in evidence synthesis on health
+  Technology: A simulation study using ASReview}.
+\newblock \emph{International Journal of Medical Informatics}, 2026.
+\newblock \doi{10.1016/j.ijmedinf.2026.106516}.
+\newblock URL \url{https://doi.org/10.1016/j.ijmedinf.2026.106516}.
+
+\bibitem[DM et~al.(2026)DM, A, and AB]{ref058}
+Dávila-García DM, Gilbert A, and Wilcox AB.
+\newblock {Lightweight open-source reasoning large language model for evidence
+  synthesis screening.}
+\newblock \emph{JAMIA open}, 2026.
+\newblock \doi{10.1093/jamiaopen/ooag210}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42920447/}.
+
+\bibitem[Dobbins et~al.(2025)Dobbins, Xiong, Lan, and Yetisgen]{ref233}
+Nic Dobbins, Christelle Xiong, Kristine Lan, and Meliha Yetisgen.
+\newblock {Large Language Model-Based Agents for Automated Research
+  Reproducibility: An Exploratory Study in Alzheimer's Disease}.
+\newblock \emph{arXiv}, 2025.
+\newblock URL \url{http://arxiv.org/abs/2505.23852v1}.
+
+\bibitem[Druskat et~al.(2022)Druskat, Bertuch, Juckeland, Knodel, and
+  Schlauch]{ref287}
+Stephan Druskat, Oliver Bertuch, Guido Juckeland, Oliver Knodel, and Tobias
+  Schlauch.
+\newblock {Software publications with rich metadata: state of the art,
+  automated workflows and HERMES concept}.
+\newblock \emph{elib (German Aerospace Center)}, 2022.
+\newblock \doi{10.48550/arxiv.2201.09015}.
+\newblock URL \url{https://elib.dlr.de/190854/}.
+
+\bibitem[E et~al.(2024)E, M, J, YJ, M, and C]{ref069}
+Guo E, Gupta M, Deng J, Park YJ, Paget M, and Naugler C.
+\newblock {Automated Paper Screening for Clinical Reviews Using Large Language
+  Models: Data Analysis Study.}
+\newblock \emph{Journal of medical Internet research}, 2024.
+\newblock \doi{10.2196/48996}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/38214966/}.
+
+\bibitem[F et~al.(2026)F, M, and C]{ref045}
+Hilkenmeier F, Stoltenberg M, and Stierle C.
+\newblock {Using full agreement across multiple large language models for
+  title-and-abstract screening in systematic reviews: a proof-of-concept.}
+\newblock \emph{Systematic reviews}, 2026.
+\newblock \doi{10.1186/s13643-026-03228-4}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42286747/}.
+
+\bibitem[F and F(2026)]{ref212}
+Mohammadkhani F and Danesh F.
+\newblock {From assistance to accountability: a systematic scoping review of
+  LLMs in responsible scholarly review, research integrity, and
+  scientometrics.}
+\newblock \emph{Research integrity and peer review}, 2026.
+\newblock \doi{10.1186/s41073-026-00239-6}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42972447/}.
+
+\bibitem[Faizan and Alharthi(2026)]{ref238}
+Mohammad Faizan and Dalal Alharthi.
+\newblock {ProvenAI: Provenance-Native Traces of Evidence in Generated
+  Answers}.
+\newblock \emph{arXiv}, 2026.
+\newblock URL \url{http://arxiv.org/abs/2606.26449v1}.
+
+\bibitem[Feng et~al.(2022)Feng, Liang, Zhang, Chen, Wang, Huang, Sun, Liu, Zhu,
+  and Pan]{ref044}
+Yunying Feng, Siyu Liang, Yuelun Zhang, Shi Chen, Qing Wang, Tianze Huang, Feng
+  Sun, Xiaoqing Liu, Huijuan Zhu, and Hui Pan.
+\newblock {Automated medical literature screening using artificial
+  intelligence: a systematic review and meta-analysis}.
+\newblock \emph{Journal of the American Medical Informatics Association}, 2022.
+\newblock \doi{10.1093/jamia/ocac066}.
+\newblock URL \url{https://doi.org/10.1093/jamia/ocac066}.
+
+\bibitem[Feng et~al.(2024)Feng, Feng, Zhao, Yang, and Qin]{ref199}
+Zhangyin Feng, Xiaocheng Feng, Dezhi Zhao, Maojin Yang, and Bing Qin.
+\newblock {Retrieval-Generation Synergy Augmented Large Language Models}.
+\newblock \emph{IEEE International Conference on Acoustics Speech and Signal
+  Processing}, 2024.
+\newblock \doi{10.1109/icassp48485.2024.10448015}.
+\newblock URL \url{https://doi.org/10.1109/icassp48485.2024.10448015}.
+
+\bibitem[Fok et~al.(2023)Fok, Chang, August, Zhang, and Weld]{ref113}
+Raymond Fok, Joseph~Chee Chang, Tal August, Amy~X. Zhang, and Daniel~S. Weld.
+\newblock {Qlarify: Recursively Expandable Abstracts for Dynamic Information
+  Retrieval over Scientific Papers}.
+\newblock \emph{ACM Symposium on User Interface Software and Technology}, 2023.
+\newblock \doi{10.1145/3654777.3676397}.
+\newblock URL
+  \url{https://www.semanticscholar.org/paper/43e87bbe3c42c79678ac12f73833f0eb3e008a44}.
+
+\bibitem[for Computational Linguistics~2025 et~al.(2025)for Computational
+  Linguistics~2025, Alyafeai, Ghanem, and Saeed]{ref259}
+Association for Computational Linguistics~2025, Zaid Alyafeai, Bernard Ghanem,
+  and Maged Saeed.
+\newblock {MOLE: Metadata Extraction and Validation in Scientific Papers Using
+  LLMs}.
+\newblock \emph{Findings of the Association for Computational Linguistics:
+  EMNLP (Findings of EMNLP)}, 2025.
+\newblock \doi{10.18653/v1/2025.findings-emnlp.655}.
+\newblock URL \url{https://doi.org/10.18653/v1/2025.findings-emnlp.655}.
+
+\bibitem[for Computational Linguistics~2026 et~al.(2026{\natexlab{a}})for
+  Computational Linguistics~2026, Cohan, Ding, Hu, Patwardhan, and
+  Zhao]{ref111}
+Association for Computational Linguistics~2026, Arman Cohan, Hang Ding,
+  Tiansheng Hu, Manasi~S. Patwardhan, and Yilun Zhao.
+\newblock {SciRAG: Adaptive, Citation-Aware, and Outline-Guided Retrieval and
+  Synthesis for Scientific Literature}.
+\newblock \emph{Conference of the European Chapter of the Association for
+  Computational Linguistics}, 2026{\natexlab{a}}.
+\newblock \doi{10.18653/v1/2026.eacl-long.303}.
+\newblock URL \url{https://doi.org/10.18653/v1/2026.eacl-long.303}.
+
+\bibitem[for Computational Linguistics~2026 et~al.(2026{\natexlab{b}})for
+  Computational Linguistics~2026, Guo, Li, Li, Ravi, Roth, Sheng, Wang, and
+  Wang]{ref125}
+Association for Computational Linguistics~2026, Mengqing Guo, X~Q Li, Chenyang
+  Li, Sujith Ravi, Dan Roth, Tao Sheng, Rongguang Wang, and Yuying Wang.
+\newblock {PAR2-RAG: Planned Active Retrieval and Reasoning for Multi-Hop
+  Question Answering}.
+\newblock \emph{Proceedings of the conference - Association for Computational
+  Linguistics. Meeting}, 2026{\natexlab{b}}.
+\newblock \doi{10.18653/v1/2026.acl-industry.118}.
+\newblock URL \url{https://doi.org/10.18653/v1/2026.acl-industry.118}.
+
+\bibitem[Fu et~al.(2026)Fu, Wang, Xu, Liu, Tang, Wu, Ma, and Fong]{ref126}
+Rong Fu, Yemin Wang, Tianxiang Xu, Yongtai Liu, Weizhi Tang, Wangyu Wu, Xiaowen
+  Ma, and Simon~James Fong.
+\newblock {S-Path-RAG: Semantic-Aware Shortest-Path Retrieval Augmented
+  Generation for Multi-Hop Knowledge Graph Question Answering}.
+\newblock \emph{International World Wide Web Conference (WWW)}, 2026.
+\newblock \doi{10.1145/3774904.3792459}.
+\newblock URL \url{https://doi.org/10.1145/3774904.3792459}.
+
+\bibitem[Futrelle et~al.(2003)Futrelle, Shao, Cieslik, and Grimes]{ref183}
+Robert~P. Futrelle, Mingyan Shao, C.~Cieslik, and A.E. Grimes.
+\newblock {Extraction,layout analysis and classification of diagrams in PDF
+  documents}.
+\newblock \emph{IAPR International Conference on Document Analysis and
+  Recognition (ICDAR)}, 2003.
+\newblock \doi{10.1109/icdar.2003.1227811}.
+\newblock URL \url{https://doi.org/10.1109/icdar.2003.1227811}.
+
+\bibitem[Fütterer et~al.(2026)Fütterer, König, Campos, Scherer, Zitzmann,
+  and Hecht]{ref038}
+Tim Fütterer, Lars König, Diego Campos, Ronny Scherer, Steffen Zitzmann, and
+  Martin Hecht.
+\newblock {Fast-Track Your Abstract Screening: Mastering ASReview for
+  Accelerating Abstract Screening and Evaluating Decisions From
+  Automatic-Screening Methods}.
+\newblock \emph{Advances in Methods and Practices in Psychological Science},
+  2026.
+\newblock \doi{10.1177/25152459261442150}.
+\newblock URL \url{https://doi.org/10.1177/25152459261442150}.
+
+\bibitem[Gaddipati et~al.(2026)Gaddipati, Muhammed, Keya, Rabby, and
+  Auer]{ref142}
+Sasi~Kiran Gaddipati, Diyana Muhammed, Farhana Keya, Gollam Rabby, and Sören
+  Auer.
+\newblock {MLReplicate: Benchmarking Autonomous Research Systems for Machine
+  Learning Reproducibility}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2605.16616}.
+\newblock URL \url{https://arxiv.org/abs/2605.16616}.
+
+\bibitem[Galli et~al.(2025)Galli, Gavrilova, and Calciolari]{ref104}
+Carlo Galli, Anna~Viktorovna Gavrilova, and Elena Calciolari.
+\newblock {Large Language Models in Systematic Review Screening: Opportunities,
+  Challenges, and Methodological Considerations}.
+\newblock \emph{Information}, 2025.
+\newblock \doi{10.3390/info16050378}.
+\newblock URL \url{https://doi.org/10.3390/info16050378}.
+
+\bibitem[Gavgani et~al.(2026)Gavgani, Oskouei, Bazdar, and Oghbatalab]{ref249}
+Vahideh~Zarea Gavgani, Mina~Mahami Oskouei, Sara Bazdar, and Mina Oghbatalab.
+\newblock {Optimizing scholarly literature search: a comparative study of
+  relevance and evidence quality across AI-powered, semantic, and traditional
+  search engines}.
+\newblock \emph{Information Discovery and Delivery}, 2026.
+\newblock \doi{10.1108/idd-02-2026-0049}.
+\newblock URL \url{https://doi.org/10.1108/idd-02-2026-0049}.
+
+\bibitem[Gemelli et~al.(2022)Gemelli, Vivoli, and Marinai]{ref171}
+Andrea Gemelli, Emanuele Vivoli, and Simone Marinai.
+\newblock {Graph Neural Networks and Representation Embedding for Table
+  Extraction in PDF Documents}.
+\newblock \emph{Proceedings - International Conference on Pattern
+  Recognition/Proceedings/International Conference on Pattern Recognition},
+  2022.
+\newblock \doi{10.1109/icpr56361.2022.9956590}.
+\newblock URL \url{https://doi.org/10.1109/icpr56361.2022.9956590}.
+
+\bibitem[Geng et~al.(2025)Geng, Chen, Arumugam, and Griffiths]{ref151}
+Jiayi Geng, Howard Chen, Dilip Arumugam, and Thomas~L. Griffiths.
+\newblock {Are Large Language Models Reliable AI Scientists? Assessing
+  Reverse-Engineering of Black-Box Systems}.
+\newblock \emph{arXiv}, 2025.
+\newblock URL \url{http://arxiv.org/abs/2505.17968v1}.
+
+\bibitem[GH et~al.(2008)GH, AD, GE, R, Y, P, HJ, and Group]{ref012}
+Guyatt GH, Oxman AD, Vist GE, Kunz R, Falck-Ytter Y, Alonso-Coello P,
+  Schünemann HJ, and GRADE~Working Group.
+\newblock {GRADE: an emerging consensus on rating quality of evidence and
+  strength of recommendations}.
+\newblock \emph{BMJ}, 2008.
+\newblock \doi{10.1136/bmj.39489.470347.ad}.
+\newblock URL \url{https://doi.org/10.1136/bmj.39489.470347.ad}.
+
+\bibitem[Giannakis et~al.(2026)Giannakis, Memtsoudis, Liu, Soffin, Rowe,
+  Hargett, Poeran, and Cozowicz]{ref075}
+Periklis~E. Giannakis, Stavros~G. Memtsoudis, Jiabin Liu, Ellen~M. Soffin,
+  Juliet Rowe, Mary~J. Hargett, Jashvant~V. Poeran, and Crispiana Cozowicz.
+\newblock {Artificial intelligence assistance (ASReview Lab) reduces screening
+  workload but its practical impact remains uncertain: a post hoc analysis of a
+  regional anesthesia systematic review}.
+\newblock \emph{Regional Anesthesia \& Pain Medicine}, 2026.
+\newblock \doi{10.1136/rapm-2025-107451}.
+\newblock URL \url{https://doi.org/10.1136/rapm-2025-107451}.
+
+\bibitem[Giglou et~al.(2024)Giglou, D'Souza, and Auer]{ref119}
+Hamed~Babaei Giglou, Jennifer D'Souza, and Sören Auer.
+\newblock {LLMs4Synthesis: Leveraging Large Language Models for Scientific
+  Synthesis}.
+\newblock \emph{ACM/IEEE Joint Conference on Digital Libraries}, 2024.
+\newblock \doi{10.1145/3677389.3702565}.
+\newblock URL \url{https://doi.org/10.1145/3677389.3702565}.
+
+\bibitem[Glänzel(2014)]{ref255}
+Wolfgang Glänzel.
+\newblock {Bibliometrics-aided retrieval: where information retrieval meets
+  scientometrics}.
+\newblock \emph{Scientometrics}, 2014.
+\newblock \doi{10.1007/s11192-014-1480-7}.
+\newblock URL \url{https://doi.org/10.1007/s11192-014-1480-7}.
+
+\bibitem[GP et~al.(2024)GP, J, A, IJ, EM, TA, and BC]{ref250}
+Adam GP, DeYoung J, Paul A, Saldanha IJ, Balk EM, Trikalinos TA, and Wallace
+  BC.
+\newblock {Literature search sandbox : a large language model that generates
+  search queries for systematic reviews.}
+\newblock \emph{JAMIA open}, 2024.
+\newblock \doi{10.1093/jamiaopen/ooae098}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/39323560/}.
+
+\bibitem[Group et~al.(2015)Group, Moher, Shamseer, Clarke, Ghersi, Liberati,
+  Petticrew, Shekelle, and Stewart]{ref005}
+PRISMA-P Group, David Moher, Larissa Shamseer, Mike~J Clarke, Davina Ghersi,
+  Alessandro Liberati, Mark~Patrick Petticrew, Paul~G Shekelle, and Lesley~A.
+  Stewart.
+\newblock {Preferred reporting items for systematic review and meta-analysis
+  protocols (PRISMA-P) 2015 statement}.
+\newblock \emph{Systematic Reviews}, 2015.
+\newblock \doi{10.1186/2046-4053-4-1}.
+\newblock URL \url{https://doi.org/10.1186/2046-4053-4-1}.
+
+\bibitem[Grumezescu(2026)]{ref220}
+Alexandru~Mihai Grumezescu.
+\newblock {Indexed, Ranked, Accused: Why Bibliometric Status Is Not a
+  Certificate of Integrity in the Age of AI-Hallucinated Citations}.
+\newblock \emph{Biointerface Research in Applied Chemistry}, 2026.
+\newblock \doi{10.33263/briac164.101}.
+\newblock URL \url{https://doi.org/10.33263/briac164.101}.
+
+\bibitem[Guo and Jin(2011)]{ref290}
+Zhi-Xin Guo and Hai Jin.
+\newblock {Reference Metadata Extraction from Scientific Papers}.
+\newblock \emph{International Conference on Parallel and Distributed Computing,
+  Applications and Technologies (PDCAT)}, 2011.
+\newblock \doi{10.1109/pdcat.2011.72}.
+\newblock URL \url{https://doi.org/10.1109/pdcat.2011.72}.
+
+\bibitem[Horn and Keuper(2026)]{ref174}
+Pius Horn and Janis Keuper.
+\newblock {Benchmarking Document Parsers on Mathematical Formula Extraction
+  from PDFs}.
+\newblock \emph{Lecture Notes in Computer Science}, 2026.
+\newblock \doi{10.1007/978-3-032-31583-0_7}.
+\newblock URL \url{https://doi.org/10.1007/978-3-032-31583-0_7}.
+
+\bibitem[Hounsri and Garijo(2025)]{ref247}
+Anas~El Hounsri and Daniel Garijo.
+\newblock {Good practice versus reality: A landscape analysis of Research
+  Software metadata adoption in European Open Science Clusters}.
+\newblock \emph{International Conference on Mining Software Repositories
+  (MSR)}, 2025.
+\newblock \doi{10.1109/msr66628.2025.00028}.
+\newblock URL \url{https://doi.org/10.1109/msr66628.2025.00028}.
+
+\bibitem[Huang and Lin(2026)]{ref101}
+Yen-Hsun Huang and Yu-Shiou Lin.
+\newblock {LUMEN: Cost-Transparent Multi-Agent Pipeline for Automated
+  Systematic Review and Meta-Analysis}.
+\newblock \emph{arXiv}, 2026.
+\newblock URL \url{http://arxiv.org/abs/2606.28362v1}.
+
+\bibitem[I and AS(2015)]{ref264}
+Yoo I and Mosa AS.
+\newblock {Analysis of PubMed User Sessions Using a Full-Day PubMed Query Log:
+  A Comparison of Experienced and Nonexperienced PubMed Users.}
+\newblock \emph{JMIR medical informatics}, 2015.
+\newblock \doi{10.2196/medinform.3740}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/26139516/}.
+
+\bibitem[Iaquinta and Fouilloux(2025)]{ref232}
+Jean Iaquinta and Anne Fouilloux.
+\newblock {Unlocking the Potential of Containers in Scientific Computing to
+  Achieve Bitwise Reproducibility, Portability and Performance}.
+\newblock \emph{Communications in Computer and Information Science}, 2025.
+\newblock \doi{10.1007/978-3-031-86240-3_4}.
+\newblock URL \url{https://doi.org/10.1007/978-3-031-86240-3_4}.
+
+\bibitem[Inau et~al.(2021)Inau, Sack, Waltemath, and Zeleke]{ref023}
+Esther~Thea Inau, Jean Sack, Dagmar Waltemath, and Atinkut~Alamirrew Zeleke.
+\newblock {Initiatives, Concepts, and Implementation Practices of FAIR
+  (Findable, Accessible, Interoperable, and Reusable) Data Principles in Health
+  Data Stewardship Practice: Protocol for a Scoping Review}.
+\newblock \emph{JMIR Research Protocols}, 2021.
+\newblock \doi{10.2196/22505}.
+\newblock URL \url{https://doi.org/10.2196/22505}.
+
+\bibitem[Izacard et~al.(2022)Izacard, Caron, Hosseini, Riedel, Bojanowski,
+  Joulin, and Édouard Grave]{ref194}
+Gautier Izacard, Mathilde Caron, Lucas Hosseini, Sebastian Riedel, Piotr
+  Bojanowski, Armand Joulin, and Édouard Grave.
+\newblock {Unsupervised Dense Information Retrieval with Contrastive Learning}.
+\newblock \emph{Transactions on machine learning research}, 2022.
+\newblock \doi{10.48550/arxiv.2112.09118}.
+\newblock URL \url{https://openreview.net/forum?id=jKN1pXi7b0}.
+
+\bibitem[J et~al.(2025{\natexlab{a}})J, H, W, D, C, M, J, J, B, J,
+  et~al.]{ref273}
+Huang J, Lai H, Zhao W, Xia D, Bai C, Sun M, Liu J, Liu J, Pan B, Tian J,
+  et~al.
+\newblock {Large Language Model-Assisted Risk-of-Bias Assessment in Randomized
+  Controlled Trials Using the Revised Risk-of-Bias Tool: Evaluation Study.}
+\newblock \emph{Journal of medical Internet research}, 2025{\natexlab{a}}.
+\newblock \doi{10.2196/70450}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40554779/}.
+
+\bibitem[J et~al.(2026)J, H, and H]{ref079}
+Ikeguchi J, Ueshima H, and Tamura H.
+\newblock {Exploratory Evaluation of Large Language Models for Reducing
+  Language Bias in Systematic Review Screening.}
+\newblock \emph{Studies in health technology and informatics}, 2026.
+\newblock \doi{10.3233/shti260813}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42393975/}.
+
+\bibitem[J et~al.(2025{\natexlab{b}})J, HK, Z, C, C, and M]{ref214}
+Linardon J, Jarman HK, McClure Z, Anderson C, Liu C, and Messer M.
+\newblock {Influence of Topic Familiarity and Prompt Specificity on Citation
+  Fabrication in Mental Health Research Using Large Language Models:
+  Experimental Study.}
+\newblock \emph{JMIR mental health}, 2025{\natexlab{b}}.
+\newblock \doi{10.2196/80371}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41223407/}.
+
+\bibitem[JAC et~al.(2019)JAC, J, MJ, RG, NS, I, CJ, HY, MS, SM, et~al.]{ref013}
+Sterne JAC, Savović J, Page MJ, Elbers RG, Blencowe NS, Boutron I, Cates CJ,
+  Cheng HY, Corbett MS, Eldridge SM, et~al.
+\newblock {RoB 2: a revised tool for assessing risk of bias in randomised
+  trials.}
+\newblock \emph{BMJ (Clinical research ed.)}, 2019.
+\newblock \doi{10.1136/bmj.l4898}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/31462531/}.
+
+\bibitem[Jeong et~al.(2024)Jeong, Baek, Cho, Hwang, and Park]{ref121}
+Soyeong Jeong, Jinheon Baek, Sukmin Cho, Sung~Ju Hwang, and Jong Park.
+\newblock {Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language
+  Models through Question Complexity}.
+\newblock \emph{Conference of the North American Chapter of the Association for
+  Computational Linguistics: Human Language Technologies (NAACL-HLT)}, 2024.
+\newblock \doi{10.18653/v1/2024.naacl-long.389}.
+\newblock URL \url{https://doi.org/10.18653/v1/2024.naacl-long.389}.
+
+\bibitem[JF and D(2025)]{ref270}
+Cohen JF and Moher D.
+\newblock {Generative artificial intelligence and academic writing: friend or
+  foe?}
+\newblock \emph{Journal of clinical epidemiology}, 2025.
+\newblock \doi{10.1016/j.jclinepi.2024.111646}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/39706536/}.
+
+\bibitem[JH(2026)]{ref147}
+Yoo JH.
+\newblock {Comprehensive Consideration of Ethics in AI-assisted Scientific
+  Writing and Peer Review.}
+\newblock \emph{Journal of Korean medical science}, 2026.
+\newblock \doi{10.3346/jkms.2026.41.e281}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42521268/}.
+
+\bibitem[Jiang et~al.(2025)Jiang, Sun, Liang, and Zhang]{ref123}
+Zhouyu Jiang, Mengshu Sun, Lei Liang, and Zhiqiang Zhang.
+\newblock {Retrieve, Summarize, Plan: Advancing Multi-hop Question Answering
+  with an Iterative Approach}.
+\newblock \emph{International World Wide Web Conference (WWW)}, 2025.
+\newblock \doi{10.1145/3701716.3716889}.
+\newblock URL \url{https://doi.org/10.1145/3701716.3716889}.
+
+\bibitem[Jordehi et~al.(2026)Jordehi, Fallah, Nikmard, Heyran, and
+  Mirroshandel]{ref294}
+Arash~Yousefi Jordehi, Reza Fallah, Ebrahim Nikmard, Mahsa Hosseini~Khasheh
+  Heyran, and Seyed~Abolghasem Mirroshandel.
+\newblock {A multilingual annotated dataset for metadata extraction from
+  Persian, Arabic and English scientific articles: header and reference section
+  annotations}.
+\newblock \emph{Data in Brief}, 2026.
+\newblock \doi{10.1016/j.dib.2026.113275}.
+\newblock URL \url{https://doi.org/10.1016/j.dib.2026.113275}.
+
+\bibitem[Joshi et~al.(2023)Joshi, Symeonidou, Danish, and Hermsen]{ref276}
+Bikash Joshi, Anthi Symeonidou, Syed~Mazin Danish, and Floris Hermsen.
+\newblock {An End-to-End Pipeline for Bibliography Extraction from Scientific
+  Articles}.
+\newblock \emph{Workshop on Information Extraction from Scientific Publications
+  (WIESP)}, 2023.
+\newblock \doi{10.18653/v1/2023.wiesp-1.12}.
+\newblock URL \url{https://doi.org/10.18653/v1/2023.wiesp-1.12}.
+
+\bibitem[K et~al.(2024{\natexlab{a}})K, T, Y, T, M, and Y]{ref086}
+Matsui K, Utsumi T, Aoki Y, Maruki T, Takeshima M, and Takaesu Y.
+\newblock {Human-Comparable Sensitivity of Large Language Models in Identifying
+  Eligible Studies Through Title and Abstract Screening: 3-Layer Strategy Using
+  GPT-3.5 and GPT-4 for Systematic Reviews.}
+\newblock \emph{Journal of medical Internet research}, 2024{\natexlab{a}}.
+\newblock \doi{10.2196/52758}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/39151163/}.
+
+\bibitem[K et~al.(2024{\natexlab{b}})K, ZA, PL, SY, V, and RW]{ref239}
+Tao K, Osman ZA, Tzou PL, Rhee SY, Ahluwalia V, and Shafer RW.
+\newblock {GPT-4 performance on querying scientific publications:
+  reproducibility, accuracy, and impact of an instruction sheet.}
+\newblock \emph{BMC medical research methodology}, 2024{\natexlab{b}}.
+\newblock \doi{10.1186/s12874-024-02253-y}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/38918736/}.
+
+\bibitem[Kadam(2026)]{ref269}
+Sharad Kadam.
+\newblock {Evaluating the Performance of Large Language Models in Academic
+  Writing Tasks}.
+\newblock \emph{Dandao Xuebao/Journal of Ballistics}, 2026.
+\newblock \doi{10.52783/dxjb.v38.348}.
+\newblock URL \url{https://doi.org/10.52783/dxjb.v38.348}.
+
+\bibitem[Katz et~al.(2019)Katz, Bouquin, Hong, Hausman, Jones, Chivvis, Clark,
+  Crosas, Druskat, Fenner, et~al.]{ref025}
+Daniel~S. Katz, Daina~R. Bouquin, Neil~Chue Hong, Jessica Hausman,
+  Catherine~Mary Jones, Daniel Chivvis, Tim~W. Clark, Mercè Crosas, Stephan
+  Druskat, Martin~H Fenner, et~al.
+\newblock {Software Citation Implementation Challenges}.
+\newblock \emph{elib (German Aerospace Center)}, 2019.
+\newblock \doi{10.48550/arxiv.1905.08674}.
+\newblock URL \url{https://elib.dlr.de/133084/1/1905.08674.pdf}.
+
+\bibitem[Katz et~al.(2021)Katz, Gruenpeter, Honeyman, Hwang, Wilkinson, Sochat,
+  Anzt, Goble, and for FAIR4RS Subgroup~1]{ref231}
+Daniel~S. Katz, Morane Gruenpeter, Tom Honeyman, Lorraine Hwang, Mark~D.
+  Wilkinson, Vanessa Sochat, Hartwig Anzt, Carole Goble, and for FAIR4RS
+  Subgroup~1.
+\newblock {A Fresh Look at FAIR for Research Software}.
+\newblock \emph{arXiv}, 2021.
+\newblock URL \url{http://arxiv.org/abs/2101.10883v4}.
+
+\bibitem[Kaur and Kaur(2026)]{ref144}
+Devinder Kaur and Devinder Kaur.
+\newblock {Impact of Large Language Models on Research Writing and Publication
+  Practices}.
+\newblock \emph{International Journal of Sciences and Innovation Engineering},
+  2026.
+\newblock \doi{10.70849/ijsci03022699663}.
+\newblock URL \url{https://doi.org/10.70849/ijsci03022699663}.
+
+\bibitem[Kayal et~al.(2022)Kayal, Anand, Desai, and Singh]{ref184}
+Pratik Kayal, Mrinal Anand, Harsh Desai, and Mayank~Pratap Singh.
+\newblock {Tables to LaTeX: structure and content extraction from scientific
+  tables}.
+\newblock \emph{International Journal on Document Analysis and Recognition
+  (IJDAR)}, 2022.
+\newblock \doi{10.1007/s10032-022-00420-9}.
+\newblock URL \url{https://doi.org/10.1007/s10032-022-00420-9}.
+
+\bibitem[Kern and Klampfl(2013)]{ref185}
+Roman Kern and Stefan Klampfl.
+\newblock {Extraction of References Using Layout and Formatting Information
+  from Scientific Articles}.
+\newblock \emph{D-Lib Magazine}, 2013.
+\newblock \doi{10.1045/september2013-kern}.
+\newblock URL \url{https://doi.org/10.1045/september2013-kern}.
+
+\bibitem[KH et~al.(2026)KH, H, DS, WS, and CH]{ref080}
+Lee KH, Kim H, Yang DS, Yoon WS, and Rim CH.
+\newblock {Qualitative Analysis of Discrepancy Patterns Between Large Language
+  Models and Human Reviewers in Abstract Screening for Systematic Reviews.}
+\newblock \emph{Journal of epidemiology}, 2026.
+\newblock \doi{10.2188/jea.je20260233}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42402393/}.
+
+\bibitem[Khelassi(2026)]{ref205}
+Abdeldjalil Khelassi.
+\newblock {Automating Reference Integrity: An Empirical Evaluation of Detecting
+  Hallucinated Citations in Scholarly Manuscripts with Citcheck}.
+\newblock \emph{Medical Technologies Journal}, 2026.
+\newblock \doi{10.26415/2572-004x-vol6iss1p624-632}.
+\newblock URL \url{https://doi.org/10.26415/2572-004x-vol6iss1p624-632}.
+
+\bibitem[Kim et~al.(2025)Kim, Rickard, Dangle, Batra, Chua, Khondker,
+  Szymanski, Misseri, and Lorenzo]{ref046}
+Jin~Kyu Kim, Mandy Rickard, Pankaj Dangle, Nikhil~V. Batra, Michael~Erlano
+  Chua, Adree Khondker, Korand~M. Szymanski, Rosalia Misseri, and Armando~José
+  Lorenzo.
+\newblock {Evaluating large language models for title/abstract screening: a
+  systematic review and meta-analysis \& development of new tool}.
+\newblock \emph{Journal of Medical Artificial Intelligence}, 2025.
+\newblock \doi{10.21037/jmai-24-408}.
+\newblock URL \url{https://doi.org/10.21037/jmai-24-408}.
+
+\bibitem[Kim et~al.(2026)Kim, Holst, and Ginis]{ref224}
+Seorin Kim, Vincent Holst, and Vincent Ginis.
+\newblock {One in Eight OpenAlex Abstracts Has Integrity Issues}.
+\newblock \emph{arXiv}, 2026.
+\newblock URL \url{http://arxiv.org/abs/2605.20168v1}.
+
+\bibitem[Kinney et~al.(2023)Kinney, Anastasiades, Authur, Beltagy, Bragg,
+  Buraczynski, Cachola, Candra, Chandrasekhar, Cohan, et~al.]{ref027}
+Rodney Kinney, Chloe Anastasiades, Russell Authur, Iz~Beltagy, Jonathan Bragg,
+  Alexandra Buraczynski, Isabel~Alyssa Cachola, Stefan Candra, Yoganand
+  Chandrasekhar, Arman Cohan, et~al.
+\newblock {The Semantic Scholar Open Data Platform}.
+\newblock \emph{arXiv}, 2023.
+\newblock \doi{10.48550/arxiv.2301.10140}.
+\newblock URL \url{http://arxiv.org/abs/2301.10140}.
+
+\bibitem[Kolbinger et~al.(2024)Kolbinger, Veldhuizen, Zhu, Truhn, and
+  Kather]{ref032}
+Fiona~R. Kolbinger, Gregory~Patrick Veldhuizen, Jiefu Zhu, Daniel Truhn, and
+  Jakob~Nikolas Kather.
+\newblock {Reporting guidelines in medical artificial intelligence: a
+  systematic review and meta-analysis}.
+\newblock \emph{Communications Medicine}, 2024.
+\newblock \doi{10.1038/s43856-024-00492-0}.
+\newblock URL \url{https://doi.org/10.1038/s43856-024-00492-0}.
+
+\bibitem[Konde et~al.(2026)Konde, Pawar, Ghatge, and Deshpande]{ref115}
+Neha~Pramod Konde, A.~Pawar, Sarjerao Ghatge, and Avani Deshpande.
+\newblock {Evidence-Aware Retrieval-Augmented Generation for Reliable
+  Scientific Literature Question Answering}.
+\newblock \emph{Iconic research and engineering journals}, 2026.
+\newblock \doi{10.64388/ire1725682}.
+\newblock URL
+  \url{https://www.semanticscholar.org/paper/6e023dfb42ad39426d05eafe0f9c8636af00ef6a}.
+
+\bibitem[Kopanichuk et~al.(2025)Kopanichuk, Chashchin, Ochneva, Grabovoy,
+  Ogaltsov, Kildyakov, and Chekhovich]{ref170}
+Ilia Kopanichuk, Artem Chashchin, Inga Ochneva, Andrey Grabovoy, Aleksandr
+  Ogaltsov, Aleksandr Kildyakov, and Yu.~V. Chekhovich.
+\newblock {Structure Extractor: Multilingual Extraction of Sections from
+  Scientific Document}.
+\newblock \emph{Conference of Open Innovations Association (FRUCT)}, 2025.
+\newblock \doi{10.23919/fruct65909.2025.11008070}.
+\newblock URL \url{https://doi.org/10.23919/fruct65909.2025.11008070}.
+
+\bibitem[Kravčenko and Dermaka(2026)]{ref180}
+Dmitrijs Kravčenko and Elina Dermaka.
+\newblock {When Parsing Success Is a Failure: Evidence Attribution and Targeted
+  Ablations in Scholarly PDFs}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2612.01569}.
+\newblock URL \url{https://arxiv.org/abs/2612.01569}.
+
+\bibitem[L et~al.(2026{\natexlab{a}})L, ME, and JA]{ref203}
+Giray L, Islam ME, and Glo JA.
+\newblock {AI hallucinations in academic writing: implications for research
+  integrity.}
+\newblock \emph{Naunyn-Schmiedeberg's archives of pharmacology},
+  2026{\natexlab{a}}.
+\newblock \doi{10.1007/s00210-026-05494-4}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42217043/}.
+
+\bibitem[L et~al.(2026{\natexlab{b}})L, C, and K]{ref084}
+Teperikidis L, Trampoukis C, and Polymenakos K.
+\newblock {Validation of Synthesa AI, a Large Language Model-Based Screening
+  Tool for Systematic Reviews: Results From 9 Pharmacologic Studies.}
+\newblock \emph{Journal of cardiovascular pharmacology}, 2026{\natexlab{b}}.
+\newblock \doi{10.1097/fjc.0000000000001768}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42257457/}.
+
+\bibitem[Lan et~al.(2026)Lan, Yongwen, Lingbo, Tan, Zhao, Luo, and
+  Guojian]{ref280}
+GE~Lan, HUANG Yongwen, KONG Lingbo, SUN Tan, Ruixue Zhao, Tingting Luo, and
+  XIAN Guojian.
+\newblock {Multimodal Knowledge Extraction Toolchain for Scientific Literature
+  towards AI4S}.
+\newblock \emph{Journal of Library and Information Sciences in Agriculture},
+  2026.
+\newblock \doi{10.13998/j.cnki.issn1002-1248.26-0178}.
+\newblock URL \url{https://doaj.org/article/5b51994cd50542d7af81e9fd3a811f7c}.
+
+\bibitem[Lancaster(2024)]{ref225}
+Thomas Lancaster.
+\newblock {A Large Language Model Supported Synthesis of Contemporary Academic
+  Integrity Research Trends}.
+\newblock \emph{arXiv}, 2024.
+\newblock \doi{10.48550/arxiv.2401.03481}.
+\newblock URL \url{http://arxiv.org/abs/2401.03481}.
+
+\bibitem[Leman et~al.(2021)Leman, Lyskov, Lewis, Adolf-Bryfogle, Alford,
+  Barlow, Ben-Aharon, Farrell, Fell, Hansen, et~al.]{ref274}
+Julia~Koehler Leman, Sergey Lyskov, Steven~M. Lewis, Jared Adolf-Bryfogle,
+  Rebecca~F. Alford, Kyle~A. Barlow, Ziv Ben-Aharon, Daniel~P. Farrell,
+  Jason~S. Fell, William~A. Hansen, et~al.
+\newblock {Ensuring scientific reproducibility in bio-macromolecular modeling
+  via extensive, automated benchmarks}.
+\newblock \emph{Nature Communications}, 2021.
+\newblock \doi{10.1038/s41467-021-27222-7}.
+\newblock URL \url{https://doi.org/10.1038/s41467-021-27222-7}.
+
+\bibitem[Li et~al.(2025{\natexlab{a}})Li, Mathrani, and Susnjak]{ref088}
+Lingbo Li, Anuradha Mathrani, and Teo Susnjak.
+\newblock {What Level of Automation is "Good Enough"? A Benchmark of Large
+  Language Models for Meta-Analysis Data Extraction}.
+\newblock \emph{Research Synthesis Methods (2026)}, 2025{\natexlab{a}}.
+\newblock \doi{10.1017/rsm.2025.10066}.
+\newblock URL \url{http://arxiv.org/abs/2507.15152v1}.
+
+\bibitem[Li et~al.(2024{\natexlab{a}})Li, Sun, and Tan]{ref070}
+Michael Li, Jian-Ping Sun, and Xianming~M. Tan.
+\newblock {Evaluating the effectiveness of large language models in abstract
+  screening: a comparative analysis}.
+\newblock \emph{Systematic Reviews}, 2024{\natexlab{a}}.
+\newblock \doi{10.1186/s13643-024-02609-x}.
+\newblock URL \url{https://doi.org/10.1186/s13643-024-02609-x}.
+
+\bibitem[Li et~al.(2019)Li, Jiang, and Shatkay]{ref175}
+Pengyuan Li, Xiangying Jiang, and Hagit Shatkay.
+\newblock {Figure and caption extraction from biomedical documents}.
+\newblock \emph{Bioinformatics}, 2019.
+\newblock \doi{10.1093/bioinformatics/btz228}.
+\newblock URL \url{https://doi.org/10.1093/bioinformatics/btz228}.
+
+\bibitem[Li et~al.(2024{\natexlab{b}})Li, Patel, Wang, and Du]{ref131}
+Ruochen Li, Teerth Patel, Qingyun Wang, and Xinya Du.
+\newblock {MLR-Copilot: Autonomous Machine Learning Research based on Large
+  Language Models Agents}.
+\newblock \emph{arXiv}, 2024{\natexlab{b}}.
+\newblock \doi{10.48550/arxiv.2408.14033}.
+\newblock URL \url{http://arxiv.org/abs/2408.14033}.
+
+\bibitem[Li et~al.(2025{\natexlab{b}})Li, Sadekar, Self, Su, Andersland,
+  Chaplin, Zhang, Yang, Henderson, Wigginton, et~al.]{ref282}
+Sha Li, Ayush Sadekar, Nathan Self, Yiqi Su, Lars Andersland, Mira Chaplin,
+  Annabel Zhang, Hyoju Yang, James Henderson, Krista~Rule Wigginton, et~al.
+\newblock {Exploring LLMs for Scientific Information Extraction Using The SciEx
+  Framework}.
+\newblock \emph{arXiv}, 2025{\natexlab{b}}.
+\newblock \doi{10.48550/arxiv.2512.10004}.
+\newblock URL \url{http://arxiv.org/abs/2512.10004}.
+
+\bibitem[Li et~al.(2024{\natexlab{c}})Li, Zhou, and Dou]{ref200}
+Xiaoxi Li, Yujia Zhou, and Zhicheng Dou.
+\newblock {UniGen: A Unified Generative Framework for Retrieval and Question
+  Answering with Large Language Models}.
+\newblock \emph{Proceedings of the AAAI Conference on Artificial Intelligence},
+  2024{\natexlab{c}}.
+\newblock \doi{10.1609/aaai.v38i8.28714}.
+\newblock URL \url{https://doi.org/10.1609/aaai.v38i8.28714}.
+
+\bibitem[Li et~al.(2025{\natexlab{c}})Li, Dong, and Wong]{ref166}
+Xuan Li, Jialiang Dong, and Raymond Wong.
+\newblock {From Surface to Semantics: Semantic Structure Parsing for
+  Table-Centric Document Analysis}.
+\newblock \emph{arXiv}, 2025{\natexlab{c}}.
+\newblock URL \url{http://arxiv.org/abs/2508.10311v1}.
+
+\bibitem[Liang et~al.(2025)Liang, Zhang, Chen, Wu, Shen, and Liang]{ref226}
+Yongzhi Liang, J.~Zhang, Jiayu Chen, Jiayu Wu, Hui Shen, and Wenrui Liang.
+\newblock {Generative large language models and academic integrity: ethical
+  risks, detection challenges, and Governance in the age of AI}.
+\newblock \emph{Ethics \& Behavior}, 2025.
+\newblock \doi{10.1080/10508422.2025.2608754}.
+\newblock URL \url{https://doi.org/10.1080/10508422.2025.2608754}.
+
+\bibitem[Liaw et~al.(2026)Liaw, Moung, Zolkifle, Ikwan, James, and
+  Amir]{ref169}
+Valentino Liaw, Ervin~Gubin Moung, Afif Muizzuddin~Bin Zolkifle,
+  Mohd~Shahazureen Ikwan, Erickson James, and Mohammad Iqbal~Mahamad Amir.
+\newblock {Evaluating olmOCR and Qwen Vision Language Models for Scientific
+  Document Extraction and Parsing}.
+\newblock \emph{IEEE Symposium on Industrial Electronics \& Applications
+  (ISIEA)}, 2026.
+\newblock \doi{10.1109/isiea70139.2026.11772663}.
+\newblock URL \url{https://doi.org/10.1109/isiea70139.2026.11772663}.
+
+\bibitem[Lin et~al.(2025)Lin, Chen, Jiang, Tang, Qi, Zhu, Mou, Gan, Zeng, Xiao,
+  et~al.]{ref219}
+Anqi Lin, Zuwei Chen, Aimin Jiang, Bufu Tang, Chang Qi, Lingxuan Zhu, Weiming
+  Mou, Wenyi Gan, Dongqiang Zeng, Mingjia Xiao, et~al.
+\newblock {Navigating academic integrity in biomedical research: the impact of
+  large language models on current practices and future directions}.
+\newblock \emph{International Journal of Surgery}, 2025.
+\newblock \doi{10.1097/js9.0000000000003839}.
+\newblock URL \url{https://doi.org/10.1097/js9.0000000000003839}.
+
+\bibitem[Lin and Yeh(2026)]{ref099}
+Hsieh-Ting Lin and Jiunn-Tyng Yeh.
+\newblock {meta-pipe: An LLM-agent pipeline for end-to-end automated systematic
+  review and meta-analysis}.
+\newblock \emph{arXiv}, 2026.
+\newblock URL \url{http://arxiv.org/abs/2606.28363v1}.
+
+\bibitem[Lipinski et~al.(2013)Lipinski, Yao, Breitinger, Beel, and
+  Gipp]{ref258}
+Mario Lipinski, Kevin Yao, Corinna Breitinger, Joeran Beel, and Béla Gipp.
+\newblock {Evaluation of header metadata extraction approaches and tools for
+  scientific PDF documents}.
+\newblock \emph{ACM/IEEE Joint Conference on Digital Libraries}, 2013.
+\newblock \doi{10.1145/2467696.2467753}.
+\newblock URL \url{https://doi.org/10.1145/2467696.2467753}.
+
+\bibitem[Liu et~al.(2026)Liu, Opsahl-Ong, Drozdov, Killingback, Singhvi,
+  Pradeep, Bendersky, Dickerson, and Lam]{ref244}
+Shicheng Liu, Krista Opsahl-Ong, Andrew Drozdov, Julian Killingback, Arnav
+  Singhvi, Ronak Pradeep, Michael Bendersky, James~Charles Dickerson, and
+  Monica~S. Lam.
+\newblock {AI-Driven Reproducibility and Analytical Robustness in Scientific
+  Discovery}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2610.23845}.
+\newblock URL \url{https://arxiv.org/abs/2610.23845}.
+
+\bibitem[Liu et~al.(2024)Liu, Li, Huang, and Wang]{ref281}
+Yangyang Liu, Shoubin Li, Kai Huang, and Qing Wang.
+\newblock {AutoIE: An Automated Framework for Information Extraction from
+  Scientific Literature}.
+\newblock \emph{Lecture Notes in Computer Science}, 2024.
+\newblock \doi{10.1007/978-981-97-5495-3_32}.
+\newblock URL \url{https://doi.org/10.1007/978-981-97-5495-3_32}.
+
+\bibitem[Liu et~al.(2006)Liu, Mitra, Giles, and Bai]{ref298}
+Ying Liu, Prasenjit Mitra, Clyde~Lee Giles, and Kun Bai.
+\newblock {Automatic extraction of table metadata from digital documents}.
+\newblock \emph{ACM/IEEE Joint Conference on Digital Libraries}, 2006.
+\newblock \doi{10.1145/1141753.1141835}.
+\newblock URL \url{https://doi.org/10.1145/1141753.1141835}.
+
+\bibitem[Lopez et~al.(2021)Lopez, Du, Cohoon, Ram, and Howison]{ref279}
+Patrice Lopez, Caifan Du, Johanna Cohoon, Karthik Ram, and James Howison.
+\newblock {Mining Software Entities in Scientific Literature: Document-level
+  NER for an Extremely Imbalance and Large-scale Task}.
+\newblock \emph{ACM International Conference on Information and Knowledge
+  Management (CIKM)}, 2021.
+\newblock \doi{10.1145/3459637.3481936}.
+\newblock URL \url{https://doi.org/10.1145/3459637.3481936}.
+
+\bibitem[Luo et~al.(2024)Luo, Chen, Zhu, Wang, Wang, Liu, Lyu, Wang, Wang, and
+  Chen]{ref049}
+Xufei Luo, Fengxian Chen, Di~Zhu, Ling Wang, Zijun Wang, Hui Liu, Meng Lyu,
+  Ye~Wang, Qi~Wang, and Yaolong Chen.
+\newblock {Potential Roles of Large Language Models in the Production of
+  Systematic Reviews and Meta-Analyses}.
+\newblock \emph{Journal of Medical Internet Research}, 2024.
+\newblock \doi{10.2196/56780}.
+\newblock URL \url{https://doi.org/10.2196/56780}.
+
+\bibitem[Luo et~al.(2025)Luo, Kasirzadeh, and Shah]{ref136}
+Ziming Luo, Atoosa Kasirzadeh, and Nihar~B. Shah.
+\newblock {The More You Automate, the Less You See: Hidden Pitfalls of AI
+  Scientist Systems}.
+\newblock \emph{arXiv}, 2025.
+\newblock URL \url{http://arxiv.org/abs/2509.08713v2}.
+
+\bibitem[Lyu et~al.(2024)Lyu, Niu, Xie, Zhang, Xu, Wang, and Chen]{ref127}
+Yuanjie Lyu, Zihan Niu, Zheyong Xie, Chao Zhang, Tong Xu, Yang Wang, and Enhong
+  Chen.
+\newblock {Retrieve-Plan-Generation: An Iterative Planning and Answering
+  Framework for Knowledge-Intensive LLM Generation}.
+\newblock \emph{Conference on Empirical Methods in Natural Language Processing
+  (EMNLP)}, 2024.
+\newblock \doi{10.18653/v1/2024.emnlp-main.270}.
+\newblock URL \url{https://doi.org/10.18653/v1/2024.emnlp-main.270}.
+
+\bibitem[Lála et~al.(2023)Lála, O'Donoghue, Shtedritski, Cox, Rodriques, and
+  White]{ref107}
+Jakub Lála, Odhran O'Donoghue, Aleksandar Shtedritski, Sam Cox, Samuel~G.
+  Rodriques, and Andrew~D. White.
+\newblock {PaperQA: Retrieval-Augmented Generative Agent for Scientific
+  Research}.
+\newblock \emph{arXiv}, 2023.
+\newblock \doi{10.48550/arxiv.2312.07559}.
+\newblock URL \url{http://arxiv.org/abs/2312.07559}.
+
+\bibitem[M et~al.(2025{\natexlab{a}})M, MT, V, and G]{ref105}
+Di~Pumpo M, Riccardi MT, De~Vita V, and Damiani G.
+\newblock {Evaluation of a large language model (ChatGPT) versus human
+  researchers in assessing risk-of-bias and community engagement levels: a
+  systematic review use-case analysis.}
+\newblock \emph{European journal of public health}, 2025{\natexlab{a}}.
+\newblock \doi{10.1093/eurpub/ckaf072}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40493519/}.
+
+\bibitem[M and NR(2020)]{ref248}
+Gusenbauer M and Haddaway NR.
+\newblock {Which academic search systems are suitable for systematic reviews or
+  meta-analyses? Evaluating retrieval qualities of Google Scholar, PubMed, and
+  26 other resources.}
+\newblock \emph{Research synthesis methods}, 2020.
+\newblock \doi{10.1002/jrsm.1378}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/31614060/}.
+
+\bibitem[M and TSG(2020)]{ref236}
+Hartley M and Olsson TSG.
+\newblock {dtoolAI: Reproducibility for Deep Learning.}
+\newblock \emph{Patterns (New York, N.Y.)}, 2020.
+\newblock \doi{10.1016/j.patter.2020.100073}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/33205122/}.
+
+\bibitem[M and S(2026)]{ref210}
+Isik M and Guleryuzlu S.
+\newblock {A large language model pipeline for automated citation quality
+  scoring across engineering journal quartiles with expert validation.}
+\newblock \emph{Scientific reports}, 2026.
+\newblock \doi{10.1038/s41598-026-60947-3}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42399491/}.
+
+\bibitem[M et~al.(2026{\natexlab{a}})M, A, K, P, L, Y, and S]{ref030}
+Lagisz M, Mizuno A, Morrison K, Pollo P, Ricolfi L, Yang Y, and Nakagawa S.
+\newblock {Using Elicit AI research assistant for data extraction in systematic
+  reviews: A feasibility study across environmental and life sciences.}
+\newblock \emph{Research synthesis methods}, 2026{\natexlab{a}}.
+\newblock \doi{10.1017/rsm.2026.10080}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42212591/}.
+
+\bibitem[M et~al.(2025{\natexlab{b}})M, C, A, F, G, M, A, and M]{ref139}
+Sollini M, Pini C, Lazar A, Gelardi F, Ninatti G, Bauckneht M, Chiti A, and
+  Kirienko M.
+\newblock {Human researchers are superior to large language models in writing a
+  medical systematic review in a comparative multitask assessment.}
+\newblock \emph{Scientific reports}, 2025{\natexlab{b}}.
+\newblock \doi{10.1038/s41598-025-28993-5}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41326492/}.
+
+\bibitem[M et~al.(2026{\natexlab{b}})M, R, K, YCY, M, A, BH, and A]{ref060}
+Tolend M, Halabi R, Ghaouari K, Lau YCY, Alda M, Hintze A, Mulsant BH, and
+  Ortiz A.
+\newblock {Novel Abstract Screening Algorithm Using Delphi-Inspired Large
+  Language Model Consensus for Systematic Reviews in Psychiatry: Nouvel
+  algorithme de sélection des résumés utilisant un consensus issu d'un grand
+  modèle de langage inspiré de la méthode Delphi pour les revues
+  systématiques en psychiatrie.}
+\newblock \emph{Canadian journal of psychiatry. Revue canadienne de
+  psychiatrie}, 2026{\natexlab{b}}.
+\newblock \doi{10.1177/07067437261445767}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42059529/}.
+
+\bibitem[MA et~al.(2026)MA, A, J, and A]{ref066}
+Aslam MA, Itkonen A, Zilliacus J, and Beronius A.
+\newblock {Assessing the performance of large language models for automated
+  screening and data extraction in toxicology: The case of bisphenols.}
+\newblock \emph{Environmental toxicology and pharmacology}, 2026.
+\newblock \doi{10.1016/j.etap.2026.105242}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/43112975/}.
+
+\bibitem[MA et~al.(2025)MA, U, SAA, KZR, ZBR, A, S, H, A, B, et~al.]{ref090}
+Khan MA, Ayub U, Naqvi SAA, Khakwani KZR, Sipra ZBR, Raina A, Zhou S, He~H,
+  Saeidi A, Hasan B, et~al.
+\newblock {Collaborative large language models for automated data extraction in
+  living systematic reviews.}
+\newblock \emph{Journal of the American Medical Informatics Association :
+  JAMIA}, 2025.
+\newblock \doi{10.1093/jamia/ocae325}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/39836495/}.
+
+\bibitem[Mahmud et~al.(2026)Mahmud, Abdel-Rehim, Reder, Wilson, and
+  King]{ref152}
+Adnan Mahmud, Abbi Abdel-Rehim, Gabriel~K. Reder, Amy~L. Wilson, and Ross~D.
+  King.
+\newblock {What Drives LLM-Generated Hypotheses? Attribution-Informed Context
+  Engineering for Scientific Discovery}.
+\newblock \emph{Lecture Notes in Computer Science}, 2026.
+\newblock \doi{10.1007/978-3-032-41086-3_9}.
+\newblock URL \url{https://doi.org/10.1007/978-3-032-41086-3_9}.
+
+\bibitem[Manning et~al.(2008)Manning, Raghavan, and Schütze]{ref192}
+Christopher~D. Manning, Prabhakar Raghavan, and Hinrich Schütze.
+\newblock {Introduction to Information Retrieval}.
+\newblock \emph{Cambridge University Press eBooks}, 2008.
+\newblock \doi{10.1017/cbo9780511809071}.
+\newblock URL \url{https://doi.org/10.1017/cbo9780511809071}.
+
+\bibitem[Manoj et~al.(2025)Manoj, Nikhil, Gnanasekhar, Babu, Soudh, and
+  Rajesh]{ref167}
+Pericherla Manoj, Paila Nikhil, Vatapalli Gnanasekhar, Thota~Sujay Babu,
+  Kolati~Stephen Soudh, and Jonnapalli~Tulasi Rajesh.
+\newblock {Unified Multimodal Machine-Learning Framework for Intelligent PDF
+  Understanding and Knowledge Extraction}.
+\newblock \emph{2025 5th International Conference on Evolutionary Computing and
+  Mobile Sustainable Networks (ICECMSN)}, 2025.
+\newblock \doi{10.1109/icecmsn68058.2025.11383057}.
+\newblock URL
+  \url{https://www.semanticscholar.org/paper/08337d8ba18b165f239939cc2e070cafaca40cd9}.
+
+\bibitem[Mayr and Scharnhorst(2014)]{ref254}
+Philipp Mayr and Andrea Scharnhorst.
+\newblock {Scientometrics and information retrieval: weak-links revitalized}.
+\newblock \emph{Scientometrics}, 2014.
+\newblock \doi{10.1007/s11192-014-1484-3}.
+\newblock URL \url{https://doi.org/10.1007/s11192-014-1484-3}.
+
+\bibitem[Mayr et~al.(2013)Mayr, Scharnhorst, Larsen, Schaer, and
+  Mutschke]{ref285}
+Philipp Mayr, Andrea Scharnhorst, Birger Larsen, Philipp Schaer, and Peter
+  Mutschke.
+\newblock {Bibliometric-enhanced Information Retrieval}.
+\newblock \emph{arXiv}, 2013.
+\newblock URL \url{http://arxiv.org/abs/1310.8226v1}.
+
+\bibitem[Mayr et~al.(2015)Mayr, Frommholz, Scharnhorst, and Mutschke]{ref284}
+Philipp Mayr, Ingo Frommholz, Andrea Scharnhorst, and Peter Mutschke.
+\newblock {Bibliometric-enhanced Information Retrieval: 2nd International BIR
+  Workshop}.
+\newblock \emph{arXiv}, 2015.
+\newblock URL \url{http://arxiv.org/abs/1501.02646v1}.
+
+\bibitem[Mayr et~al.(2017)Mayr, Frommholz, and Cabanac]{ref286}
+Philipp Mayr, Ingo Frommholz, and Guillaume Cabanac.
+\newblock {Bibliometric-Enhanced Information Retrieval: 5th International BIR
+  Workshop}.
+\newblock \emph{arXiv}, 2017.
+\newblock URL \url{http://arxiv.org/abs/1710.11231v1}.
+
+\bibitem[McInnes et~al.(2018)McInnes, Moher, Thombs, McGrath, Bossuyt, , the
+  PRISMA-DTA~Group, Clifford, Cohen, Deeks, Gatsonis, et~al.]{ref011}
+Matthew D.~F. McInnes, David Moher, Brett~D. Thombs, Trevor~Adam McGrath,
+  Patrick~M.M. Bossuyt, , the PRISMA-DTA~Group, Tammy Clifford, Jérémie~F.
+  Cohen, Jonathan~James Deeks, Constantine~A. Gatsonis, et~al.
+\newblock {Preferred Reporting Items for a Systematic Review and Meta-analysis
+  of Diagnostic Test Accuracy Studies: The PRISMA-DTA Statement}.
+\newblock \emph{JAMA}, 2018.
+\newblock \doi{10.1001/jama.2017.19163}.
+\newblock URL \url{https://doi.org/10.1001/jama.2017.19163}.
+
+\bibitem[MD et~al.(2016)MD, M, IJ, G, M, A, N, JW, da~Silva Santos~LB, PE,
+  et~al.]{ref022}
+Wilkinson MD, Dumontier M, Aalbersberg IJ, Appleton G, Axton M, Baak A,
+  Blomberg N, Boiten JW, da~Silva Santos~LB, Bourne PE, et~al.
+\newblock {The FAIR Guiding Principles for scientific data management and
+  stewardship.}
+\newblock \emph{Scientific data}, 2016.
+\newblock \doi{10.1038/sdata.2016.18}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/26978244/}.
+
+\bibitem[Mijatović et~al.(2026)Mijatović, Žuljević, Ursić, and
+  Marušić]{ref159}
+Antonija Mijatović, Marija~Franka Žuljević, Luka Ursić, and Ana Marušić.
+\newblock {Responsible Use of Large Language Models in Manuscript Preparation}.
+\newblock \emph{Current Protocols}, 2026.
+\newblock \doi{10.1002/cpz1.70300}.
+\newblock URL \url{https://doi.org/10.1002/cpz1.70300}.
+
+\bibitem[Mirus et~al.(2026)Mirus, Guimarães, Sankaran, Sazo, Himmels, and
+  Breuer]{ref241}
+Jan-Oliver Mirus, Filipe S.~M. Guimarães, Aravind Sankaran, M.~G.~Barrios
+  Sazo, Carina Himmels, and Thomas Georg~Karl Breuer.
+\newblock {Standardising HPC Workflows for Sustainable Reproducibility: The
+  JUBE Configuration Artefact Approach}.
+\newblock \emph{Open Conference Insights}, 2026.
+\newblock \doi{10.65590/conferences.v1i1.4}.
+\newblock URL \url{https://doi.org/10.65590/conferences.v1i1.4}.
+
+\bibitem[Mishra et~al.(2026)Mishra, Sharma, and Khetarpaul]{ref114}
+Animesh Mishra, Krishang Sharma, and Sonia Khetarpaul.
+\newblock {Beyond Epistemic Collapse: Disagreement-Aware Scientific
+  Retrieval-Augmented Generation}.
+\newblock \emph{Conference on Empirical Methods in Natural Language Processing
+  (EMNLP)}, 2026.
+\newblock \doi{10.18653/2026.emnlp-main.2421}.
+\newblock URL \url{https://doi.org/10.18653/2026.emnlp-main.2421}.
+
+\bibitem[Moher et~al.(2009)Moher, Liberati, Tetzlaff, Altman, and
+  Group]{ref004}
+David Moher, Alessandro Liberati, Jennifer~Marie Tetzlaff, Douglas~G. Altman,
+  and The~PRISMA Group.
+\newblock {Preferred Reporting Items for Systematic Reviews and Meta-Analyses:
+  The PRISMA Statement}.
+\newblock \emph{PLoS Medicine}, 2009.
+\newblock \doi{10.1371/journal.pmed.1000097}.
+\newblock URL \url{https://doi.org/10.1371/journal.pmed.1000097}.
+
+\bibitem[Moher et~al.(2026)Moher, Page, McKenzie, Takwoingi, and
+  Mayo-Wilson]{ref031}
+David Moher, Matthew~James Page, Joanne~E. McKenzie, Yemisi Takwoingi, and Evan
+  Mayo-Wilson.
+\newblock {PRISMA-trAIce: A Name Without Endorsement}.
+\newblock \emph{JMIR AI}, 2026.
+\newblock \doi{10.2196/104210}.
+\newblock URL \url{https://doi.org/10.2196/104210}.
+
+\bibitem[MS et~al.(2026)MS, E, MM, and C]{ref071}
+Fazeli MS, Kasireddy E, Pourrahmat MM, and Chow C.
+\newblock {Evaluating a large language model approach with domain expert input
+  for full-text screening in systematic literature reviews.}
+\newblock \emph{PloS one}, 2026.
+\newblock \doi{10.1371/journal.pone.0364969}.
+\newblock URL \url{https://doi.org/10.1371/journal.pone.0364969}.
+
+\bibitem[Musen et~al.(2022)Musen, O'Connor, Schultes, Martinez-Romero, Hardi,
+  and Graybeal]{ref245}
+Mark~A. Musen, Martin~J. O'Connor, Erik Schultes, Marcos Martinez-Romero, Josef
+  Hardi, and John Graybeal.
+\newblock {Modeling community standards for metadata as templates makes data
+  FAIR}.
+\newblock \emph{arXiv}, 2022.
+\newblock URL \url{http://arxiv.org/abs/2208.02836v2}.
+
+\bibitem[N et~al.(2026)N, JM, RM, and KG]{ref036}
+Kurian N, Cherian JM, Reji RM, and Varghese KG.
+\newblock {Can artificial intelligence accurately assess systematic review
+  quality? Benchmarking large language models for AMSTAR 2 appraisal in dental
+  evidence synthesis.}
+\newblock \emph{Evidence-based dentistry}, 2026.
+\newblock \doi{10.1038/s41432-026-01238-8}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42570960/}.
+
+\bibitem[Nagori et~al.(2025)Nagori, Casonatto, Gautam, Cheruvu, and
+  Kamaleswaran]{ref118}
+Aditya Nagori, Ricardo~Accorsi Casonatto, Ayush Gautam, Abhinav Manikantha~Sai
+  Cheruvu, and Rishikesan Kamaleswaran.
+\newblock {Open-Source Agentic Hybrid RAG Framework for Scientific Literature
+  Review}.
+\newblock \emph{arXiv}, 2025.
+\newblock URL \url{http://arxiv.org/abs/2508.05660v1}.
+
+\bibitem[Nonting et~al.(2026)Nonting, Kanarkard, and Taweepworadej]{ref261}
+Onanong Nonting, Wanida Kanarkard, and Wiroj Taweepworadej.
+\newblock {Utilizing Large Language Models for Scholarly Metadata Extraction:
+  Comparative Evaluation and Pipeline Recommendations in Research Information
+  Systems}.
+\newblock \emph{Engineering, Technology \& Applied Science Research}, 2026.
+\newblock \doi{10.48084/etasr.21487}.
+\newblock URL \url{https://doi.org/10.48084/etasr.21487}.
+
+\bibitem[Nurminen(2013)]{ref173}
+Anssi Nurminen.
+\newblock {Algorithmic extraction of data in tables in PDF documents}.
+\newblock \emph{Tampere University Institutional Repository (Tampere
+  University)}, 2013.
+\newblock URL \url{https://trepo.tuni.fi//handle/123456789/21520}.
+
+\bibitem[O et~al.(2024)O, X, and V]{ref053}
+Akinseloyin O, Jiang X, and Palade V.
+\newblock {A question-answering framework for automated abstract screening
+  using large language models.}
+\newblock \emph{Journal of the American Medical Informatics Association :
+  JAMIA}, 2024.
+\newblock \doi{10.1093/jamia/ocae166}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/39042516/}.
+
+\bibitem[O et~al.(2026{\natexlab{a}})O, X, and V]{ref054}
+Akinseloyin O, Jiang X, and Palade V.
+\newblock {Large language model-based multiagent collaboration for abstract
+  screening toward automated systematic reviews.}
+\newblock \emph{Biology methods \& protocols}, 2026{\natexlab{a}}.
+\newblock \doi{10.1093/biomethods/bpag006}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41777589/}.
+
+\bibitem[O et~al.(2026{\natexlab{b}})O, E, E, K, N, SF, X, L, and TN]{ref078}
+Pournik O, Watts E, Richards E, Boelaert K, Sharma N, Abbasi SF, Ding X,
+  Ghalichi L, and Arvanitis TN.
+\newblock {A Hybrid Delphi-Inspired Expert-LLM Workflow for Efficient Evidence
+  Screening in Systematic Reviews.}
+\newblock \emph{Studies in health technology and informatics},
+  2026{\natexlab{b}}.
+\newblock \doi{10.3233/shti260255}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42174930/}.
+
+\bibitem[O et~al.(2026{\natexlab{c}})O, AB, M, U, and BF]{ref143}
+Zimba O, Qumar AB, Mukhamediyarov M, Khojakulova U, and Kocyigit BF.
+\newblock {Artificial intelligence for scholarly writing purposes:
+  opportunities, limitations, and perspectives.}
+\newblock \emph{Rheumatology international}, 2026{\natexlab{c}}.
+\newblock \doi{10.1007/s00296-026-06380-1}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/43187793/}.
+
+\bibitem[O'Dea et~al.(2021)O'Dea, Lagisz, Jennions, Koricheva, Noble, Parker,
+  Gurevitch, Page, Stewart, Moher, et~al.]{ref009}
+Rose~E. O'Dea, Malgorzata Lagisz, Michael~D. Jennions, Julia Koricheva, Daniel
+  W.~A. Noble, Timothy~H. Parker, Jessica Gurevitch, Matthew~James Page,
+  Gavin~Bruce Stewart, David Moher, et~al.
+\newblock {Preferred reporting items for systematic reviews and meta-analyses
+  in ecology and evolutionary biology: a PRISMA extension}.
+\newblock \emph{Biological Reviews}, 2021.
+\newblock \doi{10.1111/brv.12721}.
+\newblock URL \url{https://doi.org/10.1111/brv.12721}.
+
+\bibitem[Ouzzani et~al.(2016)Ouzzani, Hammady, Fedorowicz, and
+  Elmagarmid]{ref028}
+Mourad Ouzzani, Hossam~M. Hammady, Zbys Fedorowicz, and Ahmed~K. Elmagarmid.
+\newblock {Rayyan-a web and mobile app for systematic reviews}.
+\newblock \emph{Systematic Reviews}, 2016.
+\newblock \doi{10.1186/s13643-016-0384-4}.
+\newblock URL \url{https://doi.org/10.1186/s13643-016-0384-4}.
+
+\bibitem[P et~al.(2026{\natexlab{a}})P, O, KV, A, A, N, and T]{ref067}
+Fagerberg P, Sallander O, Patil KV, Berg A, Nyman A, Borg N, and Lindén T.
+\newblock {Batch Size Effects on Mid-2025 State-of-the-Art Large Language Model
+  Performance in Automated Title and Abstract Screening.}
+\newblock \emph{Cochrane evidence synthesis and methods}, 2026{\natexlab{a}}.
+\newblock \doi{10.1002/cesm.70082}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41982820/}.
+
+\bibitem[P et~al.(2026{\natexlab{b}})P, J, B, and A]{ref168}
+Mortezaagha P, Shaw J, Sun B, and Rahgozar A.
+\newblock {From chaos to clarity: schema-constrained AI for auditable
+  biomedical evidence extraction from full-text PDFs.}
+\newblock \emph{arXiv}, 2026{\natexlab{b}}.
+\newblock \doi{10.1186/s12874-026-02847-8}.
+\newblock URL \url{https://doi.org/10.1186/s12874-026-02847-8}.
+
+\bibitem[P et~al.(2026{\natexlab{c}})P, H, OT, MD, de~Sa~D, OR, and J]{ref095}
+Vivekanantha P, Kahlon H, Balogun OT, Bouchard MD, de~Sa~D, Ayeni OR, and Kay
+  J.
+\newblock {Automated data extraction for systematic reviews using GPT-5.2 and
+  Google Gemini Pro 3: A dual-large language model approach in orthopaedic
+  research.}
+\newblock \emph{Knee surgery, sports traumatology, arthroscopy : official
+  journal of the ESSKA}, 2026{\natexlab{c}}.
+\newblock \doi{10.1002/ksa.70412}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42015569/}.
+
+\bibitem[P et~al.(2026{\natexlab{d}})P, H, L, MD, OR, and J]{ref083}
+Vivekanantha P, Son H, Bernardini L, Bouchard MD, Ayeni OR, and Kay J.
+\newblock {Using a large language model as a third reviewer to augment dual
+  human full-text screening in orthopaedic systematic reviews.}
+\newblock \emph{Knee surgery, sports traumatology, arthroscopy : official
+  journal of the ESSKA}, 2026{\natexlab{d}}.
+\newblock \doi{10.1002/ksa.70462}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42159215/}.
+
+\bibitem[Page and Moher(2017)]{ref033}
+Matthew~James Page and David Moher.
+\newblock {Evaluations of the uptake and impact of the Preferred Reporting
+  Items for Systematic reviews and Meta-Analyses (PRISMA) Statement and
+  extensions: a scoping review}.
+\newblock \emph{Systematic Reviews}, 2017.
+\newblock \doi{10.1186/s13643-017-0663-8}.
+\newblock URL \url{https://doi.org/10.1186/s13643-017-0663-8}.
+
+\bibitem[Page et~al.(2021{\natexlab{a}})Page, McKenzie, Bossuyt, Boutron,
+  Hoffmann, Mulrow, Shamseer, Tetzlaff, Akl, Brennan, et~al.]{ref001}
+Matthew~James Page, Joanne~E. McKenzie, Patrick~M.M. Bossuyt, Isabelle Boutron,
+  Tammy~C Hoffmann, Cynthia~D. Mulrow, Larissa Shamseer, Jennifer~Marie
+  Tetzlaff, Elie~A. Akl, Sue Brennan, et~al.
+\newblock {The PRISMA 2020 statement: an updated guideline for reporting
+  systematic reviews}.
+\newblock \emph{BMJ}, 2021{\natexlab{a}}.
+\newblock \doi{10.1136/bmj.n71}.
+\newblock URL \url{https://doi.org/10.1136/bmj.n71}.
+
+\bibitem[Page et~al.(2021{\natexlab{b}})Page, McKenzie, Bossuyt, Boutron,
+  Hoffmann, Mulrow, Shamseer, Tetzlaff, and Moher]{ref003}
+Matthew~James Page, Joanne~E. McKenzie, Patrick~M.M. Bossuyt, Isabelle Boutron,
+  Tammy~C Hoffmann, Cynthia~D. Mulrow, Larissa Shamseer, Jennifer~Marie
+  Tetzlaff, and David Moher.
+\newblock {Updating guidance for reporting systematic reviews: development of
+  the PRISMA 2020 statement}.
+\newblock \emph{Journal of Clinical Epidemiology}, 2021{\natexlab{b}}.
+\newblock \doi{10.1016/j.jclinepi.2021.02.003}.
+\newblock URL \url{https://doi.org/10.1016/j.jclinepi.2021.02.003}.
+
+\bibitem[Page et~al.(2021{\natexlab{c}})Page, Moher, Bossuyt, Boutron,
+  Hoffmann, Mulrow, Shamseer, Tetzlaff, Akl, Brennan, et~al.]{ref002}
+Matthew~James Page, David Moher, Patrick~M.M. Bossuyt, Isabelle Boutron,
+  Tammy~C Hoffmann, Cynthia~D. Mulrow, Larissa Shamseer, Jennifer~Marie
+  Tetzlaff, Elie~A. Akl, Sue Brennan, et~al.
+\newblock {PRISMA 2020 explanation and elaboration: updated guidance and
+  exemplars for reporting systematic reviews}.
+\newblock \emph{BMJ}, 2021{\natexlab{c}}.
+\newblock \doi{10.1136/bmj.n160}.
+\newblock URL \url{https://doi.org/10.1136/bmj.n160}.
+
+\bibitem[Perez-Arriaga et~al.(2016)Perez-Arriaga, Estrada, and
+  Abad-Mota]{ref172}
+Martha~O. Perez-Arriaga, Trilce Estrada, and Soraya Abad-Mota.
+\newblock {TAO: System for Table Detection and Extraction from PDF Documents}.
+\newblock \emph{Online}, 2016.
+\newblock URL
+  \url{https://dblp.uni-trier.de/db/conf/flairs/flairs2016.html#Perez-ArriagaEA16}.
+
+\bibitem[Perkins(2023)]{ref213}
+Mike Perkins.
+\newblock {Academic Integrity considerations of AI Large Language Models in the
+  post-pandemic era: ChatGPT and beyond}.
+\newblock \emph{Journal of University Teaching and Learning Practice}, 2023.
+\newblock \doi{10.53761/1.20.02.07}.
+\newblock URL \url{https://doi.org/10.53761/1.20.02.07}.
+
+\bibitem[PF et~al.(2026)PF, E, AWS, CF, B, ME, Y, JB, C, PMM, et~al.]{ref021}
+Whiting PF, Tomlinson E, Rutjes AWS, Davenport CF, Yang B, Westwood ME,
+  Takwoingi Y, Reitsma JB, Hyde C, Bossuyt PMM, et~al.
+\newblock {QUADAS-3: A Revised Tool for the Quality Assessment of Diagnostic
+  Test Accuracy Studies.}
+\newblock \emph{Annals of internal medicine}, 2026.
+\newblock \doi{10.7326/annals-25-02104}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41698208/}.
+
+\bibitem[Piliang et~al.(2026)Piliang, Anindito, and Firdaus]{ref267}
+Rizqullah~Aryaputra Piliang, Anindito, and Eryan~Ahmad Firdaus.
+\newblock {Operationalizing Model Context Protocol for Multi-Platform Academic
+  Search: A Comparative Study of LLM Grounding}.
+\newblock \emph{NUANSA INFORMATIKA}, 2026.
+\newblock \doi{10.25134/ilkom.v20i1.513}.
+\newblock URL \url{https://doi.org/10.25134/ilkom.v20i1.513}.
+
+\bibitem[Pitre et~al.(2026)Pitre, Zeraatkar, Granton, Busse, Rochwerg, and
+  Guyatt]{ref043}
+Tyler Pitre, Dena Zeraatkar, John~Thomas Granton, Jason~Walter Busse, Bram~N.
+  Rochwerg, and Gordon Guyatt.
+\newblock {A biomedical BERT ensemble (TITAN-SR) outperformed active-learning
+  and large language model chatbots for systematic review title and abstract
+  screening: development and external validation}.
+\newblock \emph{Journal of Clinical Epidemiology}, 2026.
+\newblock \doi{10.1016/j.jclinepi.2026.112514}.
+\newblock URL \url{https://doi.org/10.1016/j.jclinepi.2026.112514}.
+
+\bibitem[Ponte and Croft(2017)]{ref191}
+Jay~M. Ponte and W.~Bruce Croft.
+\newblock {A Language Modeling Approach to Information Retrieval}.
+\newblock \emph{ACM SIGIR Forum}, 2017.
+\newblock \doi{10.1145/3130348.3130368}.
+\newblock URL \url{https://doi.org/10.1145/3130348.3130368}.
+
+\bibitem[Priem et~al.(2022)Priem, Piwowar, and Orr]{ref026}
+Jason~R Priem, Heather~A. Piwowar, and Richard Orr.
+\newblock {OpenAlex: A fully-open index of scholarly works, authors, venues,
+  institutions, and concepts}.
+\newblock \emph{arXiv}, 2022.
+\newblock \doi{10.48550/arxiv.2205.01833}.
+\newblock URL \url{http://arxiv.org/abs/2205.01833}.
+
+\bibitem[Pudasaini et~al.(2024{\natexlab{a}})Pudasaini, Miralles-Pechuán,
+  Lillis, and Salvador]{ref218}
+Shushanta Pudasaini, Luis Miralles-Pechuán, David Lillis, and Marisa~Llorens
+  Salvador.
+\newblock {Survey on AI-Generated Plagiarism Detection: The Impact of Large
+  Language Models on Academic Integrity}.
+\newblock \emph{Journal of Academic Ethics}, 2024{\natexlab{a}}.
+\newblock \doi{10.1007/s10805-024-09576-x}.
+\newblock URL \url{https://doi.org/10.1007/s10805-024-09576-x}.
+
+\bibitem[Pudasaini et~al.(2024{\natexlab{b}})Pudasaini, Miralles-Pechuán,
+  Lillis, and Salvador]{ref227}
+Shushanta Pudasaini, Luis Miralles-Pechuán, David Lillis, and Marisa~Llorens
+  Salvador.
+\newblock {Survey on Plagiarism Detection in Large Language Models: The Impact
+  of ChatGPT and Gemini on Academic Integrity}.
+\newblock \emph{arXiv}, 2024{\natexlab{b}}.
+\newblock \doi{10.48550/arxiv.2407.13105}.
+\newblock URL \url{http://arxiv.org/abs/2407.13105}.
+
+\bibitem[Quan et~al.(2024)Quan, Tytko, and Hui]{ref074}
+Yazhuo Quan, Tetiana Tytko, and Bronson Hui.
+\newblock {Utilizing ASReview in screening primary studies for meta-research in
+  SLA: A step-by-step tutorial}.
+\newblock \emph{Research Methods in Applied Linguistics}, 2024.
+\newblock \doi{10.1016/j.rmal.2024.100101}.
+\newblock URL \url{https://doi.org/10.1016/j.rmal.2024.100101}.
+
+\bibitem[R et~al.(2025{\natexlab{a}})R, AF, VK, H, GS, and LH]{ref271}
+Khera R, Pedroso AF, Keloth VK, Xu~H, Silva GS, and Schwamm LH.
+\newblock {Scientific Writing in the Era of Large Language Models: A
+  Computational Analysis of AI- Versus Human-Created Content.}
+\newblock \emph{Stroke}, 2025{\natexlab{a}}.
+\newblock \doi{10.1161/strokeaha.125.051913}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40814778/}.
+
+\bibitem[R et~al.(2025{\natexlab{b}})R, E, E, J, J, W, R, E, D, and S]{ref055}
+Ramchandani R, Guo E, Rakab E, Rathod J, Strain J, Klement W, Shorr R, Williams
+  E, Jones D, and Gilbert S.
+\newblock {Validation of automated paper screening for esophagectomy systematic
+  review using large language models.}
+\newblock \emph{PeerJ. Computer science}, 2025{\natexlab{b}}.
+\newblock \doi{10.7717/peerj-cs.2822}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40567772/}.
+
+\bibitem[R et~al.(2025{\natexlab{c}})R, M, SS, S, and F]{ref073}
+Rokhshad R, Bagherianlemraski M, Ehsani SS, Haghighat S, and Schwendicke F.
+\newblock {Large language models for the screening step in systematic reviews
+  in dentistry.}
+\newblock \emph{Journal of dentistry}, 2025{\natexlab{c}}.
+\newblock \doi{10.1016/j.jdent.2025.105877}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40480310/}.
+
+\bibitem[R et~al.(2025{\natexlab{d}})R, AJ, M, J, Y, A, M, H, G, and
+  AAS]{ref064}
+Sanghera R, Thirunavukarasu AJ, El~Khoury M, O'Logbon J, Chen Y, Watt A,
+  Mahmood M, Butt H, Nishimura G, and Soltan AAS.
+\newblock {High-performance automated abstract screening with large language
+  model ensembles.}
+\newblock \emph{Journal of the American Medical Informatics Association :
+  JAMIA}, 2025{\natexlab{d}}.
+\newblock \doi{10.1093/jamia/ocaf050}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40119675/}.
+
+\bibitem[R et~al.(2026)R, A, and X]{ref089}
+Shankar R, Lim A, and Qian X.
+\newblock {Performance of large language models in data extraction for evidence
+  synthesis: A systematic review.}
+\newblock \emph{Journal of biomedical informatics}, 2026.
+\newblock \doi{10.1016/j.jbi.2026.105086}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42501879/}.
+
+\bibitem[R et~al.(2025{\natexlab{e}})R, J, H, H, Z, P, N, CJ, MJ, Y,
+  et~al.]{ref091}
+Yang R, Tong J, Wang H, Huang H, Hu~Z, Li~P, Liu N, Lindsell CJ, Pencina MJ,
+  Chen Y, et~al.
+\newblock {Enabling inclusive systematic reviews: incorporating preprint
+  articles with large language model-driven evaluations.}
+\newblock \emph{Journal of the American Medical Informatics Association :
+  JAMIA}, 2025{\natexlab{e}}.
+\newblock \doi{10.1093/jamia/ocaf137}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40886699/}.
+
+\bibitem[Ramakrishnan et~al.(2012)Ramakrishnan, Patnia, Hovy, and
+  Burns]{ref182}
+Cartic Ramakrishnan, Abhishek Patnia, Eduard~H. Hovy, and Gully A. P.~C. Burns.
+\newblock {Layout-aware text extraction from full-text PDF of scientific
+  articles}.
+\newblock \emph{Source Code for Biology and Medicine}, 2012.
+\newblock \doi{10.1186/1751-0473-7-7}.
+\newblock URL \url{https://doi.org/10.1186/1751-0473-7-7}.
+
+\bibitem[Rethlefsen et~al.(2021)Rethlefsen, Kirtley, Waffenschmidt, Ayala,
+  Moher, Page, Koffel, Group, Blunt, Brigham, et~al.]{ref006}
+Melissa~Lyle Rethlefsen, Shona Kirtley, Siw Waffenschmidt, Ana~Patricia Ayala,
+  David Moher, Matthew~James Page, Jonathan~B. Koffel, PRISMA-S Group,
+  Heather~B. Blunt, Tara Brigham, et~al.
+\newblock {PRISMA-S: an extension to the PRISMA Statement for Reporting
+  Literature Searches in Systematic Reviews}.
+\newblock \emph{Systematic Reviews}, 2021.
+\newblock \doi{10.1186/s13643-020-01542-z}.
+\newblock URL \url{https://doi.org/10.1186/s13643-020-01542-z}.
+
+\bibitem[Rezaei and Dieng(2026)]{ref297}
+Mohammad~Reza Rezaei and Adji~Bousso Dieng.
+\newblock {Vendi-RAG: Adaptively Trading-Off Diversity And Quality
+  Significantly Improves Retrieval Augmented Generation With LLMs}.
+\newblock \emph{Findings of the Association for Computational Linguistics:
+  EMNLP (Findings of EMNLP)}, 2026.
+\newblock \doi{10.18653/2026.findings-emnlp.1499}.
+\newblock URL \url{https://doi.org/10.18653/2026.findings-emnlp.1499}.
+
+\bibitem[Riehl et~al.(2026)Riehl, Marin, Zacharof, Wu, Langer, Jakob, Kouvelas,
+  Fontaras, and Makridis]{ref235}
+Kevin Riehl, Andres~L. Marin, Nikofors Zacharof, Fan Wu, Patrick Langer, Robert
+  Jakob, Anastasios Kouvelas, Georgios Fontaras, and Michail~A. Makridis.
+\newblock {ARA: Agentic Reproducibility Assessment For Scalable Support Of
+  Scientific Peer-Review}.
+\newblock \emph{arXiv}, 2026.
+\newblock URL \url{http://arxiv.org/abs/2605.02651v2}.
+
+\bibitem[Romary and Lopez(2015)]{ref163}
+Laurent Romary and Patrice Lopez.
+\newblock {GROBID - Information Extraction from Scientific Publications}.
+\newblock \emph{HAL}, 2015.
+\newblock URL \url{https://inria.hal.science/hal-01673305}.
+
+\bibitem[RS et~al.(2026)RS, A, and A]{ref221}
+Sidhu RS, Selvamogan A, and Boddy A.
+\newblock {Trust, truth and transparency: analysing the references underpinning
+  AI-generated surgical information.}
+\newblock \emph{Annals of the Royal College of Surgeons of England}, 2026.
+\newblock \doi{10.1308/rcsann.2026.0021}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41847748/}.
+
+\bibitem[Rumleanschi(2026)]{ref278}
+Vladimir Rumleanschi.
+\newblock {Tabulus: AI-Assisted Tabular Knowledge Extraction and Semantic
+  Integration Framework for Scientific Literature}.
+\newblock \emph{Leibniz Universität Hannover}, 2026.
+\newblock \doi{10.15488/21618}.
+\newblock URL \url{https://doi.org/10.15488/21618}.
+
+\bibitem[Russinovich et~al.(2026)Russinovich, Kumar, and Salem]{ref206}
+Mark Russinovich, Ram Shankar~Siva Kumar, and Ahmed Salem.
+\newblock {Phantom References: Hallucinated Citations That Survive Peer Review
+  at Top-Tier Conferences}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2607.00738}.
+\newblock URL \url{http://arxiv.org/abs/2607.00738v2}.
+
+\bibitem[S et~al.(2025)S, S, J, E, L, S, Z, M, and SK]{ref056}
+Dogra S, Arabshahi S, Wei J, Hu~E, Saidenberg L, Sharma S, Gu~Z, Siriruchatanon
+  M, and Kang SK.
+\newblock {Evaluating Large Language Models for Radiology Systematic Review
+  Title and Abstract Screening.}
+\newblock \emph{Academic radiology}, 2025.
+\newblock \doi{10.1016/j.acra.2025.08.014}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40849232/}.
+
+\bibitem[S et~al.(2020)S, M, S, M, and R]{ref014}
+Minozzi S, Cinquini M, Gianola S, Gonzalez-Lorenzo M, and Banzi R.
+\newblock {The revised Cochrane risk of bias tool for randomized trials (RoB 2)
+  showed low interrater reliability and challenges in its application.}
+\newblock \emph{Journal of clinical epidemiology}, 2020.
+\newblock \doi{10.1016/j.jclinepi.2020.06.015}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/32562833/}.
+
+\bibitem[Saha et~al.(2026)Saha, Bhattacharjee, and Nath]{ref116}
+Pronob Saha, Souhardyo Bhattacharjee, and Anamika~Rani Nath.
+\newblock {HALT-RAG: Hallucination-Tolerant Retrieval-Augmented QA for
+  Scientific Literature}.
+\newblock \emph{International Conference on Power, Electronics, Communications,
+  Computing, and Intelligent Infrastructure (PECCII)}, 2026.
+\newblock \doi{10.1109/peccii70991.2026.11661908}.
+\newblock URL \url{https://doi.org/10.1109/peccii70991.2026.11661908}.
+
+\bibitem[Sandoval-Lentisco et~al.(2024)Sandoval-Lentisco, López-López, and
+  Sánchez-Meca]{ref017}
+Alejandro Sandoval-Lentisco, José~A López-López, and Julio Sánchez-Meca.
+\newblock {Frequency of use of the revised Cochrane Risk of Bias tool (RoB 2)
+  in Cochrane and non-Cochrane systematic reviews published in 2023 and 2024}.
+\newblock \emph{Research Synthesis Methods}, 2024.
+\newblock \doi{10.1002/jrsm.1755}.
+\newblock URL \url{https://doi.org/10.1002/jrsm.1755}.
+
+\bibitem[Sarol et~al.(2024)Sarol, Ming, Radhakrishna, Schneider, and
+  Kilicoglu]{ref209}
+Maria~Janina Sarol, Shufan Ming, Shruthan Radhakrishna, Jodi Schneider, and
+  Halil Kilicoglu.
+\newblock {Assessing citation integrity in biomedical publications: corpus
+  annotation and NLP models}.
+\newblock \emph{Bioinformatics}, 2024.
+\newblock \doi{10.1093/bioinformatics/btae420}.
+\newblock URL \url{https://doi.org/10.1093/bioinformatics/btae420}.
+
+\bibitem[Schatz(1997)]{ref197}
+Bruce~R. Schatz.
+\newblock {Information Retrieval in Digital Libraries: Bringing Search to the
+  Net}.
+\newblock \emph{Science}, 1997.
+\newblock \doi{10.1126/science.275.5298.327}.
+\newblock URL \url{https://doi.org/10.1126/science.275.5298.327}.
+
+\bibitem[Shah-Mohammadi and Finkelstein(2024)]{ref093}
+Fatemeh Shah-Mohammadi and Joseph Finkelstein.
+\newblock {Toward Automated Meta-Analysis: Leveraging Large Language
+  Model-Driven Outcome Alignment and Data Extraction}.
+\newblock \emph{IEEE Eurasia Conference on Biomedical Engineering, Healthcare
+  and Sustainability (ECBIOS)}, 2024.
+\newblock \doi{10.1109/ecbios61468.2024.10885505}.
+\newblock URL \url{https://doi.org/10.1109/ecbios61468.2024.10885505}.
+
+\bibitem[Shao et~al.(2025)Shao, Huang, Li, Zhao, Lin, Zhang, Zeng, Chen, Li,
+  Huang, et~al.]{ref141}
+Chen-Yang Shao, De-Jia Huang, Yu~Li, Ke-Yu Zhao, Weiquan Lin, Yi-Ning Zhang,
+  Qing-Bin Zeng, Zhi-Yu Chen, Tianxing Li, Yi-Fei Huang, et~al.
+\newblock {OmniScientist: Toward a Co-evolving Ecosystem of Human and AI
+  Scientists}.
+\newblock \emph{arXiv.org}, 2025.
+\newblock \doi{10.48550/arxiv.2511.16931}.
+\newblock URL
+  \url{https://www.semanticscholar.org/paper/2810ea2826d3aff2f6dcd6d14fe3c0a42cd6a442}.
+
+\bibitem[Shao et~al.(2024)Shao, Jiang, Kanell, Xu, Khattab, and Lam]{ref109}
+Yijia Shao, Yucheng Jiang, Theodore~A. Kanell, Peter Xu, Omar Khattab, and
+  Monica~S. Lam.
+\newblock {Assisting in Writing Wikipedia-like Articles From Scratch with Large
+  Language Models}.
+\newblock \emph{Conference of the North American Chapter of the Association for
+  Computational Linguistics: Human Language Technologies (NAACL-HLT)}, 2024.
+\newblock \doi{10.18653/v1/2024.naacl-long.347}.
+\newblock URL \url{https://doi.org/10.18653/v1/2024.naacl-long.347}.
+
+\bibitem[Shao et~al.(2023)Shao, Gong, Shen, Huang, Duan, and Chen]{ref120}
+Zhihong Shao, Yeyun Gong, Yelong Shen, Minlie Huang, Nan Duan, and Weizhu Chen.
+\newblock {Enhancing Retrieval-Augmented Large Language Models with Iterative
+  Retrieval-Generation Synergy}.
+\newblock \emph{Findings of the Association for Computational Linguistics:
+  EMNLP (Findings of EMNLP)}, 2023.
+\newblock \doi{10.18653/v1/2023.findings-emnlp.620}.
+\newblock URL \url{https://doi.org/10.18653/v1/2023.findings-emnlp.620}.
+
+\bibitem[Shen et~al.(2025)Shen, Luo, Jia, Wang, Sun, and Wu]{ref052}
+Jiashu Shen, Zhiyao Luo, Danping Jia, Siran Wang, Feng Sun, and Jinge Wu.
+\newblock {Large language model enhanced framework for systematic reviews and
+  meta-analyses}.
+\newblock \emph{BMJ Digital Health \& AI}, 2025.
+\newblock \doi{10.1136/bmjdhai-2025-000017}.
+\newblock URL \url{https://doi.org/10.1136/bmjdhai-2025-000017}.
+
+\bibitem[Singh et~al.(2025)Singh, Chang, Anastasiades, Haddad, Naik, Tanaka,
+  Zamarron, Nguyen, Hwang, Dunkleberger, et~al.]{ref112}
+Amanpreet Singh, Joseph~Chee Chang, Chloe Anastasiades, Dany Haddad, Aakanksha
+  Naik, Amber Tanaka, Angele Zamarron, Cecile Nguyen, Jena~D. Hwang, Jason
+  Dunkleberger, et~al.
+\newblock {Ai2 Scholar QA: Organized Literature Synthesis with Attribution}.
+\newblock \emph{arXiv.org}, 2025.
+\newblock \doi{10.48550/arxiv.2504.10861}.
+\newblock URL
+  \url{https://www.semanticscholar.org/paper/6dfbddc07e942116c7a95b23a393e9deb5a47484}.
+
+\bibitem[Singh et~al.(2016)Singh, Barua, Palod, Garg, Satapathy, Bushi, Ayush,
+  Rohith, Gamidi, Goyal, et~al.]{ref187}
+Mayank Singh, Barnopriyo Barua, Priyank Palod, Manvi Garg, Sidhartha Satapathy,
+  Samuel Bushi, Kumar Ayush, Krishna~Sai Rohith, Tulasi Gamidi, Pawan Goyal,
+  et~al.
+\newblock {OCR++: A Robust Framework For Information Extraction from Scholarly
+  Articles}.
+\newblock \emph{arXiv}, 2016.
+\newblock URL \url{http://arxiv.org/abs/1609.06423v3}.
+
+\bibitem[Skarlinski et~al.(2024)Skarlinski, Cox, Laurent, Braza, Hinks,
+  Hammerling, Ponnapati, Rodriques, and White]{ref268}
+Michael Skarlinski, Sam Cox, Jon~M. Laurent, James~D. Braza, Michaela~M. Hinks,
+  Michael~J. Hammerling, Manvitha Ponnapati, Samuel~G. Rodriques, and Andrew~D.
+  White.
+\newblock {Language agents achieve superhuman synthesis of scientific
+  knowledge}.
+\newblock \emph{arXiv}, 2024.
+\newblock \doi{10.48550/arxiv.2409.13740}.
+\newblock URL \url{http://arxiv.org/abs/2409.13740}.
+
+\bibitem[Smith et~al.(2016)Smith, Katz, Niemeyer, and Group]{ref024}
+Arfon~M. Smith, Daniel~S. Katz, Kyle~Evan Niemeyer, and FORCE11 Software
+  Citation~Working Group.
+\newblock {Software citation principles}.
+\newblock \emph{PeerJ Computer Science}, 2016.
+\newblock \doi{10.7717/peerj-cs.86}.
+\newblock URL \url{https://doi.org/10.7717/peerj-cs.86}.
+
+\bibitem[Sohrabi et~al.(2021)Sohrabi, Franchi, Mathew, Kerwan, Nicola, Griffin,
+  Agha, and Agha]{ref008}
+Catrin Sohrabi, Thomas Franchi, Ginimol Mathew, Ahmed Kerwan, Maria Nicola,
+  M.~Griffin, Maliha Agha, and Riaz~Ahmed Agha.
+\newblock {PRISMA 2020 statement: What's new and the importance of reporting
+  guidelines}.
+\newblock \emph{International Journal of Surgery}, 2021.
+\newblock \doi{10.1016/j.ijsu.2021.105918}.
+\newblock URL \url{https://doi.org/10.1016/j.ijsu.2021.105918}.
+
+\bibitem[Soni et~al.(2026{\natexlab{a}})Soni, Ketankumar, and Nakum]{ref263}
+Saxi Soni, Patel Ketankumar, and Zeel Nakum.
+\newblock {Efficient Metadata Extraction from Scientific Texts via Lexical and
+  Semantic Modeling}.
+\newblock \emph{International conference Computer Networks and Inventive
+  Communication Technologies}, 2026{\natexlab{a}}.
+\newblock \doi{10.1109/iccnct68477.2026.11590259}.
+\newblock URL \url{https://doi.org/10.1109/iccnct68477.2026.11590259}.
+
+\bibitem[Soni et~al.(2026{\natexlab{b}})Soni, Ketankumar, and Nakum]{ref295}
+Saxi Soni, Patel Ketankumar, and Zeel Nakum.
+\newblock {A Comprehensive Review of Methods, Frameworks, and Domains for
+  Metadata Extraction from Scientific Texts}.
+\newblock \emph{International Journal of Scientific Research in Computer
+  Science, Engineering and Information Technology}, 2026{\natexlab{b}}.
+\newblock \doi{10.32628/cseit261218}.
+\newblock URL \url{https://doi.org/10.32628/cseit261218}.
+
+\bibitem[Soric et~al.(2026)Soric, Gracianne, Manolescu, and Senellart]{ref177}
+Marijan Soric, Cécile Gracianne, Ioana Manolescu, and Pierre~P. Senellart.
+\newblock {Benchmarking Table Extraction from Heterogeneous Scientific PDF
+  Documents}.
+\newblock \emph{ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+  (KDD)}, 2026.
+\newblock \doi{10.1145/3770855.3817462}.
+\newblock URL \url{https://doi.org/10.1145/3770855.3817462}.
+
+\bibitem[Spiță and Schipor(2026)]{ref098}
+Mihai-Emanuel Spiță and Ovidiu-Andrei Schipor.
+\newblock {Scholar Augment: An End-to-End Multi-LLM Platform for Accelerating
+  Systematic Literature Reviews and Semantic Corpus Analysis}.
+\newblock \emph{International Conference on Development and Application Systems
+  (DAS)}, 2026.
+\newblock \doi{10.1109/das69882.2026.11553334}.
+\newblock URL \url{https://doi.org/10.1109/das69882.2026.11553334}.
+
+\bibitem[Srivastava et~al.(2018)Srivastava, Adusumilli, Boyce, Garijo,
+  Ratnakar, Mayani, Yu, Machiraju, Gil, and Mallick]{ref237}
+Arunima Srivastava, Ravali Adusumilli, Hunter Boyce, Daniel Garijo, Varun
+  Ratnakar, Rajiv Mayani, Thomas~Von Yu, Raghu Machiraju, Yolanda Gil, and
+  Parag Mallick.
+\newblock {Semantic workflows for benchmark challenges: Enhancing
+  comparability, reusability and reproducibility}.
+\newblock \emph{Pacific Symposium on Biocomputing (PSB)}, 2018.
+\newblock \doi{10.1142/9789813279827_0019}.
+\newblock URL \url{https://doi.org/10.1142/9789813279827_0019}.
+
+\bibitem[Steijger et~al.(2026)Steijger, Thissen, Aarts, Verbeek, de~Vugt, and
+  Christie]{ref063}
+D.J.M. Steijger, Stella Thissen, Sil Aarts, Hilde Verbeek, Marjolein~Elizabeth
+  de~Vugt, and Hannah~Liane Christie.
+\newblock {Performance of Two AI Approaches in ASReview Compared With Manual
+  Screening for Dementia Care Literature Screening: Comparative Analysis}.
+\newblock \emph{JMIR Formative Research}, 2026.
+\newblock \doi{10.2196/84989}.
+\newblock URL \url{https://doi.org/10.2196/84989}.
+
+\bibitem[Su et~al.(2025)Su, Chen, and Zhao]{ref198}
+Wenhao Su, Siyu Chen, and Chloe Zhao.
+\newblock {Budgeted Multi-Hop Retrieval Agent for Compositional Question
+  Answering: A Retrieval-Policy Evaluation on the Official MultiHop-RAG
+  Benchmark}.
+\newblock \emph{Journal of Technology Informatics and Engineering}, 2025.
+\newblock \doi{10.51903/jtie.v4i3.543}.
+\newblock URL \url{https://doi.org/10.51903/jtie.v4i3.543}.
+
+\bibitem[Sun et~al.(2026)Sun, Cheuk, Chon, Kim, Park, Son, and Moon]{ref057}
+Owen Sun, Michelle Cheuk, Jessica Chon, Gyumin Kim, Jaehee Park, Joonho Son,
+  and Hojin Moon.
+\newblock {Large language models accelerate dataset screening for meta-analysis
+  in biomedical data repositories}.
+\newblock \emph{Scientific Data}, 2026.
+\newblock \doi{10.1038/s41597-026-08323-8}.
+\newblock URL \url{https://doi.org/10.1038/s41597-026-08323-8}.
+
+\bibitem[Swab(2026)]{ref041}
+Michelle Swab.
+\newblock {Comparing the performance of narrow vs. broad search strategies when
+  using machine learning-based software for title/abstract screening}.
+\newblock \emph{Journal of the Medical Library Association JMLA}, 2026.
+\newblock \doi{10.5195/jmla.2026.2286}.
+\newblock URL \url{https://doi.org/10.5195/jmla.2026.2286}.
+
+\bibitem[T et~al.(2025)T, L, M, O, and R]{ref135}
+Ifargan T, Hafner L, Kern M, Alcalay O, and Kishony R.
+\newblock {Autonomous LLM-Driven Research - from Data to Human-Verifiable
+  Research Papers.}
+\newblock \emph{NEJM AI}, 2025.
+\newblock \doi{10.1056/aioa2400555}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42932458/}.
+
+\bibitem[T et~al.(2026)T, H, MS, and T]{ref077}
+Qiu T, Jiang H, Chen MS, and Lin T.
+\newblock {A prompt-based tutorial for large language model-assisted screening
+  in systematic reviews and meta-analyses.}
+\newblock \emph{International journal of technology assessment in health care},
+  2026.
+\newblock \doi{10.1017/s0266462326104073}.
+\newblock URL \url{https://doi.org/10.1017/s0266462326104073}.
+
+\bibitem[T(2026)]{ref100}
+Susnjak T.
+\newblock {A reproducible optimisation protocol for calibrating prompt-based
+  large language model workflows in evidence synthesis.}
+\newblock \emph{MethodsX}, 2026.
+\newblock \doi{10.1016/j.mex.2026.104041}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42518752/}.
+
+\bibitem[Tan and D'Souza(2026)]{ref102}
+Zhiyin Tan and Jennifer D'Souza.
+\newblock {Diagnosing Structural Failures in LLM-Based Evidence Extraction for
+  Meta-Analysis}.
+\newblock \emph{arXiv}, 2026.
+\newblock URL \url{http://arxiv.org/abs/2602.10881v1}.
+
+\bibitem[Tanaka et~al.(2024)Tanaka, Barry, Kuruvanthodi, Moses, Giammona, Herr,
+  Elkaref, and Mel]{ref138}
+Shinnosuke Tanaka, James Barry, Vishnudev Kuruvanthodi, Movina Moses,
+  Maxwell~J. Giammona, Nathan Herr, Mohab Elkaref, and Geeth~De Mel.
+\newblock {KnowledgeHub: An end-to-end Tool for Assisted Scientific Discovery}.
+\newblock \emph{arXiv}, 2024.
+\newblock \doi{10.24963/ijcai.2024/1039}.
+\newblock URL \url{http://arxiv.org/abs/2406.00008v2}.
+
+\bibitem[TH et~al.(2024)TH, N, E, JC, J, K, S, M, C, S, et~al.]{ref018}
+Barker TH, Habibi N, Aromataris E, Stone JC, Leonardi-Bee J, Sears K, Hasanoff
+  S, Klugar M, Tufanaru C, Moola S, et~al.
+\newblock {The revised JBI critical appraisal tool for the assessment of risk
+  of bias for quasi-experimental studies.}
+\newblock \emph{JBI evidence synthesis}, 2024.
+\newblock \doi{10.11124/jbies-23-00268}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/38287725/}.
+
+\bibitem[TH et~al.(2025)TH, S, E, JC, J, K, N, M, C, S, et~al.]{ref019}
+Barker TH, Hasanoff S, Aromataris E, Stone JC, Leonardi-Bee J, Sears K, Habibi
+  N, Klugar M, Tufanaru C, Moola S, et~al.
+\newblock {The revised JBI critical appraisal tool for the assessment of risk
+  of bias for cohort studies.}
+\newblock \emph{JBI evidence synthesis}, 2025.
+\newblock \doi{10.11124/jbies-24-00103}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/39177422/}.
+
+\bibitem[TH et~al.(2026)TH, S, E, JC, J, K, M, C, S, XL, et~al.]{ref020}
+Barker TH, Hasanoff S, Aromataris E, Stone JC, Leonardi-Bee J, Sears K, Klugar
+  M, Tufanaru C, Moola S, Liu XL, et~al.
+\newblock {The revised JBI critical appraisal tool for the assessment of risk
+  of bias for analytical cross-sectional studies.}
+\newblock \emph{JBI evidence synthesis}, 2026.
+\newblock \doi{10.11124/jbies-24-00523}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/40521701/}.
+
+\bibitem[Thakur et~al.(2021)Thakur, Reimers, Rücklé, Srivastava, and
+  Gurevych]{ref190}
+Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek Srivastava, and Iryna
+  Gurevych.
+\newblock {BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of
+  Information Retrieval Models}.
+\newblock \emph{arXiv}, 2021.
+\newblock URL \url{http://arxiv.org/abs/2104.08663v4}.
+
+\bibitem[Tian et~al.(2026)Tian, Xu, Jin, Kang, and Han]{ref266}
+Runchu Tian, Xueqiang Xu, Bowen Jin, SeongKu Kang, and Jiawei Han.
+\newblock {CoRank: LLM-Based Compact Reranking with Document Features for
+  Scientific Retrieval}.
+\newblock \emph{ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+  (KDD)}, 2026.
+\newblock \doi{10.1145/3770855.3818844}.
+\newblock URL \url{https://doi.org/10.1145/3770855.3818844}.
+
+\bibitem[Tian et~al.(2024)Tian, Zhang, and Feng]{ref122}
+Yu~Tian, Shaolei Zhang, and Yang Feng.
+\newblock {Auto-RAG: Autonomous Retrieval-Augmented Generation for Large
+  Language Models}.
+\newblock \emph{arXiv}, 2024.
+\newblock \doi{10.48550/arxiv.2411.19443}.
+\newblock URL \url{http://arxiv.org/abs/2411.19443}.
+
+\bibitem[Tie et~al.(2026)Tie, Shi, Song, Huang, Sheng, Zhou, Liu, Zhou, Chen,
+  Xu, et~al.]{ref134}
+Guiyao Tie, Jiawen Shi, Dingjie Song, Yixiao Huang, Ziji Sheng, Xueyang Zhou,
+  Daizong Liu, Pan Zhou, Yongchao Chen, Ran Xu, et~al.
+\newblock {AutoResearch AI: Towards AI-Powered Research Automation for
+  Scientific Discovery}.
+\newblock \emph{arXiv}, 2026.
+\newblock URL \url{http://arxiv.org/abs/2605.23204v1}.
+
+\bibitem[Tilwani et~al.(2024)Tilwani, Saxena, Mohammadi, Padia, Raff, Sheth,
+  Parthasarathy, and Gaur]{ref202}
+Deepa Tilwani, Yash Saxena, Seyedali Mohammadi, Ankur Padia, Edward Raff, Amit
+  Sheth, Srinivasan Parthasarathy, and Manas Gaur.
+\newblock {Abstention vs. Hallucination: Benchmarking LLM Source Attribution
+  for Scientific Citations}.
+\newblock \emph{arXiv}, 2024.
+\newblock \doi{10.48550/arxiv.2405.02228}.
+\newblock URL \url{https://arxiv.org/abs/2405.02228}.
+
+\bibitem[TJ et~al.(2026)TJ, SAS, M, E, SA, C, F, A, L, CU, et~al.]{ref081}
+Adam TJ, Abosabie SAS, Dittmer M, Wolf E, Abosabie SA, Behnke C, Baier F,
+  Weickmann A, Köser L, Correll CU, et~al.
+\newblock {Prompt engineering of large language models for paper screening in
+  medical meta-analyses and systematic reviews: A prospective comparative
+  study.}
+\newblock \emph{Research synthesis methods}, 2026.
+\newblock \doi{10.1017/rsm.2026.10093}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41974628/}.
+
+\bibitem[Tkaczyk(2017)]{ref292}
+Dominika Tkaczyk.
+\newblock {New Methods for Metadata Extraction from Scientific Literature}.
+\newblock \emph{arXiv}, 2017.
+\newblock \doi{10.48550/arxiv.1710.10201}.
+\newblock URL \url{http://arxiv.org/abs/1710.10201}.
+
+\bibitem[Tkaczyk et~al.(2015)Tkaczyk, Szostek, Fedoryszak, Dendek, and Łukasz
+  Bolikowski]{ref257}
+Dominika Tkaczyk, Paweł Szostek, Mateusz Fedoryszak, Piotr~Jan Dendek, and
+  Łukasz Bolikowski.
+\newblock {CERMINE: automatic extraction of structured metadata from scientific
+  literature}.
+\newblock \emph{International Journal on Document Analysis and Recognition
+  (IJDAR)}, 2015.
+\newblock \doi{10.1007/s10032-015-0249-8}.
+\newblock URL \url{https://doi.org/10.1007/s10032-015-0249-8}.
+
+\bibitem[van~de Schoot et~al.(2021)van~de Schoot, Bruin, Schram, Zahedi,
+  de~Boer, Weijdema, Kramer, Huijts, Hoogerwerf, Ferdinands, et~al.]{ref029}
+Rens van~de Schoot, Jonathan~De Bruin, Raoul~D. Schram, Parisa Zahedi, Jan
+  de~Boer, Felix Weijdema, Bianca M.~R. Kramer, Martijn Huijts, Maarten
+  Hoogerwerf, Gerbrich Ferdinands, et~al.
+\newblock {An open source machine learning framework for efficient and
+  transparent systematic reviews}.
+\newblock \emph{Nature Machine Intelligence}, 2021.
+\newblock \doi{10.1038/s42256-020-00287-7}.
+\newblock URL \url{https://doi.org/10.1038/s42256-020-00287-7}.
+
+\bibitem[van Dijk et~al.(2023)van Dijk, Brusse-Keizer, Bucsán, van~der Palen,
+  Doggen, and Lenferink]{ref050}
+Sanne H~B van Dijk, Marjolein G~J Brusse-Keizer, Charlotte~Cecile Bucsán,
+  Job~A.M. van~der Palen, Carine~J.M. Doggen, and Anke Lenferink.
+\newblock {Artificial intelligence in systematic reviews: promising when
+  appropriately used}.
+\newblock \emph{BMJ Open}, 2023.
+\newblock \doi{10.1136/bmjopen-2023-072254}.
+\newblock URL \url{https://doi.org/10.1136/bmjopen-2023-072254}.
+
+\bibitem[Verdonschot et~al.(2026)Verdonschot, Dilles, Cahir, Graef, Holis,
+  Frydenlund, Denig, Grimes, Karapinar-Çarkit, and Schor]{ref042}
+Rinus~Gerardus Verdonschot, Tinne Dilles, Caitríona Cahir, Marjan~De Graef,
+  Renata~Vesela Holis, Juliane Frydenlund, Petra Denig, Tamasine Grimes, Fatma
+  Karapinar-Çarkit, and Marieke Schor.
+\newblock {To include or not to include? A prescription from the pharmacy on
+  how to use active learning-assisted screening in systematic reviews}.
+\newblock \emph{Systematic Reviews}, 2026.
+\newblock \doi{10.1186/s13643-026-03185-y}.
+\newblock URL \url{https://doi.org/10.1186/s13643-026-03185-y}.
+
+\bibitem[Veroniki et~al.(2021)Veroniki, Tsokani, Zevgiti, Pagkalidou, Kontouli,
+  AMBARCIOĞLU, Pandis, Lunny, Nikolakopoulou, Papakonstantinou,
+  et~al.]{ref034}
+Areti~Angeliki Veroniki, Sofia Tsokani, Stella Zevgiti, Irene Pagkalidou,
+  Katerina-Maria Kontouli, Pınar AMBARCIOĞLU, Nikos Pandis, Carole Lunny,
+  Adriani Nikolakopoulou, Theodoros Papakonstantinou, et~al.
+\newblock {Do reporting guidelines have an impact? Empirical assessment of
+  changes in reporting before and after the PRISMA extension statement for
+  network meta-analysis}.
+\newblock \emph{Systematic Reviews}, 2021.
+\newblock \doi{10.1186/s13643-021-01780-9}.
+\newblock URL \url{https://doi.org/10.1186/s13643-021-01780-9}.
+
+\bibitem[VN et~al.(2025)VN, LP, F, M, and RK]{ref253}
+Fontanive VN, Müller LP, Riva F, Seoane M, and Celeste RK.
+\newblock {Development and validation of high-sensitivity and high-specificity
+  pubmed search filters for systematic and non-systematic reviews.}
+\newblock \emph{BMC medical research methodology}, 2025.
+\newblock \doi{10.1186/s12874-025-02666-3}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41023830/}.
+
+\bibitem[W et~al.(2022)W, L, DC, WJ, and Z]{ref196}
+Kim W, Yeganova L, Comeau DC, Wilbur WJ, and Lu~Z.
+\newblock {Towards a unified search: Improving PubMed retrieval with full
+  text.}
+\newblock \emph{Journal of biomedical informatics}, 2022.
+\newblock \doi{10.1016/j.jbi.2022.104211}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/36152950/}.
+
+\bibitem[Wahle et~al.(2022)Wahle, Ruas, Kirstein, and Gipp]{ref228}
+Jan~Philip Wahle, Terry Ruas, Frederic Kirstein, and Béla Gipp.
+\newblock {How Large Language Models are Transforming Machine-Paraphrase
+  Plagiarism}.
+\newblock \emph{Conference on Empirical Methods in Natural Language Processing
+  (EMNLP)}, 2022.
+\newblock \doi{10.18653/v1/2022.emnlp-main.62}.
+\newblock URL \url{https://doi.org/10.18653/v1/2022.emnlp-main.62}.
+
+\bibitem[Wang et~al.(2025{\natexlab{a}})Wang, Zhao, Tallent, and Guo]{ref229}
+Baiqiang Wang, Dongfang Zhao, Nathan~R. Tallent, and Luanzheng Guo.
+\newblock {On The Reproducibility Limitations of RAG Systems}.
+\newblock \emph{arXiv}, 2025{\natexlab{a}}.
+\newblock \doi{10.48550/arxiv.2509.18869}.
+\newblock URL \url{http://arxiv.org/abs/2509.18869}.
+
+\bibitem[Wang et~al.(2024{\natexlab{a}})Wang, Xu, Zhao, Ouyang, Wu, Zhao, Xu,
+  Liu, Qu, Shang, et~al.]{ref161}
+Bin Wang, Chao Xu, Xiaomeng Zhao, Linke Ouyang, Fan Wu, Zhiyuan Zhao, Rui Xu,
+  Kaiwen Liu, Yuan Qu, Fukai Shang, et~al.
+\newblock {MinerU: An Open-Source Solution for Precise Document Content
+  Extraction}.
+\newblock \emph{arXiv}, 2024{\natexlab{a}}.
+\newblock \doi{10.48550/arxiv.2409.18839}.
+\newblock URL \url{http://arxiv.org/abs/2409.18839}.
+
+\bibitem[Wang et~al.(2024{\natexlab{b}})Wang, Ma, Feng, Zhang, Yang, Zhang,
+  Chen, Tang, Chen, Lin, et~al.]{ref156}
+Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan
+  Chen, Jiakai Tang, Xu~Chen, Yankai Lin, et~al.
+\newblock {A survey on large language model based autonomous agents}.
+\newblock \emph{Frontiers of Computer Science}, 2024{\natexlab{b}}.
+\newblock \doi{10.1007/s11704-024-40231-1}.
+\newblock URL \url{https://doi.org/10.1007/s11704-024-40231-1}.
+
+\bibitem[Wang et~al.(2025{\natexlab{b}})Wang, Huey, Sheng, Mehta, and
+  Wang]{ref094}
+Xingbo Wang, Samantha~Lee Huey, Rui Sheng, Saurabh Mehta, and Fei Wang.
+\newblock {SciDaSynth: Interactive Structured Data Extraction From Scientific
+  Literature With Large Language Model}.
+\newblock \emph{Campbell Systematic Reviews}, 2025{\natexlab{b}}.
+\newblock \doi{10.1002/cl2.70073}.
+\newblock URL \url{https://doi.org/10.1002/cl2.70073}.
+
+\bibitem[Wei et~al.(2026)Wei, Wang, Guo, Wu, Wang, Wang, Yu, Wang, and
+  Zhu]{ref243}
+Jing-Xuan Wei, Zhen-Yang Wang, Zheng Guo, Xiao-Ming Wu, Fu-Qiang Wang,
+  Xin-Chong Wang, Bi-Hui Yu, Yi-Ning Wang, and Jun-Nan Zhu.
+\newblock {VisProve: Learning Typed Visual Provenance for Scientific Document
+  Question Answering}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2611.10642}.
+\newblock URL
+  \url{https://www.semanticscholar.org/paper/65bcfcc27732d243695837d5c449906475eaa549}.
+
+\bibitem[WM et~al.(2018)WM, ML, F, and J]{ref252}
+Bramer WM, Rethlefsen ML, Mast F, and Kleijnen J.
+\newblock {Evaluation of a new method for librarian-mediated literature
+  searches for systematic reviews.}
+\newblock \emph{Research synthesis methods}, 2018.
+\newblock \doi{10.1002/jrsm.1279}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/29073718/}.
+
+\bibitem[Wu et~al.(2026)Wu, Liu, Zhang, Zou, Zhang, Chen, Liang, Wang, Wang,
+  Zang, et~al.]{ref164}
+Shenxi Wu, Yuhong Liu, Haosong Zhang, Tongjin Zou, Yanxun Zhang, Gaochang Chen,
+  Dun Liang, Jiaqi Wang, Zhecan~James Wang, Yuhang Zang, et~al.
+\newblock {SciDocBench: A Workflow-Centered Benchmark and Data Pipeline for
+  Scientific Document Understanding}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2609.05141}.
+\newblock URL \url{https://arxiv.org/abs/2609.05141}.
+
+\bibitem[Wu et~al.(2025)Wu, Ma, Luo, Li, Shi, Chang, Lin, Luo, Pei, Du,
+  et~al.]{ref148}
+Shican Wu, Xiao Ma, Dehui Luo, Lulu Li, Xiangcheng Shi, Xin Chang, Xiaoyun Lin,
+  Ran Luo, Chunlei Pei, Changying Du, et~al.
+\newblock {Automated literature research and review-generation method based on
+  large language models}.
+\newblock \emph{National Science Review}, 2025.
+\newblock \doi{10.1093/nsr/nwaf169}.
+\newblock URL \url{https://doi.org/10.1093/nsr/nwaf169}.
+
+\bibitem[Xu et~al.(2026)Xu, Qiu, Sun, Miao, Wu, Li, Wang, Lu, Zhang, Hu,
+  et~al.]{ref204}
+Zuyao Xu, Yuqi Qiu, Lu~Sun, Fasheng Miao, Fubin Wu, Xiang Li, Xinyi Wang,
+  Haozhe Lu, ZhengZe Zhang, Yuxin Hu, et~al.
+\newblock {GhostCite: A Large-Scale Analysis of Citation Validity in the Age of
+  Large Language Models}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2602.06718}.
+\newblock URL \url{https://arxiv.org/abs/2602.06718}.
+
+\bibitem[Y et~al.(2026{\natexlab{a}})Y, X, Y, X, Z, J, YW, P, PC, and
+  L]{ref065}
+Li~Y, Du~X, Wang Y, Chen X, Zhou Z, Lian J, Chuang YW, Hong P, Hou PC, and Zhou
+  L.
+\newblock {AI-assisted literature screening: A hybrid approach using large
+  language models and retrieval-augmented generation.}
+\newblock \emph{International journal of medical informatics},
+  2026{\natexlab{a}}.
+\newblock \doi{10.1016/j.ijmedinf.2025.106205}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/41325716/}.
+
+\bibitem[Y et~al.(2026{\natexlab{b}})Y, B, S, S, X, Y, S, H, Y, D,
+  et~al.]{ref103}
+Wang Y, Tang B, Wu~S, Bei S, Gao X, Wu~Y, Liu S, Hu~H, Meng Y, Kong D, et~al.
+\newblock {OmniExtract: an automatic data extraction tool based on large
+  language model and prompt engineering.}
+\newblock \emph{Online}, 2026{\natexlab{b}}.
+\newblock \doi{10.1093/bib/bbag502}.
+\newblock URL \url{https://doi.org/10.1093/bib/bbag502}.
+
+\bibitem[Y et~al.(2026{\natexlab{c}})Y, R, M, M, and L]{ref288}
+Wijesekara Y, Brahma R, Lotfi M, Vollmer M, and Kaderali L.
+\newblock {VectorSage: enhancing PubMed article retrieval with advanced
+  semantic search.}
+\newblock \emph{Online}, 2026{\natexlab{c}}.
+\newblock \doi{10.1093/bioadv/vbag116}.
+\newblock URL \url{https://doi.org/10.1093/bioadv/vbag116}.
+
+\bibitem[Yang and Wang(2026)]{ref153}
+Eddie Yang and Dashun Wang.
+\newblock {Benchmark Illusion: Disagreement among LLMs and Its Scientific
+  Consequences}.
+\newblock \emph{arXiv}, 2026.
+\newblock \doi{10.48550/arxiv.2602.11898}.
+\newblock URL \url{http://arxiv.org/abs/2602.11898}.
+
+\bibitem[Yang and Hsu(2022)]{ref293}
+Huichen Yang and William~W.Y. Hsu.
+\newblock {Automatic metadata information extraction from scientific literature
+  using deep neural networks}.
+\newblock \emph{International Conference on Machine Vision}, 2022.
+\newblock \doi{10.1117/12.2623554}.
+\newblock URL \url{https://doi.org/10.1117/12.2623554}.
+
+\bibitem[YC et~al.(2026)YC, R, JCK, Z, HP, CJ, and C]{ref082}
+Liu YC, Yang R, Liew JCK, Yin Z, Foote HP, Lindsell CJ, and Hong C.
+\newblock {Leveraging LLMs for Title and Abstract Screening for Systematic
+  Review: A Cost-effective Dynamic Few-shot Learning Approach.}
+\newblock \emph{Journal of healthcare informatics research}, 2026.
+\newblock \doi{10.1007/s41666-026-00246-8}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42666370/}.
+
+\bibitem[Yepes et~al.(2021)Yepes, Xu, and Burdick]{ref165}
+Antonio~Jimeno Yepes, Zhong Xu, and Douglas Burdick.
+\newblock {ICDAR 2021 Competition on Scientific Literature Parsing}.
+\newblock \emph{Lecture Notes in Computer Science}, 2021.
+\newblock \doi{10.1007/978-3-030-86337-1_40}.
+\newblock URL \url{https://doi.org/10.1007/978-3-030-86337-1_40}.
+
+\bibitem[YN et~al.(2024)YN, JH, HS, EJ, J, S, and SR]{ref150}
+Gwon YN, Kim JH, Chung HS, Jung EJ, Chun J, Lee S, and Shim SR.
+\newblock {The Use of Generative AI for Scientific Literature Searches for
+  Systematic Reviews: ChatGPT and Microsoft Bing AI Performance Evaluation.}
+\newblock \emph{JMIR medical informatics}, 2024.
+\newblock \doi{10.2196/51187}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/38771247/}.
+
+\bibitem[Yousaf(2025)]{ref158}
+Muhammad~Nadeem Yousaf.
+\newblock {Practical Considerations and Ethical Implications of Using
+  Artificial Intelligence in Writing Scientific Manuscripts}.
+\newblock \emph{ACG Case Reports Journal}, 2025.
+\newblock \doi{10.14309/crj.0000000000001629}.
+\newblock URL \url{https://doi.org/10.14309/crj.0000000000001629}.
+
+\bibitem[YT et~al.(2026)YT, YC, YN, Z, W, HN, RY, W, and C]{ref015}
+Xiong YT, Wang YC, Sun YN, Zhan Z, Liu W, Liu HN, Meng RY, Tang W, and Liu C.
+\newblock {Impact of prompt engineering on large language models for risk of
+  bias assessment: a comparative study.}
+\newblock \emph{BMJ evidence-based medicine}, 2026.
+\newblock \doi{10.1136/bmjebm-2025-114055}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42144258/}.
+
+\bibitem[Yu et~al.(2026)Yu, Zhang, Liang, Gu, Lou, Li, Dong, Zhang, Wang, Tang,
+  et~al.]{ref155}
+Ming Yu, Zhicheng Zhang, Mingfu Liang, Xinyu Gu, Wenjie Lou, Yuqiang Li,
+  Nanqing Dong, Chi Zhang, Xiaosong Wang, Shixiang Tang, et~al.
+\newblock {ReThink: Hierarchical Recurrent Thinking for Autonomous Research}.
+\newblock \emph{arXiv}, 2026.
+\newblock URL \url{http://arxiv.org/abs/2612.50127v1}.
+
+\bibitem[Z et~al.(2026)Z, C, G, and S]{ref222}
+Liang Z, Sheffield C, Butera G, and Antani S.
+\newblock {Retrieve-Then-Verify for Evaluating Evidence Support and
+  Hallucination in Large Language Model-Generated Medical Information:
+  Empirical Study.}
+\newblock \emph{JMIR AI}, 2026.
+\newblock \doi{10.2196/93761}.
+\newblock URL \url{https://doi.org/10.2196/93761}.
+
+\bibitem[Zhang et~al.(2026)Zhang, Cao, Liu, and van Eck]{ref251}
+Lin Zhang, Zhe Cao, Jianhua Liu, and Nees~Jan van Eck.
+\newblock {Beyond openness: inclusiveness and usability of Chinese scholarly
+  data in OpenAlex}.
+\newblock \emph{Scientometrics}, 2026.
+\newblock \doi{10.1007/s11192-026-05664-4}.
+\newblock URL \url{https://doi.org/10.1007/s11192-026-05664-4}.
+
+\bibitem[Zhang and Abernethy(2024)]{ref208}
+Tianmai~M. Zhang and Neil~F. Abernethy.
+\newblock {Detecting Reference Errors in Scientific Literature with Large
+  Language Models}.
+\newblock \emph{PubMed Central}, 2024.
+\newblock \doi{10.48550/arxiv.2411.06101}.
+\newblock URL \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12919499/}.
+
+\bibitem[Zhang et~al.(2021)Zhang, Nie, Ramamurthy, and Song]{ref130}
+Yuyu Zhang, Ping Nie, Arun Ramamurthy, and Le~Song.
+\newblock {Answering Any-hop Open-domain Questions with Iterative Document
+  Reranking}.
+\newblock \emph{International ACM SIGIR Conference on Research and Development
+  in Information Retrieval (SIGIR)}, 2021.
+\newblock \doi{10.1145/3404835.3462853}.
+\newblock URL \url{https://doi.org/10.1145/3404835.3462853}.
+
+\bibitem[Zheng et~al.(2026)Zheng, Saffari, Xu, Tian, Yongjia, Xu, Cui, Liu,
+  Yang, and Tian]{ref016}
+Qingyong Zheng, Seyed~Ehsan Saffari, Jianguo Xu, Min Tian, ZHOU Yongjia, Caihua
+  Xu, Yating Cui, Ming Liu, Fengwen Yang, and Jinhui Tian.
+\newblock {Risk of Bias Assessment Tools for Evidence Synthesis: Evolution,
+  Comparison, and Future Directions in the Era of Artificial Intelligence}.
+\newblock \emph{Acupuncture and Herbal Medicine}, 2026.
+\newblock \doi{10.1097/hm9.0000000000000220}.
+\newblock URL \url{https://doi.org/10.1097/hm9.0000000000000220}.
+
+\bibitem[Zheng et~al.(2025)Zheng, Deng, Tsang, Wang, Bai, Wang, and
+  Song]{ref133}
+Tianshi Zheng, Zheye Deng, Hong~Ting Tsang, Weiqi Wang, Jiaxin Bai, Zihao Wang,
+  and Yangqiu Song.
+\newblock {From Automation to Autonomy: A Survey on Large Language Models in
+  Scientific Discovery}.
+\newblock \emph{arXiv}, 2025.
+\newblock URL \url{http://arxiv.org/abs/2505.13259v3}.
+
+\bibitem[Zhi et~al.(2026)Zhi, Yang, Li, and Ma]{ref117}
+Sheng-Xuan Zhi, Ming-Kai Yang, Jia-Chen Li, and Jing Ma.
+\newblock {Retrieval-Augmented Generation for Trustworthy Science
+  Communication: A Review of Methods, Applications, and Evaluation Frameworks}.
+\newblock \emph{Journal of Artificial Intelligence and Science Communication},
+  2026.
+\newblock \doi{10.54963/jaisc.v2i3.118119}.
+\newblock URL
+  \url{https://www.semanticscholar.org/paper/53aa90364dc2096a547acc77ae7ba1175dcd193e}.
+
+\bibitem[Zhong et~al.(2026)Zhong, Yirga, Ma, Le, and Hu]{ref201}
+Sijia Zhong, Tamir Yirga, Yijia Ma, Thai Le, and Yifan Hu.
+\newblock {Dreaming Up Authors: Factual Prevalence and LLM Hallucinations in
+  Academic Authorship Attribution}.
+\newblock \emph{Conference on Empirical Methods in Natural Language Processing
+  (EMNLP)}, 2026.
+\newblock \doi{10.18653/2026.emnlp-main.2372}.
+\newblock URL \url{https://doi.org/10.18653/2026.emnlp-main.2372}.
+
+\bibitem[Zhu et~al.(2024)Zhu, Hwang, Dugan, and Callison-Burch]{ref129}
+Andrew Zhu, Alyssa Hwang, Liam~D. Dugan, and Chris Callison-Burch.
+\newblock {FanOutQA: A Multi-Hop, Multi-Document Question Answering Benchmark
+  for Large Language Models}.
+\newblock \emph{Proceedings of the conference - Association for Computational
+  Linguistics. Meeting}, 2024.
+\newblock \doi{10.18653/v1/2024.acl-short.2}.
+\newblock URL \url{https://doi.org/10.18653/v1/2024.acl-short.2}.
+
+\bibitem[Zhu et~al.(2025{\natexlab{a}})Zhu, Lai, Xie, Mou, Huang, Qi, Yang,
+  Jiang, Gan, Zeng, et~al.]{ref216}
+Lingxuan Zhu, Yancheng Lai, Jiarui Xie, Weiming Mou, Lihaoyun Huang, Chang Qi,
+  Tao Yang, Aimin Jiang, Wenyi Gan, Dongqiang Zeng, et~al.
+\newblock {Evaluating the potential risks of employing large language models in
+  peer review}.
+\newblock \emph{Clinical and Translational Discovery}, 2025{\natexlab{a}}.
+\newblock \doi{10.1002/ctd2.70067}.
+\newblock URL \url{https://doi.org/10.1002/ctd2.70067}.
+
+\bibitem[Zhu and Cole(2022)]{ref186}
+Miao Zhu and Jacqueline~M. Cole.
+\newblock {PDFDataExtractor: A Tool for Reading Scientific Text and
+  Interpreting Metadata from the Typeset Literature in the Portable Document
+  Format}.
+\newblock \emph{Journal of Chemical Information and Modeling}, 2022.
+\newblock \doi{10.1021/acs.jcim.1c01198}.
+\newblock URL \url{https://doi.org/10.1021/acs.jcim.1c01198}.
+
+\bibitem[Zhu et~al.(2026)Zhu, Colavizza, and Romanello]{ref211}
+Yurui Zhu, Giovanni Colavizza, and Matteo Romanello.
+\newblock {Benchmarking Large Language Models on Reference Extraction and
+  Parsing in the Social Sciences and Humanities}.
+\newblock \emph{CEUR Workshop Proceedings}, 2026.
+\newblock \doi{10.48550/arxiv.2603.13651}.
+\newblock URL \url{https://ceur-ws.org/Vol-4187/full-02.pdf}.
+
+\bibitem[Zhu et~al.(2025{\natexlab{b}})Zhu, Yuan, Wang, Liu, Liu, Deng, Chen,
+  Liu, Dou, and Wen]{ref195}
+Yutao Zhu, Huaying Yuan, Shuting Wang, Jiongnan Liu, Wenhan Liu, Chenlong Deng,
+  Haonan Chen, Zheng Liu, Zhicheng Dou, and Ji-Rong Wen.
+\newblock {Large Language Models for Information Retrieval: A Survey}.
+\newblock \emph{ACM Transactions on Information Systems}, 2025{\natexlab{b}}.
+\newblock \doi{10.1145/3748304}.
+\newblock URL \url{https://doi.org/10.1145/3748304}.
+
+\bibitem[Zorzela et~al.(2016)Zorzela, Loke, Ioannidis, Golder, Santaguida,
+  Altman, Moher, Vohra, and harms group]{ref010}
+Liliane Zorzela, Yoon~Kong Loke, John P.~A. Ioannidis, Su~Golder, Pasqualina~L.
+  Santaguida, Douglas~G. Altman, David Moher, Sunita Vohra, and PRISMA harms
+  group.
+\newblock {PRISMA harms checklist: improving harms reporting in systematic
+  reviews}.
+\newblock \emph{BMJ}, 2016.
+\newblock \doi{10.1136/bmj.i157}.
+\newblock URL \url{https://doi.org/10.1136/bmj.i157}.
+
+\bibitem[Á et~al.(2026)Á, A, J, J, Á, S, P, van Boven~JF, I, and Ágh
+  T]{ref072}
+Józwiak Á, Imre A, Hagymásy J, Tittmann J, Nagy Á, Kovács S, Kardas P, van
+  Boven~JF, Mommers I, and Ágh T.
+\newblock {REFLECTIVE-TIAB: cost-effective prompt optimization for large
+  language model-based title and abstract screening in literature reviews.}
+\newblock \emph{Expert review of pharmacoeconomics \& outcomes research}, 2026.
+\newblock \doi{10.1080/14737167.2026.2691995}.
+\newblock URL \url{https://pubmed.ncbi.nlm.nih.gov/42311049/}.
+
+\bibitem[Şahin et~al.(2025)Şahin, Kara, and Dirsehan]{ref097}
+Alperen Şahin, Burak~Can Kara, and Taşkın Dirsehan.
+\newblock {LitOrganizer: Automating the process of data extraction and
+  organization for scientific literature reviews}.
+\newblock \emph{SoftwareX}, 2025.
+\newblock \doi{10.1016/j.softx.2025.102198}.
+\newblock URL \url{https://doi.org/10.1016/j.softx.2025.102198}.
+
+\end{thebibliography}

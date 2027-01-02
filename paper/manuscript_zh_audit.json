@@ -1,0 +1,24 @@
+{
+  "file": "manuscript_zh.pdf",
+  "pages": 57,
+  "citation_keys_in_tex": 300,
+  "bibitems": 300,
+  "missing_from_bib": [],
+  "uncited_bibitems": [],
+  "duplicate_dois": 0,
+  "duplicate_titles": 0,
+  "unresolved_placeholders": false,
+  "author_placeholders": [
+    "[作者姓名]",
+    "[单位]",
+    "[邮箱]",
+    "[待作者补充。]"
+  ],
+  "word_count_pdf_text": 15532,
+  "pdf_warnings": {
+    "overfull_hbox": 0,
+    "undefined_citations": 0,
+    "missing_characters": 0
+  },
+  "note": "中文审校稿；参考文献保留英文原文；图 1 图内模块名保留英文"
+}

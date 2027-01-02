@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: STORM writing Wikipedia-like articles large language models
+  Plan: large language model(5 terms) AND wikipedia(2 terms) | facets: storm, writing
+  - openalex         ok           fetched=200   hits=188834 (2.4s) 
+  - arxiv            error        fetched=0     hits=None (12.2s) HTTP 429: Rate exceeded.
+  - pubmed           ok           fetched=41    hits=41 (4.1s) 
+  => unique=233 | core-relevant=122 | target=60 | TARGET MET | 12.2s
+  => outputs: results/key_storm
+  Top 5:
+    [1] (17.604) Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models (2024)
+    [2] (12.758) Wikipedia and large language models: perfect pairing or perfect storm? (2023)
+    [3] (10.637) Reducing Sentiment Bias in Language Models via Counterfactual Evaluation (2020)
+    [4] (9.011) WikiChat: Stopping the Hallucination of Large Language Model Chatbots by Few-Shot Groundin (2023)
+    [5] (8.907) WikiContradict: A Benchmark for Evaluating LLMs on Real-World Knowledge Conflicts from Wik (2024)

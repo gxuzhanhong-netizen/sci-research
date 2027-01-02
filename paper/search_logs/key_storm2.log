@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: Assisting Writing Wikipedia-like Articles From Scratch Large Language Models
+  Plan: large language model(5 terms) AND assisting(2 terms) | facets: writing, wikipedia, scratch
+  - openalex         ok           fetched=200   hits=2089977 (2.6s) 
+  - arxiv            ok           fetched=200   hits=None (25.1s) 
+  - pubmed           ok           fetched=120   hits=5198 (4.9s) 
+  => unique=493 | core-relevant=52 | target=8 | TARGET MET | 25.1s
+  => outputs: results/key_storm2
+  Top 5:
+    [1] (21.2) Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models (2024)
+    [2] (12.4) Performance Evaluation of Open-Source Large Language Models for Assisting Pathology Report (2026)
+    [3] (12.4) Assisting Research Proposal Writing with Large Language Models: Evaluation and Refinement (2025)
+    [4] (12.0) LessonPlanner: Assisting Novice Teachers to Prepare Pedagogy-Driven Lesson Plans with Larg (2024)
+    [5] (9.5) Large Language Models or AI Agents for English to Arabic Translation? An assessment on Wik (2026)

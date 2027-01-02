@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: GRADE emerging consensus rating quality evidence
+  Plan: consensus(3 terms) AND emerging(2 terms) AND evidence(2 terms) | facets: grade, rating, quality
+  - openalex         ok           fetched=200   hits=2059869 (2.9s) 
+  - arxiv            ok           fetched=116   hits=None (18.9s) 
+  - pubmed           ok           fetched=120   hits=9393 (4.2s) 
+  => unique=417 | core-relevant=151 | target=8 | TARGET MET | 19.0s
+  => outputs: results/key_grade
+  Top 5:
+    [1] (25.38) GRADE: an emerging consensus on rating quality of evidence and strength of recommendations (2008)
+    [2] (23.88) Korean Translation of the GRADE Series Published in the BMJ, ‘GRADE: An Emerging Consensus (2019)
+    [3] (17.171) Consensus Report of the 20th European Workshop on Periodontology: Contemporary and Emergin (2025)
+    [4] (17.122) An emerging consensus for open evaluation: 18 visions for the future of scientific publish (2012)
+    [5] (16.977) Study protocol for developing deprescribing clinical practice guidelines: evidence-based G (2025)

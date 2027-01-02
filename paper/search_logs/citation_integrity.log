@@ -1,0 +1,17 @@
+[sci-research v4.0.0] Query: citation verification hallucination bibliography metadata scholarly search
+  Plan: hallucination(2 terms) AND bibliography(2 terms) AND scholarly(2 terms) | facets: citation, verification, metadata, search
+  - openalex         ok           fetched=400   hits=4787 (5.6s) 
+  - semantic_scholar rate_limited fetched=0     hits=None (14.8s) HTTP 429: {"message": "Too Many Requests. Please wait and tr
+  - arxiv            ok           fetched=3     hits=None (2.6s) 
+  - pubmed           ok           fetched=3     hits=3 (2.9s) 
+  - europepmc        ok           fetched=88    hits=91 (4.0s) 
+  - crossref         ok           fetched=400   hits=379062 (8.2s) 
+  Stage 2 expansion: only 9/250 kept; re-querying 4 source(s) with extended synonyms
+  => unique=803 | core-relevant=9 | target=250 | SHORT | 29.5s
+  => outputs: results/citation_integrity
+  Top 5:
+    [1] (18.48) YinJian Scholarly MCP: Deterministic Academic Citation Verification, Retraction Auditing & (2026)
+    [2] (18.339) Automating Reference Integrity: An Empirical Evaluation of Detecting Hallucinated Citation (2026)
+    [3] (16.278) Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conference (2026)
+    [4] (15.98) CiteGuard: A Multi-Database Cross-Verification Framework for Detecting AI-Hallucinated Cit (2026)
+    [5] (13.8) The Book of Mormon Witnesses: An Annotated Bibliography and Evidentiary Guide (2026)

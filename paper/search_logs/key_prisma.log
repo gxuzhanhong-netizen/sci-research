@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: PRISMA 2020 statement updated guideline reporting systematic reviews
+  Plan: meta analysis(5 terms) AND statement(2 terms) | facets: prisma, updated, guideline, reporting
+  - openalex         ok           fetched=200   hits=3170574 (3.1s) 
+  - arxiv            ok           fetched=5     hits=None (9.8s) 
+  - pubmed           ok           fetched=108   hits=20865 (4.3s) 
+  => unique=294 | core-relevant=246 | target=8 | TARGET MET | 9.9s
+  => outputs: results/key_prisma
+  Top 5:
+    [1] (26.3) Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Statement (2009)
+    [2] (26.005) Do reporting guidelines have an impact? Empirical assessment of changes in reporting befor (2021)
+    [3] (24.388) Editorial: Review Articles, Systematic Reviews, Meta-Analysis, and the Updated Preferred R (2021)
+    [4] (23.951) PRISMA 2020 statement: What's new and the importance of reporting guidelines (2021)
+    [5] (22.3) Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 201 (2015)

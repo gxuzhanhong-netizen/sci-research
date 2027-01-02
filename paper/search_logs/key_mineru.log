@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: MinerU document content extraction
+  Plan: extraction(2 terms) AND document(2 terms) AND mineru(2 terms) | facets: content
+  - openalex         ok           fetched=200   hits=714 (2.9s) 
+  - arxiv            error        fetched=0     hits=None (59.0s) overall deadline reached
+  - pubmed           ok           fetched=0     hits=0 (1.4s) 
+  => unique=198 | core-relevant=11 | target=8 | TARGET MET | 59.1s
+  => outputs: results/key_mineru
+  Top 5:
+    [1] (16.349) MinerU: An Open-Source Solution for Precise Document Content Extraction (2024)
+    [2] (10.493) MonkeyOCR v1.5 Technical Report: Unlocking Robust Document Parsing for Complex Patterns (2025)
+    [3] (9.939) Promises and Challenges in Multimodal Document Mining with RAG and GraphRAG Technologies:  (2026)
+    [4] (9.8) TabulusBench: A Benchmark Dataset for Scientific Survey Table Extraction and Reference-Awa (2026)
+    [5] (9.8) pyonb: an open-source API and optical character recognition SDK for automated document-to- (2025)

@@ -1,0 +1,88 @@
+% Figure contract:
+% Core claim: SCI Research Beta keeps a single traceable evidence chain from a citation-budgeted request to an audited manuscript.
+% Prototype: four-lane horizontal pipeline (plan -> acquire -> structured reading -> synthesis/audit).
+% Evidence level: hero = four linked lanes; support = artifacts written to disk.
+% Could it be smaller: no; removing any lane breaks the end-to-end provenance claim.
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,backgrounds}
+
+\definecolor{deepblue}{RGB}{25,55,95}
+\definecolor{lightblue}{RGB}{235,241,248}
+\definecolor{softgreen}{RGB}{233,244,234}
+\definecolor{softorange}{RGB}{252,239,224}
+\definecolor{softgrey}{RGB}{246,246,246}
+
+\begin{document}
+\begin{tikzpicture}[
+  node distance=0.45cm and 0.42cm,
+  every node/.style={font=\footnotesize,text=black!88},
+  box/.style={draw=deepblue!75,rounded corners=2.5pt,fill=lightblue,align=center,
+              text width=2.65cm,minimum height=1.10cm,inner sep=4pt},
+  boxg/.style={box,fill=softgreen,draw=deepblue!55},
+  boxo/.style={box,fill=softorange,draw=deepblue!55},
+  arr/.style={-{Stealth[length=2.0mm,width'=0pt 0.5]},line width=0.75pt,draw=deepblue,
+              shorten >=1.5pt,shorten <=0.5pt},
+  arrd/.style={-{Stealth[length=1.8mm]},line width=0.7pt,draw=deepblue!65,densely dashed},
+  lane/.style={font=\scriptsize\bfseries,text=deepblue,align=left,text width=0.95cm},
+  group/.style={draw=deepblue!18,rounded corners=6pt,inner sep=6pt,fill=softgrey}
+]
+
+% ---------- Lane 1 ----------
+\node[boxo] (req) {Topic + scope\\+ constraints};
+\node[boxo,right=of req] (proto) {Agent protocol\\dependency check\\+ 2 pre-questions};
+\node[boxo,right=of proto] (budget) {Citation-budget planner\\$N$ cites $\rightarrow$ target,\\words, sections, figures};
+\node[boxo,right=of budget] (schedule) {Verification schedule\\deep-reading queue\\+ audit batches};
+\draw[arr] (req) -- (proto);
+\draw[arr] (proto) -- (budget);
+\draw[arr] (budget) -- (schedule);
+
+% ---------- Lane 2 ----------
+\node[box,below=1.02cm of req] (search) {Multi-source retrieval\\7 public APIs\\+ local cache};
+\node[box,right=of search] (lib) {Persistent library\\SQLite dedupe\\+ provenance};
+\node[box,right=of lib] (triage) {Offline HTML triage\\keep / maybe / exclude\\+ notes and tags};
+\node[boxg,right=of triage] (keep) {Verified keep pool\\BibTeX / RIS / CSL\\+ SHA-256 manifest};
+\draw[arr] (search) -- (lib);
+\draw[arr] (lib) -- (triage);
+\draw[arr] (triage) -- (keep);
+
+% ---------- Lane 3 ----------
+\node[box,below=1.02cm of search] (pdf) {PDF attachments\\papers + local files};
+\node[box,right=of pdf] (odl) {ODL extraction\\JSON + Markdown\\pages, boxes, tables};
+\node[box,right=of odl] (corpus) {Local corpus\\library records\\+ PDF text};
+\node[boxg,right=of corpus] (sag) {SAG2 local index\\incremental FTS5\\search / read / explore};
+\draw[arr] (pdf) -- (odl);
+\draw[arr] (odl) -- (corpus);
+\draw[arr] (corpus) -- (sag);
+
+% ---------- Lane 4 ----------
+\node[box,below=1.02cm of pdf] (matrix) {Claim--evidence matrix\\support / oppose, strength,\\quote or page locator};
+\node[box,right=of matrix] (draft) {Draft + TikZ figures\\section claims\\+ visual argument};
+\node[box,right=of draft] (audit) {Citation \& manuscript audit\\undefined keys, DOI check,\\overclaim scan};
+\node[boxg,right=of audit] (export) {Reproducible export\\LaTeX/PDF + refs\\+ manifests};
+\draw[arr] (matrix) -- (draft);
+\draw[arr] (draft) -- (audit);
+\draw[arr] (audit) -- (export);
+
+% ---------- Lane labels on the left ----------
+\node[lane,left=0.18cm of req] (l1) {1\\PLAN};
+\node[lane,left=0.18cm of search] (l2) {2\\ACQUIRE};
+\node[lane,left=0.18cm of pdf] (l3) {3\\READ};
+\node[lane,left=0.18cm of matrix] (l4) {4\\SYNTHESISE};
+
+% ---------- Background groups ----------
+\begin{scope}[on background layer]
+  \node[group,fit=(l1)(req)(schedule)] {};
+  \node[group,fit=(l2)(search)(keep)] {};
+  \node[group,fit=(l3)(pdf)(sag)] {};
+  \node[group,fit=(l4)(matrix)(export)] {};
+\end{scope}
+
+% ---------- Bidirectional coupling between lanes ----------
+\draw[arrd] (keep.south) -- node[right,font=\scriptsize,text=deepblue!75,align=left]{kept evidence\\feeds reading} (sag.north);
+\draw[arrd] (sag.south) -- node[right,font=\scriptsize,text=deepblue!75,align=left]{page/record\\locators} (matrix.north);
+\draw[arrd] (budget.south) -- node[right,font=\scriptsize,text=deepblue!75,align=left]{target $N$} (lib.north);
+\end{tikzpicture}
+\end{document}

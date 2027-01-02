@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: Semantic Scholar Open Data Platform
+  Plan: semantic(2 terms) AND platform(2 terms) AND scholar(2 terms) | facets: open, data
+  - openalex         ok           fetched=200   hits=153335 (2.5s) 
+  - arxiv            ok           fetched=17    hits=None (16.4s) 
+  - pubmed           ok           fetched=35    hits=35 (6.9s) 
+  => unique=241 | core-relevant=118 | target=8 | TARGET MET | 16.5s
+  => outputs: results/key_semantic
+  Top 5:
+    [1] (20.704) The Semantic Scholar Open Data Platform (2023)
+    [2] (16.8) Do Information Visualisation and Semantic Web Get on Well? A study on the usage of storyte (2026)
+    [3] (16.58) Data for "Generalization and the Rise of System-level Creativity in Science": paper-level  (2026)
+    [4] (16.58) Towards an Annotation Data Model for a Scholarly Semantic Annotation Platform in Visual He (2024)
+    [5] (14.939) Scholar Augment: An End-to-End Multi-LLM Platform for Accelerating Systematic Literature R (2026)

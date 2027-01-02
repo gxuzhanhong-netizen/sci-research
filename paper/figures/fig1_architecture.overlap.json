@@ -1,0 +1,195 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+{
+  "file": "fig1_architecture.pdf",
+  "errors": [],
+  "warnings": [
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Citation-\" 和 \"budgetplanner\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Agentprotocol\" 和 \"dependencycheck\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Verificationschedule\" 和 \"deep-readingqueue\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"1\" 和 \"PLAN\" 间距仅 1.0pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Topic+scope\" 和 \"+constraints\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"dependencycheck\" 和 \"+2pre-questions\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"cites→target,\" 和 \"words,sec-\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"deep-readingqueue\" 和 \"+auditbatches\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"words,sec-\" 和 \"tions,figures\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"OfflineHTMLtriage\" 和 \"keep/maybe\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Multi-sourceretrieval\" 和 \"7publicAPIs\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Persistentlibrary\" 和 \"SQLitededupe\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Verifiedkeeppool\" 和 \"BibTeX/RIS/CSL\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"2\" 和 \"ACQUIRE\" 间距仅 1.0pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"7publicAPIs\" 和 \"+localcache\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"SQLitededupe\" 和 \"+provenance\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"keep/maybe\" 和 \"/exclude\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"BibTeX/RIS/CSL\" 和 \"+SHA-256manifest\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"/exclude\" 和 \"+notesandtags\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"keptevidence\" 和 \"feedsreading\" 间距仅 1.0pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"SAG2localindex\" 和 \"incrementalFTS5\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"ODLextraction\" 和 \"JSON+Markdown\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Localcorpus\" 和 \"libraryrecords\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"3\" 和 \"READ\" 间距仅 1.0pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"PDFattachments\" 和 \"papers+localfiles\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"JSON+Markdown\" 和 \"pages,boxes,tables\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"libraryrecords\" 和 \"+PDFtext\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"incrementalFTS5\" 和 \"search/read\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"search/read\" 和 \"/explore\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"page/record\" 和 \"locators\" 间距仅 1.0pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Claim–\" 和 \"evidencematrix\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Citation&\" 和 \"manuscriptaudit\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"evidencematrix\" 和 \"support/op-\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Draft+TikZfigures\" 和 \"sectionclaims\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"manuscriptaudit\" 和 \"undefinedkeys,\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"Reproducibleexport\" 和 \"LaTeX/PDF+refs\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"4\" 和 \"SYNTHESISE\" 间距仅 1.0pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"support/op-\" 和 \"pose,strength,\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"sectionclaims\" 和 \"+visualargument\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"undefinedkeys,\" 和 \"DOIcheck,\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"LaTeX/PDF+refs\" 和 \"+manifests\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"pose,strength,\" 和 \"quoteor\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"DOIcheck,\" 和 \"overclaimscan\" 间距仅 1.5pt"
+    },
+    {
+      "category": "text-tight",
+      "message": "文字间距过小: \"quoteor\" 和 \"pagelocator\" 间距仅 1.5pt"
+    },
+    {
+      "category": "line-crossing",
+      "message": "检测到 10 处连线交叉。请确认每处交叉是否必要——必要的保留，可避免的重新路由"
+    },
+    {
+      "category": "node-outside-zone",
+      "message": "节点超出所属 zone(内容超容器尺寸): rect[244,8,327,62] 上溢出 4.1pt, 下溢出 4.1pt (zone[8,12,429,58])"
+    }
+  ],
+  "summary": {
+    "error_count": 0,
+    "warning_count": 46
+  }
+}

@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: multi-hop question answering iterative retrieval benchmark HotpotQA
+  Plan: answering(2 terms) AND iterative(2 terms) AND retrieval(2 terms) | facets: multi, hop, question, benchmark, hotpotqa
+  - openalex         ok           fetched=200   hits=215252 (2.4s) 
+  - arxiv            error        fetched=0     hits=None (51.9s) HTTP 429: Rate exceeded.
+  - pubmed           ok           fetched=61    hits=63 (4.6s) 
+  => unique=242 | core-relevant=108 | target=60 | TARGET MET | 51.9s
+  => outputs: results/key_multihop
+  Top 5:
+    [1] (30.92) KGEIR: Knowledge Graph-Enhanced Iterative Reasoning for Multi-Hop Question Answering (2025)
+    [2] (30.7) Tree of Reviews Iterative Retrieval Depth versus Fixed-Depth CoT for Multi-Hop QA Accuracy (2026)
+    [3] (29.589) STRIDE: Strategic Iterative Decision-Making for Retrieval-Augmented Multi-Hop Question Ans (2026)
+    [4] (28.198) Adaptive Information Seeking for Open-Domain Question Answering (2021)
+    [5] (27.89) Budgeted Multi-Hop Retrieval Agent for Compositional Question Answering: A Retrieval-Polic (2025)

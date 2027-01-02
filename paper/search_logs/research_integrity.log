@@ -1,0 +1,16 @@
+[sci-research v4.0.0] Query: research integrity citation accuracy academic writing large language models
+  Plan: large language model(5 terms) AND integrity(2 terms) | facets: citation, accuracy, academic, writing
+  - openalex         ok           fetched=400   hits=1082056 (8.9s) 
+  - semantic_scholar rate_limited fetched=0     hits=None (15.5s) HTTP 429: {"message": "Too Many Requests. Please wait and tr
+  - arxiv            ok           fetched=375   hits=None (23.7s) 
+  - pubmed           ok           fetched=600   hits=670 (21.1s) 
+  - europepmc        ok           fetched=300   hits=14783 (12.4s) 
+  - crossref         ok           fetched=400   hits=5397639 (10.9s) 
+  => unique=1785 | core-relevant=734 | target=250 | TARGET MET | 24.1s
+  => outputs: results/research_integrity
+  Top 5:
+    [1] (22.771) The transformative impact of large language models on medical writing and publishing: curr (2024)
+    [2] (22.3) Evaluating the Performance of Large Language Models in Academic Writing Tasks (2026)
+    [3] (22.3) AI hallucinations in academic writing: implications for research integrity. (2026)
+    [4] (19.4) Artificial intelligence for scholarly writing purposes: opportunities, limitations, and pe (2026)
+    [5] (19.4) Evaluating the accuracy of ChatGPT-4 generated references in oral and maxillofacial surger (2026)

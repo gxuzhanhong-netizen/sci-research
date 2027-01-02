@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: GROBID scholarly PDF parsing table extraction MinerU Nougat
+  Plan: extraction(2 terms) AND scholarly(2 terms) AND parsing(2 terms) | facets: grobid, pdf, table, mineru, nougat
+  - openalex         ok           fetched=200   hits=13975 (2.3s) 
+  - arxiv            error        fetched=0     hits=None (67.0s) HTTP 429: Rate exceeded.
+  - pubmed           ok           fetched=2     hits=2 (2.8s) 
+  => unique=199 | core-relevant=31 | target=60 | SHORT | 67.1s
+  => outputs: results/key_pdf
+  Top 5:
+    [1] (20.139) FootnotesExtractor: An Open-Source, Interactive, Multi-Engine System for Bibliographic Ref (2026)
+    [2] (17.9) When Parsing Success Is a Failure: Evidence Attribution and Targeted Ablations in Scholarl (2026)
+    [3] (17.822) Benchmarking Large Language Models on Reference Extraction and Parsing in the Social Scien (2026)
+    [4] (15.539) A Comparative Analysis of Three Tools for Bibliographic Reference Extraction from PDF Arti (2025)
+    [5] (15.48) An End-to-End Pipeline for Bibliography Extraction from Scientific Articles (2023)

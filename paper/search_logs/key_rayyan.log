@@ -1,0 +1,12 @@
+[sci-research v4.0.0] Query: Rayyan a web and mobile app for systematic reviews
+  Plan: meta analysis(5 terms) AND rayyan(2 terms) | facets: web, mobile, app
+  - openalex         ok           fetched=200   hits=50130 (4.3s) 
+  - pubmed           ok           fetched=120   hits=881 (3.8s) 
+  => unique=284 | core-relevant=219 | target=5 | TARGET MET | 4.4s
+  => outputs: results/key_rayyan
+  Top 5:
+    [1] (22.7) Rayyan-a web and mobile app for systematic reviews. (2016)
+    [2] (17.5) Effectiveness of digital health interventions on blood pressure control, lifestyle behavio (2024)
+    [3] (16.0) Using the artificial intelligence tool Rayyan to conduct and report systematic reviews and (2026)
+    [4] (15.0) Is the answer to reducing early childhood caries in your pocket? (2023)
+    [5] (14.166) Occupational Exposures and Risks of Non-Hodgkin Lymphoma: A Meta-Analysis (2023)

@@ -1,0 +1,21 @@
+[sci-research v4.0.0] Query: retrieval augmented generation scientific literature question answering citation attribution
+  Plan: attribution(2 terms) AND generation(2 terms) AND scientific(2 terms) | facets: retrieval, augmented, question, answering, citation
+  - pubmed           ok           fetched=600   hits=30132 (13.7s) 
+  - europepmc        ok           fetched=300   hits=54242 (14.3s) 
+  - openalex         ok           fetched=400   hits=429201 (14.5s) 
+  - semantic_scholar ok           fetched=250   hits=455 (6.8s) 
+  - crossref         ok           fetched=400   hits=2439874 (8.8s) 
+  - openaire         ok           fetched=180   hits=885 (140.5s) 
+  - arxiv            ok           fetched=343   hits=None (21.2s) 
+  - wos              skipped      fetched=0     hits=None (0.0s) WOS_API_KEY not configured (~/.aut_sci_write/.env)
+  - scopus           skipped      fetched=0     hits=None (0.0s) SCOPUS_API_KEY not configured (~/.aut_sci_write/.env)
+  - springer_meta    skipped      fetched=0     hits=None (0.0s) SPRINGER_API_KEY not configured (~/.aut_sci_write/.env)
+  - springer_oa      skipped      fetched=0     hits=None (0.0s) SPRINGER_API_KEY not configured (~/.aut_sci_write/.env)
+  => unique=2079 | core-relevant=282 | target=250 | TARGET MET | 140.9s
+  => outputs: results/rag_scholarly
+  Top 5:
+    [1] (31.1) Evidence-Aware Retrieval-Augmented Generation for Reliable Scientific Literature Question  (2026)
+    [2] (27.939) HALT-RAG: Hallucination-Tolerant Retrieval-Augmented QA for Scientific Literature (2026)
+    [3] (27.8) Retrieval-Augmented Generation for Trustworthy Science Communication: A Review of Methods, (2026)
+    [4] (26.439) Beyond Epistemic Collapse: Disagreement-Aware Scientific Retrieval-Augmented Generation (2026)
+    [5] (24.8) Attr-RAG: Attribution-Guided Retrieval-Augmented Generation for Scientific Experiment Desi (2025)

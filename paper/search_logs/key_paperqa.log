@@ -1,0 +1,8 @@
+[sci-research v4.0.0] Query: PaperQA2 scientific literature question answering language agents
+  Plan: paperqa2(2 terms) AND scientific(2 terms) AND answering(2 terms) | facets: question, language, agents
+  - openalex         ok           fetched=146   hits=146 (3.3s) 
+  - arxiv            error        fetched=0     hits=None (75.0s) The read operation timed out
+  - pubmed           ok           fetched=1     hits=1 (2.7s) 
+  => unique=144 | core-relevant=0 | target=60 | SHORT | 75.0s
+  => outputs: results/key_paperqa
+No results found.

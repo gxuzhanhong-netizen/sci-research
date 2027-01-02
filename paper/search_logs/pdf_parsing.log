@@ -1,0 +1,16 @@
+[sci-research v4.0.0] Query: scientific PDF parsing table extraction document layout understanding OCR
+  Plan: scientific(2 terms) AND extraction(2 terms) AND document(2 terms) | facets: pdf, parsing, table, layout, understanding, ocr
+  - openalex         ok           fetched=400   hits=1028848 (9.9s) 
+  - semantic_scholar ok           fetched=250   hits=3021 (16.1s) 
+  - arxiv            ok           fetched=375   hits=None (13.9s) 
+  - pubmed           ok           fetched=600   hits=7925 (17.0s) 
+  - europepmc        ok           fetched=300   hits=109767 (13.2s) 
+  - crossref         ok           fetched=400   hits=2080408 (9.2s) 
+  => unique=1986 | core-relevant=608 | target=250 | TARGET MET | 17.3s
+  => outputs: results/pdf_parsing
+  Top 5:
+    [1] (27.022) ICDAR 2021 Competition on Scientific Literature Parsing (2021)
+    [2] (26.6) From Surface to Semantics: Semantic Structure Parsing for Table-Centric Document Analysis (2025)
+    [3] (26.48) Unified Multimodal Machine-Learning Framework for Intelligent PDF Understanding and Knowle (2025)
+    [4] (26.477) From chaos to clarity: schema-constrained AI for auditable biomedical evidence extraction  (2026)
+    [5] (25.5) Tabulus: AI-Assisted Tabular Knowledge Extraction and Semantic Integration Framework for S (2026)

@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: FAIR Guiding Principles scientific data management stewardship
+  Plan: stewardship(2 terms) AND principles(2 terms) AND scientific(2 terms) | facets: fair, guiding, data, management
+  - openalex         ok           fetched=200   hits=148462 (7.4s) 
+  - arxiv            ok           fetched=15    hits=None (11.9s) 
+  - pubmed           ok           fetched=118   hits=486 (4.5s) 
+  => unique=320 | core-relevant=119 | target=8 | TARGET MET | 12.0s
+  => outputs: results/key_fair
+  Top 5:
+    [1] (29.78) The FAIR Guiding Principles for scientific data management and stewardship. (2016)
+    [2] (29.368) Addendum: The FAIR Guiding Principles for scientific data management and stewardship (2019)
+    [3] (28.793) A formalization of one of the main claims of “The FAIR Guiding Principles for scientific d (2022)
+    [4] (28.28) FAIR Principles and Metadata Stewardship: A Framework for Findable, Accessible, Interopera (2026)
+    [5] (28.28) FAIR Guiding Principles for scientific data management and stewardship (2016)

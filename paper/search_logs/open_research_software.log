@@ -1,0 +1,16 @@
+[sci-research v4.0.0] Query: open research software reproducibility benchmark scientific workflow
+  Plan: reproducibility(2 terms) AND scientific(2 terms) AND benchmark(2 terms) | facets: open, software, workflow
+  - openalex         ok           fetched=400   hits=442354 (6.8s) 
+  - semantic_scholar rate_limited fetched=0     hits=81737 (17.4s) HTTP 429: {"message": "Too Many Requests. Please wait and tr
+  - arxiv            ok           fetched=375   hits=None (31.8s) 
+  - pubmed           ok           fetched=600   hits=2633 (11.6s) 
+  - europepmc        ok           fetched=300   hits=35086 (31.9s) 
+  - crossref         ok           fetched=400   hits=1718835 (10.4s) 
+  => unique=1741 | core-relevant=288 | target=250 | TARGET MET | 32.1s
+  => outputs: results/open_research_software
+  Top 5:
+    [1] (20.68) Ensuring scientific reproducibility in bio-macromolecular modeling via extensive, automate (2021)
+    [2] (19.539) JUBE: An Environment for Systematic Benchmarking and Scientific Workflows (2026)
+    [3] (19.4) Reproducibility of workflows and containers at OpenEBench (2020)
+    [4] (19.0) BenchEWS RFC-0002: Core Interfaces Specification — Deterministic Scientific Execution Cont (2026)
+    [5] (19.0) Reproducible Lattice QCD Benchmark Correlators and Trace Preservation (2026)

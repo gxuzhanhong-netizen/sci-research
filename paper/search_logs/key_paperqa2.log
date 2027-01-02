@@ -1,0 +1,12 @@
+[sci-research v4.0.0] Query: PaperQA2
+  Plan: paperqa2(2 terms)
+  - openalex         ok           fetched=168   hits=168 (2.9s) 
+  - arxiv            error        fetched=0     hits=None (24.9s) HTTP 429: Rate exceeded.
+  => unique=166 | core-relevant=6 | target=20 | SHORT | 25.9s
+  => outputs: results/key_paperqa2
+  Top 5:
+    [1] (4.0) Ai2 Paper Finder and Futurehouse PaperQA2: More transparent Deep Search for Scholars? (2025)
+    [2] (2.727) Synthesizing scientific literature with retrieval-augmented language models (2026)
+    [3] (2.684) Language agents achieve superhuman synthesis of scientific knowledge (2024)
+    [4] (1.822) Evaluating and Guarding Citation Faithfulness in Agentic Scientific Synthesis (2026)
+    [5] (1.5) MuninAI: A Self-Hosted Agentic Framework for Independent Research Groups (2026)

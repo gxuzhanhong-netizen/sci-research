@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: Software citation principles
+  Plan: principles(2 terms) AND software(2 terms) AND citation(2 terms)
+  - openalex         ok           fetched=200   hits=246858 (3.3s) 
+  - arxiv            ok           fetched=19    hits=None (7.3s) 
+  - pubmed           ok           fetched=50    hits=50 (4.1s) 
+  => unique=248 | core-relevant=124 | target=8 | TARGET MET | 7.4s
+  => outputs: results/key_softwarecite
+  Top 5:
+    [1] (13.248) Software citation principles (2016)
+    [2] (12.659) Practice meets Principle: Tracking Software and Data Citations to Zenodo DOIs (2019)
+    [3] (10.274) Software Citation Implementation Challenges (2019)
+    [4] (10.238) Journal Production Guidance for Software and Data Citations (2023)
+    [5] (10.18) Software Citation in Theory and Practice (2018)

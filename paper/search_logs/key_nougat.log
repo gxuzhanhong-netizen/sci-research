@@ -1,0 +1,13 @@
+[sci-research v4.0.0] Query: Nougat Neural Optical Understanding Academic Documents
+  Plan: documents(2 terms) AND academic(2 terms) AND optical(2 terms) | facets: nougat, neural, understanding
+  - openalex         ok           fetched=200   hits=217053 (4.9s) 
+  - arxiv            ok           fetched=10    hits=None (50.1s) 
+  - pubmed           ok           fetched=120   hits=337 (4.9s) 
+  => unique=314 | core-relevant=106 | target=8 | TARGET MET | 50.2s
+  => outputs: results/key_nougat
+  Top 5:
+    [1] (25.126) Nougat: Neural Optical Understanding for Academic Documents (2024)
+    [2] (13.72) PEaCE: A Chemistry-Oriented Dataset for Optical Character Recognition on Scientific Docume (2024)
+    [3] (13.5) An Intelligent OCR–NLP Framework for Automated Semantic Evaluation of Handwritten Academic (2026)
+    [4] (13.5) A Hybrid OCR-CNN-Metadata Model for Academic Documents Authentication (2026)
+    [5] (11.98) NoTeS-Bank: Benchmarking Neural Transcription and Search for Scientific Notes Understandin (2025)

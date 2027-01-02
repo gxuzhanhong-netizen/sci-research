@@ -1,0 +1,12 @@
+[sci-research v4.0.0] Query: LitQA2 benchmark scientific literature
+  Plan: litqa2(2 terms) AND scientific(2 terms) AND benchmark(2 terms)
+  - openalex         ok           fetched=61    hits=61 (2.1s) 
+  - arxiv            ok           fetched=3     hits=None (10.9s) 
+  - pubmed           ok           fetched=0     hits=0 (1.1s) 
+  => unique=61 | core-relevant=4 | target=8 | SHORT | 11.0s
+  => outputs: results/key_litqa2
+  Top 5:
+    [1] (8.184) Language agents achieve superhuman synthesis of scientific knowledge (2024)
+    [2] (7.461) Cross-Disciplinary Knowledge Retrieval and Synthesis: A Compound AI Architecture for Scien (2025)
+    [3] (7.0) Munin: a self-hosted research assistant for scientific groups (2026)
+    [4] (4.72) VecTree-RAG: An Agentic Retrieval-Augmented Generation Framework Combining Vector and Tree (2026)

@@ -1,0 +1,12 @@
+[sci-research v4.0.0] Query: PaperQA
+  Plan: paperqa(2 terms)
+  - openalex         ok           fetched=200   hits=446 (3.0s) 
+  - arxiv            ok           fetched=3     hits=None (28.3s) 
+  => unique=200 | core-relevant=8 | target=20 | SHORT | 29.3s
+  => outputs: results/key_paperqa1
+  Top 5:
+    [1] (5.215) PaperQA: Retrieval-Augmented Generative Agent for Scientific Research (2023)
+    [2] (3.0) MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts (2024)
+    [3] (2.089) DynaMate: An Autonomous Agent for Protein-Ligand Molecular Dynamics Simulations (2026)
+    [4] (1.916) Can Machines Learn to Comprehend Scientific Literature? (2019)
+    [5] (1.858) Case Study of Using AI as Co-Pilot in Biotech Research: Functional Network Analysis of Inv (2025)

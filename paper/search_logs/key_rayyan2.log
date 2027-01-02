@@ -1,0 +1,12 @@
+[sci-research v4.0.0] Query: Rayyan systematic reviews
+  Plan: meta analysis(5 terms) AND rayyan(2 terms)
+  - openalex         ok           fetched=200   hits=50130 (3.2s) 
+  - pubmed           ok           fetched=120   hits=881 (4.1s) 
+  => unique=284 | core-relevant=219 | target=5 | TARGET MET | 4.1s
+  => outputs: results/key_rayyan2
+  Top 5:
+    [1] (9.5) Rayyan—a web and mobile app for systematic reviews (2016)
+    [2] (9.158) Rayyan for systematic reviews (2018)
+    [3] (8.0) Using the artificial intelligence tool Rayyan to conduct and report systematic reviews and (2026)
+    [4] (8.0) Abstract screening using the automated tool Rayyan: results of effectiveness in three diag (2022)
+    [5] (6.766) Covidence and Rayyan (2018)
